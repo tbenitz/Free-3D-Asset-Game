@@ -1,6 +1,6 @@
 {
-  "project": "Southline: City Drivers",
-  "asset_count": 15,
+  "project": "Southline: City Stories",
+  "asset_count": 35,
   "assets": [
     {
       "name": "Downtown City MegaKit \u2014 Free Standard version",
@@ -683,6 +683,795 @@
           "local": "assets/environment/tree_small_02.glb",
           "bytes": 1551696,
           "sha256": "2c1e13eb43944f66eb7de72d13eb72b3aebda968628c2957c0e3a7fe5275bc07"
+        }
+      ]
+    },
+    {
+      "name": "aisha_formal",
+      "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+      "download": "https://raw.githubusercontent.com/memoriesrohit/avatar-studio/main/models/aisha_formal.glb",
+      "license": "MIT",
+      "license_file": "licenses/Rocketbox-MIT.md",
+      "sha256_source": "523b302d8278f41eec63931763cd7fee98ad566bce498761d4f2cdae041897a6",
+      "modifications": "Original outfit; removed alternative outfits and facial morphs; retained six skeletal clips; WebP and meshopt optimization.",
+      "files": [
+        {
+          "local": "assets/characters/aisha_formal.glb",
+          "bytes": 2925076,
+          "sha256": "37d5bd22ad1bd0756724756eea4b145703c6ae5653c213d3ea8bf123763828b1"
+        }
+      ]
+    },
+    {
+      "name": "carlos_casual",
+      "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+      "download": "https://raw.githubusercontent.com/memoriesrohit/avatar-studio/main/models/carlos_casual.glb",
+      "license": "MIT",
+      "license_file": "licenses/Rocketbox-MIT.md",
+      "sha256_source": "bcead6bb0a809852d237194a561a4586de44eae186ba7f602ffda8b5c94dc99b",
+      "modifications": "Original outfit; removed alternative outfits and facial morphs; retained six skeletal clips; WebP and meshopt optimization.",
+      "files": [
+        {
+          "local": "assets/characters/carlos_casual.glb",
+          "bytes": 3628296,
+          "sha256": "32ccc1df4ff5ed730cfb4b9db98544c50bfc5d25a170db5e88c60f8ba068fa02"
+        }
+      ]
+    },
+    {
+      "name": "hannah_casual",
+      "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+      "download": "https://raw.githubusercontent.com/memoriesrohit/avatar-studio/main/models/hannah_casual.glb",
+      "license": "MIT",
+      "license_file": "licenses/Rocketbox-MIT.md",
+      "sha256_source": "e3e12496b3f50a45d67e36e0e20e5f3c8891249381f2905f0b3e0582af39fa69",
+      "modifications": "Original outfit; removed alternative outfits and facial morphs; retained six skeletal clips; WebP and meshopt optimization.",
+      "files": [
+        {
+          "local": "assets/characters/hannah_casual.glb",
+          "bytes": 2953140,
+          "sha256": "25846c5f7b5b969baea61e39a90c6ace4f973d40ab1f3c3dc02a71fbec678ce9"
+        }
+      ]
+    },
+    {
+      "name": "kenji_formal",
+      "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+      "download": "https://raw.githubusercontent.com/memoriesrohit/avatar-studio/main/models/kenji_formal.glb",
+      "license": "MIT",
+      "license_file": "licenses/Rocketbox-MIT.md",
+      "sha256_source": "7246b4e2c7d1579fce6b53f223d133109a98c0243fda619a983f069460ecfe53",
+      "modifications": "Original outfit; removed alternative outfits and facial morphs; retained six skeletal clips; WebP and meshopt optimization.",
+      "files": [
+        {
+          "local": "assets/characters/kenji_formal.glb",
+          "bytes": 3579052,
+          "sha256": "54b91510ed14a9d8a34e3e925369cc6494873d5df9518ff24c6d0d26de3e58a8"
+        }
+      ]
+    },
+    {
+      "name": "Executive Sport \u2014 BMW M4 Competition M Package model",
+      "author": "SRT Performance (TheRealSRT)",
+      "source": "https://sketchfab.com/3d-models/bmw-m4-competition-m-package-5c0a2dafb1ad408d9fc9eeef9aee531b",
+      "download": "https://raw.githubusercontent.com/lukaizj/car-mod-saas/main/public/models/bmw-m4.web.glb",
+      "license": "CC-BY-4.0",
+      "license_file": "licenses/Executive-Sedan-CC-BY.md",
+      "sha256_source": "1a072ff0aee180b1c13d60c0ae47c93e7c151240c532b60101449a651531b3e1",
+      "modifications": "Derived from attributed web model; additional mesh simplification, texture optimization and meshopt compression. Fictional in-game name. No vehicle manufacturer association.",
+      "files": [
+        {
+          "local": "assets/vehicles/executive-sedan.glb",
+          "bytes": 1041040,
+          "sha256": "ae483a50811b052e67d14b7e4deb2aaf65af2d18ec9664b851ad3beb11f581b8"
+        }
+      ]
+    },
+    {
+      "name": "black-and-white-police-car",
+      "author": "Mint library (AI-generated)",
+      "source": "https://mint.gg/free-3d-models/black-and-white-police-car",
+      "download": "https://mint.gg/free-3d-models/download/black-and-white-police-car.glb?direct=1",
+      "license": "CC0-1.0",
+      "sha256_source": "b9d921a9300f9b438a162316a1c68b251447e0993f55035fd258341b742dea99",
+      "modifications": "Geometry simplification and texture compression; used as secondary service or traffic models.",
+      "files": [
+        {
+          "local": "assets/vehicles/black-and-white-police-car.glb",
+          "bytes": 313360,
+          "sha256": "266457284bc07d05643de11ecf92418e6ea1db94eddadb229acde86dfc07e416"
+        }
+      ]
+    },
+    {
+      "name": "box-ambulance-truck",
+      "author": "Mint library (AI-generated)",
+      "source": "https://mint.gg/free-3d-models/box-ambulance-truck",
+      "download": "https://mint.gg/free-3d-models/download/box-ambulance-truck.glb?direct=1",
+      "license": "CC0-1.0",
+      "sha256_source": "e8507c1f6a1e1af7f8fa4d52f14fe89acb585cfc9d94b9c07203486ec58d870f",
+      "modifications": "Geometry simplification and texture compression; used as secondary service or traffic models.",
+      "files": [
+        {
+          "local": "assets/vehicles/box-ambulance-truck.glb",
+          "bytes": 411768,
+          "sha256": "429f101004c93b74b7b2172aa9edf6c39155f505d3db5fd68220b2206ca63ddc"
+        }
+      ]
+    },
+    {
+      "name": "purple-sedan-car",
+      "author": "Mint library (AI-generated)",
+      "source": "https://mint.gg/free-3d-models/purple-sedan-car",
+      "download": "https://mint.gg/free-3d-models/download/purple-sedan-car.glb?direct=1",
+      "license": "CC0-1.0",
+      "sha256_source": "b916095b8d3ceff957af74127e9d5f797a82e53fd777b82740e2df5f5467d910",
+      "modifications": "Geometry simplification and texture compression; used as secondary service or traffic models.",
+      "files": [
+        {
+          "local": "assets/vehicles/purple-sedan-car.glb",
+          "bytes": 245260,
+          "sha256": "875d604cba8a47105d131329177391a5dc87beff3644d56a8503c2f6c88dc2eb"
+        }
+      ]
+    },
+    {
+      "name": "modular_factory_facade",
+      "source": "https://polyhaven.com/a/modular_factory_facade",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_factory_facade/modular_factory_facade_1k.gltf",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "license": "CC0-1.0",
+      "original_files": [
+        {
+          "name": "source glTF",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_factory_facade/modular_factory_facade_1k.gltf",
+          "md5": "0633b294fcc02eac73cfd7be32ab5dce"
+        },
+        {
+          "name": "textures/modular_factory_facade_brick_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_brick_diff_1k.jpg",
+          "md5": "4feceecc0de80a7a918da3d978a3ce43"
+        },
+        {
+          "name": "textures/modular_factory_facade_doors_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_doors_diff_1k.jpg",
+          "md5": "5bce81bcd8fc898b944c4b093d52ba7c"
+        },
+        {
+          "name": "textures/modular_factory_facade_trim_01_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_trim_01_arm_1k.jpg",
+          "md5": "0d491794ea39a9a7afeb03b559102e9a"
+        },
+        {
+          "name": "textures/modular_factory_facade_doors_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_doors_arm_1k.jpg",
+          "md5": "d4b8f00519d2e7ddf58fa44153844c44"
+        },
+        {
+          "name": "textures/modular_factory_facade_trim_01_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_trim_01_diff_1k.jpg",
+          "md5": "c7a15377b393f037443e3d7887a29774"
+        },
+        {
+          "name": "textures/modular_factory_facade_windows_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_windows_arm_1k.jpg",
+          "md5": "a151ecff61bb35d2ad79ac9d185ddfae"
+        },
+        {
+          "name": "textures/modular_factory_facade_garage_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_garage_nor_gl_1k.jpg",
+          "md5": "8633fc5d96f268b36a16a7f081270a81"
+        },
+        {
+          "name": "textures/modular_factory_facade_windows_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_windows_nor_gl_1k.jpg",
+          "md5": "0840bdc3c5b917607cb7c08816e34618"
+        },
+        {
+          "name": "textures/modular_factory_facade_trim_01_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_trim_01_nor_gl_1k.jpg",
+          "md5": "afc86cc035a9547145dac6033560f62d"
+        },
+        {
+          "name": "textures/modular_factory_facade_garage_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_garage_diff_1k.jpg",
+          "md5": "792087136344341d1f7e9d84ea7c7ed4"
+        },
+        {
+          "name": "textures/modular_factory_facade_brick_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_brick_arm_1k.jpg",
+          "md5": "06461ea382b58db6fd761fc934583bcb"
+        },
+        {
+          "name": "textures/modular_factory_facade_brick_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_brick_nor_gl_1k.jpg",
+          "md5": "83e7a81d1c675db96b7cdfb2d0ff7cfe"
+        },
+        {
+          "name": "textures/modular_factory_facade_doors_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_doors_nor_gl_1k.jpg",
+          "md5": "b111ecd5d50f7444569e3af33f351ad1"
+        },
+        {
+          "name": "textures/modular_factory_facade_windows_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_windows_diff_1k.jpg",
+          "md5": "6017facba3275e6d0903fea05834f9df"
+        },
+        {
+          "name": "modular_factory_facade.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modular_factory_facade/modular_factory_facade.bin",
+          "md5": "225eee006759007851584344b0b22847"
+        },
+        {
+          "name": "textures/modular_factory_facade_garage_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_factory_facade/modular_factory_facade_garage_arm_1k.jpg",
+          "md5": "4949c0a6096a8f9ba3017239f1a4249f"
+        }
+      ],
+      "modifications": "Assembled artist-authored factory modules into two-storey industrial model with baked LOD; meshopt and WebP compression.",
+      "files": [
+        {
+          "local": "assets/environment/Building_Works.glb",
+          "bytes": 2700956,
+          "sha256": "bbc4808df0a54687f98748cdb9deab55c3f07618ec0a8497cb2ac4726a20e4b4"
+        },
+        {
+          "local": "assets/environment/Building_Works_lod.glb",
+          "bytes": 194516,
+          "sha256": "3ad6afd175d676c77eee9cbd741cc91bff594d47678e397a985999ea3a5335d5"
+        }
+      ]
+    },
+    {
+      "name": "modular_urban_apartments_facade",
+      "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_1k.gltf",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "license": "CC0-1.0",
+      "original_files": [
+        {
+          "name": "source glTF",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_1k.gltf",
+          "md5": "81f4252c7816d0e93149c1ca814134ff"
+        },
+        {
+          "name": "textures/modular_urban_apartments_facade_plaster_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_plaster_arm_1k.jpg",
+          "md5": "4c5089bcf37a8dffce54b08dbbd18277"
+        },
+        {
+          "name": "textures/modular_urban_apartments_facade_plaster_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_plaster_nor_gl_1k.jpg",
+          "md5": "17cd57b1af85612484e1d5c04f3ae98c"
+        },
+        {
+          "name": "textures/modular_urban_apartments_facade_objects_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_objects_nor_gl_1k.jpg",
+          "md5": "e946b86448a627db9d7672a6d2cd3430"
+        },
+        {
+          "name": "textures/modular_urban_apartments_facade_objects_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_objects_diff_1k.jpg",
+          "md5": "f37a2e4d64b5d31e35c95b96f1346472"
+        },
+        {
+          "name": "textures/modular_urban_apartments_facade_trim_01_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_01_diff_1k.jpg",
+          "md5": "065bcc1f7e4e9bb0cd79573f7cd6b5f3"
+        },
+        {
+          "name": "textures/modular_urban_apartments_facade_trim_01_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_01_arm_1k.jpg",
+          "md5": "4275d3cc004e0475c2ab0b8fcdac88d6"
+        },
+        {
+          "name": "textures/modular_urban_apartments_facade_trim_02_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_02_nor_gl_1k.jpg",
+          "md5": "613735836878414de4b3b1a8d07d53b9"
+        },
+        {
+          "name": "textures/modular_urban_apartments_facade_trim_01_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_01_nor_gl_1k.jpg",
+          "md5": "a9b1ec2e41fa1b3e2c857109ced93963"
+        },
+        {
+          "name": "textures/modular_urban_apartments_facade_objects_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_objects_arm_1k.jpg",
+          "md5": "0e4c15b0cea8d5ffec1fef80f3398736"
+        },
+        {
+          "name": "textures/modular_urban_apartments_facade_trim_02_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_02_diff_1k.jpg",
+          "md5": "6541ee4a6a9877338a54e70834ee620e"
+        },
+        {
+          "name": "modular_urban_apartments_facade.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modular_urban_apartments_facade/modular_urban_apartments_facade.bin",
+          "md5": "e54b1de59041da0f44db64efb8bda8f6"
+        },
+        {
+          "name": "textures/modular_urban_apartments_facade_trim_02_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_02_arm_1k.jpg",
+          "md5": "b99d29cde37713e4cc19d65c7a13cf63"
+        },
+        {
+          "name": "textures/modular_urban_apartments_facade_plaster_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_urban_apartments_facade/modular_urban_apartments_facade_plaster_diff_1k.jpg",
+          "md5": "04dc48f9569357117f07dcd811dffe99"
+        }
+      ],
+      "modifications": "Assembled artist-authored modular fa\u00e7ade, door, window, cornice and base parts into two distinct walk-around building models; compressed high meshes and generated 5-sided baked-texture distance LOD from rendered high-detail models.",
+      "files": [
+        {
+          "local": "assets/environment/Building_Brownstone.glb",
+          "bytes": 2904436,
+          "sha256": "9e119d465b3d1c3990357ef1bd4158e72169a205b9796f81050abbe9dc4f158d"
+        },
+        {
+          "local": "assets/environment/Building_Brownstone_lod.glb",
+          "bytes": 142280,
+          "sha256": "bf49019a7bd74fc24590b0b979fecc60741401b0e684510da343c311bc442656"
+        },
+        {
+          "local": "assets/environment/Building_Midrise.glb",
+          "bytes": 4564784,
+          "sha256": "f9d1628c3a54c5e6e23dc8ec0b5b00a937f7d7bc4fd3ac81148e6cba132209f1"
+        },
+        {
+          "local": "assets/environment/Building_Midrise_lod.glb",
+          "bytes": 154732,
+          "sha256": "50e60057600d37b35ae9088b0b5062d1ea8bebb11180ad7db72f1def396c3339"
+        }
+      ]
+    },
+    {
+      "name": "fire_hydrant",
+      "source": "https://polyhaven.com/a/fire_hydrant",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/fire_hydrant/fire_hydrant_1k.gltf",
+      "author": {
+        "Gon\u00e7alo Fel\u00edcio": "All"
+      },
+      "license": "CC0-1.0",
+      "original_files": [
+        {
+          "name": "source glTF",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/fire_hydrant/fire_hydrant_1k.gltf",
+          "md5": "85c3205fe0cdb2b23390ee1205d035c3"
+        },
+        {
+          "name": "fire_hydrant.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/fire_hydrant/fire_hydrant.bin",
+          "md5": "636cd237cd1c9a793e3fc3edbf7f6a15"
+        },
+        {
+          "name": "textures/fire_hydrant_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fire_hydrant/fire_hydrant_nor_gl_1k.jpg",
+          "md5": "62f1bb906fddb58f26bf8b2513b972bc"
+        },
+        {
+          "name": "textures/fire_hydrant_aged_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fire_hydrant/fire_hydrant_aged_diff_1k.jpg",
+          "md5": "7a01bfe1ec2235c3ae280544b258d16c"
+        },
+        {
+          "name": "textures/fire_hydrant_aged_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fire_hydrant/fire_hydrant_aged_arm_1k.jpg",
+          "md5": "4d593fa44c621a98079ed7c6261af8be"
+        },
+        {
+          "name": "textures/fire_hydrant_aged_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fire_hydrant/fire_hydrant_aged_nor_gl_1k.jpg",
+          "md5": "59aa175275e7e15709c586e144b4474c"
+        },
+        {
+          "name": "textures/fire_hydrant_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fire_hydrant/fire_hydrant_diff_1k.jpg",
+          "md5": "ecd42c8726c77692c8ff2d5a236896b2"
+        },
+        {
+          "name": "textures/fire_hydrant_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fire_hydrant/fire_hydrant_arm_1k.jpg",
+          "md5": "22a64a6b558956476a5e1140a510704f"
+        }
+      ],
+      "modifications": "Optimized source geometry and textures; retained selected variants where source collection includes duplicates.",
+      "files": [
+        {
+          "local": "assets/environment/fire_hydrant.glb",
+          "bytes": 193384,
+          "sha256": "e77ba01ebf86a1cba29854126c83b476f38d34b68008bef0ecb8ed3bc5d64d5e"
+        }
+      ]
+    },
+    {
+      "name": "metal_trash_can",
+      "source": "https://polyhaven.com/a/metal_trash_can",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_trash_can/metal_trash_can_1k.gltf",
+      "author": {
+        "GurJas Studios": "All"
+      },
+      "license": "CC0-1.0",
+      "original_files": [
+        {
+          "name": "source glTF",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_trash_can/metal_trash_can_1k.gltf",
+          "md5": "c322802832a61ad7b17711dfbbc52e6b"
+        },
+        {
+          "name": "textures/metal_trash_can_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_trash_can/metal_trash_can_diff_1k.jpg",
+          "md5": "55d375d8d51b268b6ed8a4308155959c"
+        },
+        {
+          "name": "textures/metal_trash_can_rust_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_trash_can/metal_trash_can_rust_diff_1k.jpg",
+          "md5": "8b90447d250cb790ca537748a2b16691"
+        },
+        {
+          "name": "textures/metal_trash_can_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_trash_can/metal_trash_can_arm_1k.jpg",
+          "md5": "af676572c13fae2bb584538f03175efc"
+        },
+        {
+          "name": "textures/metal_trash_can_rust_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_trash_can/metal_trash_can_rust_nor_gl_1k.jpg",
+          "md5": "25187818d1236815d4a34fd743cadc29"
+        },
+        {
+          "name": "textures/metal_trash_can_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_trash_can/metal_trash_can_nor_gl_1k.jpg",
+          "md5": "fa6db04e021f6335ae2d9ad501120cae"
+        },
+        {
+          "name": "metal_trash_can.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/metal_trash_can/metal_trash_can.bin",
+          "md5": "fbde1679a66ea644223b97ebc8336a77"
+        },
+        {
+          "name": "textures/metal_trash_can_rust_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_trash_can/metal_trash_can_rust_arm_1k.jpg",
+          "md5": "ed9f635917cde411f235d4585c90b310"
+        }
+      ],
+      "modifications": "Optimized source geometry and textures; retained selected variants where source collection includes duplicates.",
+      "files": [
+        {
+          "local": "assets/environment/metal_trash_can.glb",
+          "bytes": 139192,
+          "sha256": "5ca23b37bda20919130daba55d7b6f8918f98881b1acb8f8733ec27952d3024e"
+        }
+      ]
+    },
+    {
+      "name": "painted_wooden_bench",
+      "source": "https://polyhaven.com/a/painted_wooden_bench",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_bench/painted_wooden_bench_1k.gltf",
+      "author": {
+        "Kirill Sannikov": "All"
+      },
+      "license": "CC0-1.0",
+      "original_files": [
+        {
+          "name": "source glTF",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_bench/painted_wooden_bench_1k.gltf",
+          "md5": "784a49250144aa5299a93c1f3b6968d7"
+        },
+        {
+          "name": "textures/painted_wooden_bench_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_bench/painted_wooden_bench_diff_1k.jpg",
+          "md5": "60c7d0f34f52b1003345d318e35f468d"
+        },
+        {
+          "name": "textures/painted_wooden_bench_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_bench/painted_wooden_bench_nor_gl_1k.jpg",
+          "md5": "08b74bebcff262c14beae35a4f7b3405"
+        },
+        {
+          "name": "textures/painted_wooden_bench_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_bench/painted_wooden_bench_arm_1k.jpg",
+          "md5": "754ecc7f47b1e5d032e45e22334954f1"
+        },
+        {
+          "name": "painted_wooden_bench.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/painted_wooden_bench/painted_wooden_bench.bin",
+          "md5": "ed331b50f955852f007313c1a75c2e2d"
+        }
+      ],
+      "modifications": "Optimized source geometry and textures; retained selected variants where source collection includes duplicates.",
+      "files": [
+        {
+          "local": "assets/environment/painted_wooden_bench.glb",
+          "bytes": 76628,
+          "sha256": "74129a5bb78339a644a2ad61a98da9228434535d041cd6dbcad69215da92a36a"
+        }
+      ]
+    },
+    {
+      "name": "modular_chainlink_fence",
+      "source": "https://polyhaven.com/a/modular_chainlink_fence",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_chainlink_fence/modular_chainlink_fence_1k.gltf",
+      "author": {
+        "James Ray Cock": "All",
+        "Amal Kumar": "Fence Wire Material"
+      },
+      "license": "CC0-1.0",
+      "original_files": [
+        {
+          "name": "source glTF",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_chainlink_fence/modular_chainlink_fence_1k.gltf",
+          "md5": "8c8f0c91cf48ba68fb32178bcbd6351a"
+        },
+        {
+          "name": "modular_chainlink_fence.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modular_chainlink_fence/modular_chainlink_fence.bin",
+          "md5": "953d32ee509142cf2ceb1e6b278b2430"
+        },
+        {
+          "name": "textures/modular_chainlink_fence_posts_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_chainlink_fence/modular_chainlink_fence_posts_nor_gl_1k.jpg",
+          "md5": "e6b2e0015cef4bb58487f889efae88bf"
+        },
+        {
+          "name": "textures/modular_chainlink_fence_wire_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_chainlink_fence/modular_chainlink_fence_wire_arm_1k.jpg",
+          "md5": "0a53847d3ba9891c9a90c637151684e4"
+        },
+        {
+          "name": "textures/modular_chainlink_fence_wire_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_chainlink_fence/modular_chainlink_fence_wire_nor_gl_1k.jpg",
+          "md5": "bd794c542c0843354e0838ff4e05788b"
+        },
+        {
+          "name": "textures/modular_chainlink_fence_wire_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_chainlink_fence/modular_chainlink_fence_wire_diff_1k.jpg",
+          "md5": "fa424a20c04764d770826c865635b84c"
+        },
+        {
+          "name": "textures/modular_chainlink_fence_posts_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_chainlink_fence/modular_chainlink_fence_posts_arm_1k.jpg",
+          "md5": "839c6fce0c0583e8205b8f9281e853f8"
+        },
+        {
+          "name": "textures/modular_chainlink_fence_posts_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/modular_chainlink_fence/modular_chainlink_fence_posts_diff_1k.jpg",
+          "md5": "f36646ffbf9f952747c3d4535b30c24a"
+        }
+      ],
+      "modifications": "Optimized source geometry and textures; retained selected variants where source collection includes duplicates.",
+      "files": [
+        {
+          "local": "assets/environment/modular_chainlink_fence.glb",
+          "bytes": 327576,
+          "sha256": "f217686337a5c5e355491195af4ccd1a8fe3cac046506f68018e455d5397e090"
+        }
+      ]
+    },
+    {
+      "name": "covered_car",
+      "source": "https://polyhaven.com/a/covered_car",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/covered_car/covered_car_1k.gltf",
+      "author": {
+        "MP": "All"
+      },
+      "license": "CC0-1.0",
+      "original_files": [
+        {
+          "name": "source glTF",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/covered_car/covered_car_1k.gltf",
+          "md5": "c38cd2ddf3fe2abe7ed8df2fd6020b84"
+        },
+        {
+          "name": "covered_car.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/covered_car/covered_car.bin",
+          "md5": "38f16c2c092dff1191ac5383acaf2ca0"
+        },
+        {
+          "name": "textures/covered_car_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/covered_car/covered_car_nor_gl_1k.jpg",
+          "md5": "afc43e8dd74213483a454cdb00f0f541"
+        },
+        {
+          "name": "textures/covered_car_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/covered_car/covered_car_arm_1k.jpg",
+          "md5": "62f9a8c8719ce46ee5464462ec6ed6fc"
+        },
+        {
+          "name": "textures/covered_car_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/covered_car/covered_car_diff_1k.jpg",
+          "md5": "61c107225ca1cbd523d6d6e9c1775f22"
+        }
+      ],
+      "modifications": "Optimized source geometry and textures; retained selected variants where source collection includes duplicates.",
+      "files": [
+        {
+          "local": "assets/environment/covered_car.glb",
+          "bytes": 138300,
+          "sha256": "e3c38af6f4586eeecafdcb9b12be09746efee595a46b5d51678fef879cdf3a96"
+        }
+      ]
+    },
+    {
+      "name": "outdoor_table_chair_set_01",
+      "source": "https://polyhaven.com/a/outdoor_table_chair_set_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/outdoor_table_chair_set_01/outdoor_table_chair_set_01_1k.gltf",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "license": "CC0-1.0",
+      "original_files": [
+        {
+          "name": "source glTF",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/outdoor_table_chair_set_01/outdoor_table_chair_set_01_1k.gltf",
+          "md5": "e5f81fc86b52135f5a5897a51b859b07"
+        },
+        {
+          "name": "textures/outdoor_table_chair_set_01_table_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/outdoor_table_chair_set_01/outdoor_table_chair_set_01_table_nor_gl_1k.jpg",
+          "md5": "d284647b39e4ecda93b3ea85f40dc2d7"
+        },
+        {
+          "name": "textures/outdoor_table_chair_set_01_chair_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/outdoor_table_chair_set_01/outdoor_table_chair_set_01_chair_arm_1k.jpg",
+          "md5": "52352847c3ce824803a9d500eec5614d"
+        },
+        {
+          "name": "textures/outdoor_table_chair_set_01_table_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/outdoor_table_chair_set_01/outdoor_table_chair_set_01_table_arm_1k.jpg",
+          "md5": "cf5aa95ce8b83991eaf5048eacea0611"
+        },
+        {
+          "name": "textures/outdoor_table_chair_set_01_table_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/outdoor_table_chair_set_01/outdoor_table_chair_set_01_table_diff_1k.jpg",
+          "md5": "afd8871dffcad88170a27b5fce6e3c7d"
+        },
+        {
+          "name": "outdoor_table_chair_set_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/outdoor_table_chair_set_01/outdoor_table_chair_set_01.bin",
+          "md5": "8596ca40855bc417ac5248a54bd85990"
+        },
+        {
+          "name": "textures/outdoor_table_chair_set_01_chair_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/outdoor_table_chair_set_01/outdoor_table_chair_set_01_chair_nor_gl_1k.jpg",
+          "md5": "ac08f5c3335c94e1dca986383265c23a"
+        },
+        {
+          "name": "textures/outdoor_table_chair_set_01_chair_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/outdoor_table_chair_set_01/outdoor_table_chair_set_01_chair_diff_1k.jpg",
+          "md5": "cb6d4004ad957a6b89aabe4c8dddd6fd"
+        }
+      ],
+      "modifications": "Optimized source geometry and textures; retained selected variants where source collection includes duplicates.",
+      "files": [
+        {
+          "local": "assets/environment/outdoor_table_chair_set_01.glb",
+          "bytes": 226292,
+          "sha256": "0c978aca545d60ef28c81fc855d14cb2c038f4be09c55304fbd8001fa88d1a1b"
+        }
+      ]
+    },
+    {
+      "name": "wooden_crate_01",
+      "source": "https://polyhaven.com/a/wooden_crate_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_crate_01/wooden_crate_01_1k.gltf",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "license": "CC0-1.0",
+      "original_files": [
+        {
+          "name": "source glTF",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_crate_01/wooden_crate_01_1k.gltf",
+          "md5": "33df4d2ae00186d4b64e878466c9e22e"
+        },
+        {
+          "name": "textures/wooden_crate_01_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_diff_1k.jpg",
+          "md5": "266e0462d06e77c5745f66e89820544f"
+        },
+        {
+          "name": "textures/wooden_crate_01_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_nor_gl_1k.jpg",
+          "md5": "e31626a1fcf6f7062c2ffd9fc982b942"
+        },
+        {
+          "name": "wooden_crate_01.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_crate_01/wooden_crate_01.bin",
+          "md5": "8318f76b0c24b5538ce23051dbcb79a0"
+        },
+        {
+          "name": "textures/wooden_crate_01_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_arm_1k.jpg",
+          "md5": "67c4aeb1154af98f95516b21ef62291c"
+        }
+      ],
+      "modifications": "Optimized source geometry and textures; retained selected variants where source collection includes duplicates.",
+      "files": [
+        {
+          "local": "assets/environment/wooden_crate_01.glb",
+          "bytes": 126324,
+          "sha256": "76d0a153b4a673ce962efb1445db2a3a75492c4d1aba5a0036d367e6916cd53c"
+        }
+      ]
+    },
+    {
+      "name": "metal_office_desk",
+      "source": "https://polyhaven.com/a/metal_office_desk",
+      "author": {
+        "Ulan Cabanilla": "All"
+      },
+      "license": "CC0-1.0",
+      "original_files": [
+        {
+          "path": "assets/environments/metal_office_desk/metal_office_desk.gltf",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_office_desk/metal_office_desk_1k.gltf",
+          "md5": "723956efef6da35ad41494efa5c3b820"
+        },
+        {
+          "path": "assets/environments/metal_office_desk/textures/metal_office_desk_nor_gl_1k.jpg",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_office_desk/metal_office_desk_nor_gl_1k.jpg",
+          "md5": "bcf6793df61d9b5f097f2b9518866c45"
+        },
+        {
+          "path": "assets/environments/metal_office_desk/textures/metal_office_desk_diff_1k.jpg",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_office_desk/metal_office_desk_diff_1k.jpg",
+          "md5": "6a27263c95811fa902ddea6476d610e9"
+        },
+        {
+          "path": "assets/environments/metal_office_desk/textures/metal_office_desk_arm_1k.jpg",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/metal_office_desk/metal_office_desk_arm_1k.jpg",
+          "md5": "fb76b1e17f07592608d3f144fce4bfce"
+        },
+        {
+          "path": "assets/environments/metal_office_desk/metal_office_desk.bin",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/metal_office_desk/metal_office_desk.bin",
+          "md5": "96f258b9a64d36ca011f44de23da7c65"
+        }
+      ],
+      "modifications": "Optimized GLB from verified previous asset cache. Used in bank lobbies.",
+      "files": [
+        {
+          "local": "assets/environment/metal_office_desk.glb",
+          "bytes": 265484,
+          "sha256": "fa2a47e4904841d0470be88c5106eeaada5d6adc6a4b8f39adb95fabc11a0c7f"
+        }
+      ]
+    },
+    {
+      "name": "kloofendal_48d_partly_cloudy_puresky",
+      "source": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+      "download": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloofendal_48d_partly_cloudy_puresky_1k.hdr",
+      "author": {
+        "Greg Zaal": "Original",
+        "Jarod Guest": "Sky edits"
+      },
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "local": "assets/textures/kloofendal_48d_partly_cloudy_puresky.hdr",
+          "bytes": 1435119,
+          "sha256": "fd94c84997b8a3c353b62c2125a9b44e19509956986a126e472684432a02d798"
+        }
+      ]
+    },
+    {
+      "name": "qwantani_sunset_puresky",
+      "source": "https://polyhaven.com/a/qwantani_sunset_puresky",
+      "download": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/qwantani_sunset_puresky_1k.hdr",
+      "author": "Poly Haven contributors (see source page)",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "local": "assets/textures/qwantani_sunset_puresky.hdr",
+          "bytes": 1061624,
+          "sha256": "e90f2130848de0364b76d2b3da7a72ce31bbb95d66bd86d5b4f85f0626421b8d"
         }
       ]
     }

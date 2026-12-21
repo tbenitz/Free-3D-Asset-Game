@@ -1,4 +1,13 @@
-const CACHE='southline-v1-20261220';
-self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(['./','./index.html','./style.css','./src/main.js','./src/config.js','./src/assets.js','./src/actors.js','./src/world.js'])))});
+const CACHE='southline-v2-20261220';
+const core=['./','./index.html','./style.css?v=2','./src/main.js?v=2','./src/config.js?v=2','./src/assets.js?v=2','./src/actors.js?v=2','./src/world.js?v=2','./src/incidents.js?v=2','./src/phone.js?v=2'];
+self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(core)))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('southline-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return;if(!new URL(e.request.url).pathname.startsWith(new URL('./',self.location.href).pathname))return;e.respondWith(caches.open(CACHE).then(async c=>{const hit=await c.match(e.request);if(hit)return hit;const r=await fetch(e.request);if(r.ok&&r.type==='basic')await c.put(e.request,r.clone());return r;}));});
+self.addEventListener('fetch',e=>{
+ const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==self.location.origin||!u.pathname.startsWith(new URL('./',self.location.href).pathname))return;
+ e.respondWith(caches.open(CACHE).then(async c=>{
+  const network=async()=>{const r=await fetch(e.request);if(r.ok&&r.type==='basic')await c.put(e.request,r.clone());return r;};
+  const code=e.request.mode==='navigate'||/\.(html|js|css|json)$/.test(u.pathname);
+  if(code){try{return await network()}catch(err){const hit=await c.match(e.request);if(hit)return hit;throw err;}}
+  const hit=await c.match(e.request);return hit||network();
+ }));
+});

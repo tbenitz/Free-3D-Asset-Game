@@ -1,41 +1,32 @@
-# SOUTHLINE — City Drivers
+# SOUTHLINE — City Stories
 
-A standalone, original WebGL city-driving game. No account, API key, npm install, CDN or external asset URL is needed to play. Serve this directory as a static website; the project root is the hosting root.
+An original static Three.js / Rapier open-world city game. No account, API key, npm install, CDN or external asset URLs are required. [Play on GitHub Pages](https://tbenitz.github.io/Free-3D-Asset-Game/?v=2).
 
 ## Play
-
-- Open the hosted index; enter the city, then press **J** to choose a job. **G** opens the garage.
-- **WASD / arrow keys**: steer, accelerate, brake/reverse. **Shift**: boost. **Space**: handbrake and drift. **V**: chase, cabin/hood and aerial camera. **R**: recover. **Esc**: settings.
-- **E** while stopped: exit/enter a car in free drive; collect/drop off a taxi passenger during a taxi event.
-- Career credits, vehicle unlocks, upgrades, reputation, scores and settings are saved locally in the browser.
-
-Ten replayable jobs: three competitive race events, two passenger jobs, express delivery, fragile cargo, drift, pace-car following and time trial. The free-driving mode is always available. Missions launch directly in the car without walking to start points.
+- Enter the city. **P / J** opens the phone: read texts, choose a contact or contract, respond to live calls or choose a career. **Tab** opens the city map. **G** opens the garage.
+- **WASD / arrows**: drive or walk. **Shift**: boost / sprint. **Space**: handbrake. **V**: change camera. **R**: recover. **Esc**: pause/settings.
+- **E** while stopped: enter/exit a vehicle; interact with objectives. On foot, **F** subdues nearby hostile NPCs, and **X** eliminates them in non-graphic arcade combat.
+- Choose citizen, patrol officer or outlaw. Follow live incidents, intercept fleeing vehicles, secure suspects or help residents; alternatively take a score and evade pursuit. Rewards, loot, law/crew reputation, vehicle upgrades and settings persist locally.
+- Twelve driving contracts, seven types of emergent incidents, four walk-in banks, ten playable vehicles, eight rigged human models, 121 city blocks and nine neighborhoods.
 
 ## Development
+Serve with `python -m http.server 8000` from the project directory; visit `http://localhost:8000/`. File:// is not supported.
+- `src/main.js`: renderer, lifecycle, navigation, jobs, HUD, save data.
+- `src/config.js`: neighborhoods, world layout, vehicle profiles, contracts.
+- `src/world.js`: detailed authored modular buildings, walk-in banks, Rapier colliders, instanced scenery and distance-based chunk streaming.
+- `src/actors.js`: vehicle and pedestrian controllers, traffic and rival routes.
+- `src/incidents.js`: dynamic incident generation, factions, NPC crews, getaways, pursuit, rewards and outcomes.
+- `src/phone.js`: contact messages, live calls, career and mission selection.
+- `src/assets.js`: local asset loading and meshopt decoding.
+- `assets/`: optimized architecture, PBR textures, characters, vehicles, lighting and bundled engines.
+- `asset-manifest.json`: licenses, source and local paths, attribution and verified hashes.
+- `sw.js`: same-origin asset caching with network-first code updates.
+- `tools/verify-assets.py`: verify manifest files. `tests/SMOKE.md`: QA notes.
 
-Serve locally using `python -m http.server 8000` from this directory and open `http://localhost:8000/`. File:// is not supported because ES modules, glTF subresources and service workers require a web origin.
+Three.js r170 + Rapier 0.14. Low, Medium and High quality settings scale pixel ratio, detailed-scene range, pedestrians and shadows. Distant architecture uses reduced geometry, including baked texture impostors made from the authored models. WebGL2 required. GitHub Pages serves the root of main with no build step.
 
-- `src/main.js`: application lifecycle, renderer, HUD, jobs and progression.
-- `src/config.js`: world settings, car specs, mission definitions.
-- `src/world.js`: instanced detailed city blocks, streets, collision geometry, lamps/trees and chunk visibility.
-- `src/actors.js`: Rapier-based character/vehicle controller, pedestrians, traffic and rival routes.
-- `src/assets.js`: batched local asset loading and glTF meshopt decoding.
-- `assets/`: local optimized architecture, streets, vehicles, rigged humans, HDR lighting, and third-party engine bundle.
-- `asset-manifest.json`: provenance, licenses, local file paths, source and derivative hashes.
-- `sw.js`: caches verified same-origin resources after use on HTTPS.
-
-Development engine: Three.js r170 + Rapier 0.14. Bundled to ESM so any static server can host it. Graphics quality allows smaller render resolution and a smaller detailed-model/shadow budget. Image maps and geometry are optimized, distant architecture switches to reduced geometry, repeated static scenery is instanced, and distant pedestrians are culled. WebGL2 required. Run `python tools/verify-assets.py` to check every asset against the manifest.
-
-## Assets and licensing
-
-The free Quaternius Downtown City MegaKit supplies authored detailed, textured architecture, pavement, roads and street details. Microsoft Rocketbox via Avatar Studio supplies realistic rigged animated people. Khronos Car Concept supplies the detailed lead car; five AI-generated CC0 Mint models supply traffic and optional cars. Poly Haven supplies HDRIs, a streetlamp and tree assets. No commercial game assets are reused. Credits and required third-party notices are in the manifest and licenses directory.
-
-Car Concept by Eric Chadwick / Darmstadt Graphics Group GmbH, CC BY 4.0, modified. Microsoft Rocketbox is MIT, copyright Microsoft 2020. Quaternius and used Poly Haven/Mint assets are CC0. This project is not affiliated with the cited asset authors or any commercial game franchise.
-
-## Deployment
-
-GitHub Pages: Settings → Pages → Deploy from a branch → main, root. No build pipeline or Git LFS is required. Existing repository history is preserved; the previous contents are also retained on the archive branch.
+## Assets and licenses
+Includes Quaternius Downtown City MegaKit, Microsoft Rocketbox/Avatar Studio rigged people and motion clips, detailed Poly Haven apartment and factory modules, street furniture, textures and photograph-based HDR environments, Khronos Car Concept (Eric Chadwick / Darmstadt Graphics Group GmbH, CC BY 4.0, modified), and the detailed Executive Sport sedan (SRT Performance, CC BY 4.0, modified). Secondary vehicle assets include CC0 Mint AI-generated models. Exact provenance, modifications, attribution, and third-party notices are in the asset manifest and licenses directory. No assets from commercial game franchises are used.
 
 ## Scope
-
-This is a browser-scale game, not a recreation of a commercial game or a full AAA open world. Walking, vehicle entry, traffic and motion-captured pedestrian activity are functional; interiors are modeled in the hero car and represented by the asset kit's window imagery rather than all buildings being traversable. Performance depends on GPU and browser; choose Low for Chromebook.
+This is a browser-scale original game, not a AAA commercial game's reproduction. The four banks have walk-in interiors; most other buildings have solid exterior colliders and illustrated/reflective windows, not full interiors. Combat and city incidents are arcade abstractions. Choose Low on integrated graphics. Actual Chromebook frame rate must be measured on that hardware.
