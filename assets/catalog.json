@@ -5,7 +5,10 @@
     "label": "Brick Plain 3",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
     "existing": true,
-    "code": "A001"
+    "code": "A001",
+    "path": "assets/environment/Brick_Plain_3.gltf",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Brick_Window_CurvedDouble",
@@ -13,7 +16,10 @@
     "label": "Brick Window Curveddouble",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
     "existing": true,
-    "code": "A002"
+    "code": "A002",
+    "path": "assets/environment/Brick_Window_CurvedDouble.gltf",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Building_Brownstone",
@@ -21,7 +27,10 @@
     "label": "Building Brownstone",
     "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
     "existing": true,
-    "code": "A003"
+    "code": "A003",
+    "path": "assets/environment/Building_Brownstone.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Building_Large_2",
@@ -29,7 +38,10 @@
     "label": "Building Large 2",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
     "existing": true,
-    "code": "A004"
+    "code": "A004",
+    "path": "assets/environment/Building_Large_2.gltf",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Building_Medium_2_001",
@@ -37,7 +49,10 @@
     "label": "Building Medium 2 001",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
     "existing": true,
-    "code": "A005"
+    "code": "A005",
+    "path": "assets/environment/Building_Medium_2_001.gltf",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Building_Midrise",
@@ -45,7 +60,10 @@
     "label": "Building Midrise",
     "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
     "existing": true,
-    "code": "A006"
+    "code": "A006",
+    "path": "assets/environment/Building_Midrise.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Building_Small_1",
@@ -53,7 +71,10 @@
     "label": "Building Small 1",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
     "existing": true,
-    "code": "A007"
+    "code": "A007",
+    "path": "assets/environment/Building_Small_1.gltf",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Building_Works",
@@ -61,7 +82,10 @@
     "label": "Building Works",
     "source": "https://polyhaven.com/a/modular_factory_facade",
     "existing": true,
-    "code": "A008"
+    "code": "A008",
+    "path": "assets/environment/Building_Works.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Cornice_Brick_Center",
@@ -69,35 +93,50 @@
     "label": "Cornice Brick Center",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
     "existing": true,
-    "code": "A009"
+    "code": "A009",
+    "path": "assets/environment/Cornice_Brick_Center.gltf",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Door_1",
     "category": "Buildings",
     "label": "Door 1",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
-    "code": "A010"
+    "code": "A010",
+    "path": "assets/environment/Door_1.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Door_2",
     "category": "Buildings",
     "label": "Door 2",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
-    "code": "A011"
+    "code": "A011",
+    "path": "assets/environment/Door_2.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Door_3",
     "category": "Buildings",
     "label": "Door 3",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
-    "code": "A012"
+    "code": "A012",
+    "path": "assets/environment/Door_3.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "DoorFrame_Wooden",
     "category": "Buildings",
     "label": "DoorFrame Wooden",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
-    "code": "A013"
+    "code": "A013",
+    "path": "assets/environment/DoorFrame_Wooden.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Metal_FullWindow",
@@ -105,7 +144,10 @@
     "label": "Metal Fullwindow",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
     "existing": true,
-    "code": "A014"
+    "code": "A014",
+    "path": "assets/environment/Metal_FullWindow.gltf",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Roof_4x4",
@@ -113,14 +155,20 @@
     "label": "Roof 4X4",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
     "existing": true,
-    "code": "A015"
+    "code": "A015",
+    "path": "assets/environment/Roof_4x4.gltf",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Roof_Slate_Center",
     "category": "Buildings",
     "label": "Roof Slate Center",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
-    "code": "A016"
+    "code": "A016",
+    "path": "assets/environment/Roof_Slate_Center.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Trim_FirstFloor_Window_001",
@@ -128,119 +176,170 @@
     "label": "Trim Firstfloor Window 001",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
     "existing": true,
-    "code": "A017"
+    "code": "A017",
+    "path": "assets/environment/Trim_FirstFloor_Window_001.gltf",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "medical_box",
     "category": "Gameplay",
     "label": "Medical Box",
     "source": "https://polyhaven.com/a/medical_box",
-    "code": "A018"
+    "code": "A018",
+    "path": "assets/environment/medical_box.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "service_pistol",
     "category": "Gameplay",
     "label": "Service Pistol",
     "source": "https://polyhaven.com/a/service_pistol",
-    "code": "A019"
+    "code": "A019",
+    "path": "assets/environment/service_pistol.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "wheelchair_01",
     "category": "Gameplay",
     "label": "Wheelchair 01",
     "source": "https://polyhaven.com/a/wheelchair_01",
-    "code": "A020"
+    "code": "A020",
+    "path": "assets/environment/wheelchair_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "fire_alarm",
     "category": "Garage",
     "label": "Fire Alarm",
     "source": "https://polyhaven.com/a/fire_alarm",
-    "code": "A021"
+    "code": "A021",
+    "path": "assets/environment/fire_alarm.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "industrial_storage_cart",
     "category": "Garage",
     "label": "Industrial Storage Cart",
     "source": "https://polyhaven.com/a/industrial_storage_cart",
-    "code": "A022"
+    "code": "A022",
+    "path": "assets/environment/industrial_storage_cart.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "korean_fire_extinguisher_01",
     "category": "Garage",
     "label": "Korean Fire Extinguisher 01",
     "source": "https://polyhaven.com/a/korean_fire_extinguisher_01",
-    "code": "A023"
+    "code": "A023",
+    "path": "assets/environment/korean_fire_extinguisher_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "metal_jerrycan",
     "category": "Garage",
     "label": "Metal Jerrycan",
     "source": "https://polyhaven.com/a/metal_jerrycan",
-    "code": "A024"
+    "code": "A024",
+    "path": "assets/environment/metal_jerrycan.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "metal_tool_chest",
     "category": "Garage",
     "label": "Metal Tool Chest",
     "source": "https://polyhaven.com/a/metal_tool_chest",
-    "code": "A025"
+    "code": "A025",
+    "path": "assets/environment/metal_tool_chest.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "metal_toolbox",
     "category": "Garage",
     "label": "Metal Toolbox",
     "source": "https://polyhaven.com/a/metal_toolbox",
-    "code": "A026"
+    "code": "A026",
+    "path": "assets/environment/metal_toolbox.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "old_tyre",
     "category": "Garage",
     "label": "Old Tyre",
     "source": "https://polyhaven.com/a/old_tyre",
-    "code": "A027"
+    "code": "A027",
+    "path": "assets/environment/old_tyre.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "portable_generator",
     "category": "Garage",
     "label": "Portable Generator",
     "source": "https://polyhaven.com/a/portable_generator",
-    "code": "A028"
+    "code": "A028",
+    "path": "assets/environment/portable_generator.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "portable_welding_cart",
     "category": "Garage",
     "label": "Portable Welding Cart",
     "source": "https://polyhaven.com/a/portable_welding_cart",
-    "code": "A029"
+    "code": "A029",
+    "path": "assets/environment/portable_welding_cart.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "rollershutter_door",
     "category": "Garage",
     "label": "Rollershutter Door",
     "source": "https://polyhaven.com/a/rollershutter_door",
-    "code": "A030"
+    "code": "A030",
+    "path": "assets/environment/rollershutter_door.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "steel_frame_shelves_01",
     "category": "Garage",
     "label": "Steel Frame Shelves 01",
     "source": "https://polyhaven.com/a/steel_frame_shelves_01",
-    "code": "A031"
+    "code": "A031",
+    "path": "assets/environment/steel_frame_shelves_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "tire_pump",
     "category": "Garage",
     "label": "Tire Pump",
     "source": "https://polyhaven.com/a/tire_pump",
-    "code": "A032"
+    "code": "A032",
+    "path": "assets/environment/tire_pump.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "tool_cart",
     "category": "Garage",
     "label": "Tool Cart",
     "source": "https://polyhaven.com/a/tool_cart",
-    "code": "A033"
+    "code": "A033",
+    "path": "assets/environment/tool_cart.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "wooden_crate_01",
@@ -248,56 +347,80 @@
     "label": "Wooden Crate 01",
     "source": "https://polyhaven.com/a/wooden_crate_01",
     "existing": true,
-    "code": "A034"
+    "code": "A034",
+    "path": "assets/environment/wooden_crate_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "wooden_ladder",
     "category": "Garage",
     "label": "Wooden Ladder",
     "source": "https://polyhaven.com/a/wooden_ladder",
-    "code": "A035"
+    "code": "A035",
+    "path": "assets/environment/wooden_ladder.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "boulder_01",
     "category": "Garden",
     "label": "Boulder 01",
     "source": "https://polyhaven.com/a/boulder_01",
-    "code": "A036"
+    "code": "A036",
+    "path": "assets/environment/boulder_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "compost_bags",
     "category": "Garden",
     "label": "Compost Bags",
     "source": "https://polyhaven.com/a/compost_bags",
-    "code": "A037"
+    "code": "A037",
+    "path": "assets/environment/compost_bags.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "fern_02",
     "category": "Garden",
     "label": "Fern 02",
     "source": "https://polyhaven.com/a/fern_02",
-    "code": "A038"
+    "code": "A038",
+    "path": "assets/environment/fern_02.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "garden_gnome",
     "category": "Garden",
     "label": "Garden Gnome",
     "source": "https://polyhaven.com/a/garden_gnome",
-    "code": "A039"
+    "code": "A039",
+    "path": "assets/environment/garden_gnome.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "garden_hose_wall_mounted_01",
     "category": "Garden",
     "label": "Garden Hose Wall Mounted 01",
     "source": "https://polyhaven.com/a/garden_hose_wall_mounted_01",
-    "code": "A040"
+    "code": "A040",
+    "path": "assets/environment/garden_hose_wall_mounted_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "garden_sprinkler_01",
     "category": "Garden",
     "label": "Garden Sprinkler 01",
     "source": "https://polyhaven.com/a/garden_sprinkler_01",
-    "code": "A041"
+    "code": "A041",
+    "path": "assets/environment/garden_sprinkler_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "outdoor_table_chair_set_01",
@@ -305,14 +428,20 @@
     "label": "Outdoor Table Chair Set 01",
     "source": "https://polyhaven.com/a/outdoor_table_chair_set_01",
     "existing": true,
-    "code": "A042"
+    "code": "A042",
+    "path": "assets/environment/outdoor_table_chair_set_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "pachira_aquatica_01",
     "category": "Garden",
     "label": "Pachira Aquatica 01",
     "source": "https://polyhaven.com/a/pachira_aquatica_01",
-    "code": "A043"
+    "code": "A043",
+    "path": "assets/environment/pachira_aquatica_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "painted_wooden_bench",
@@ -320,105 +449,150 @@
     "label": "Painted Wooden Bench",
     "source": "https://polyhaven.com/a/painted_wooden_bench",
     "existing": true,
-    "code": "A044"
+    "code": "A044",
+    "path": "assets/environment/painted_wooden_bench.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "planter_box_01",
     "category": "Garden",
     "label": "Planter Box 01",
     "source": "https://polyhaven.com/a/planter_box_01",
-    "code": "A045"
+    "code": "A045",
+    "path": "assets/environment/planter_box_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "planter_box_02",
     "category": "Garden",
     "label": "Planter Box 02",
     "source": "https://polyhaven.com/a/planter_box_02",
-    "code": "A046"
+    "code": "A046",
+    "path": "assets/environment/planter_box_02.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "planter_box_03",
     "category": "Garden",
     "label": "Planter Box 03",
     "source": "https://polyhaven.com/a/planter_box_03",
-    "code": "A047"
+    "code": "A047",
+    "path": "assets/environment/planter_box_03.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "planter_pot_clay",
     "category": "Garden",
     "label": "Planter Pot Clay",
     "source": "https://polyhaven.com/a/planter_pot_clay",
-    "code": "A048"
+    "code": "A048",
+    "path": "assets/environment/planter_pot_clay.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "plastic_monobloc_chair_01",
     "category": "Garden",
     "label": "Plastic Monobloc Chair 01",
     "source": "https://polyhaven.com/a/plastic_monobloc_chair_01",
-    "code": "A049"
+    "code": "A049",
+    "path": "assets/environment/plastic_monobloc_chair_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "potted_plant_01",
     "category": "Garden",
     "label": "Potted Plant 01",
     "source": "https://polyhaven.com/a/potted_plant_01",
-    "code": "A050"
+    "code": "A050",
+    "path": "assets/environment/potted_plant_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "potted_plant_02",
     "category": "Garden",
     "label": "Potted Plant 02",
     "source": "https://polyhaven.com/a/potted_plant_02",
-    "code": "A051"
+    "code": "A051",
+    "path": "assets/environment/potted_plant_02.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "potted_plant_04",
     "category": "Garden",
     "label": "Potted Plant 04",
     "source": "https://polyhaven.com/a/potted_plant_04",
-    "code": "A052"
+    "code": "A052",
+    "path": "assets/environment/potted_plant_04.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "rock_moss_set_01",
     "category": "Garden",
     "label": "Rock Moss Set 01",
     "source": "https://polyhaven.com/a/rock_moss_set_01",
-    "code": "A053"
+    "code": "A053",
+    "path": "assets/environment/rock_moss_set_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "shrub_01",
     "category": "Garden",
     "label": "Shrub 01",
     "source": "https://polyhaven.com/a/shrub_01",
-    "code": "A054"
+    "code": "A054",
+    "path": "assets/environment/shrub_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "shrub_02",
     "category": "Garden",
     "label": "Shrub 02",
     "source": "https://polyhaven.com/a/shrub_02",
-    "code": "A055"
+    "code": "A055",
+    "path": "assets/environment/shrub_02.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "shrub_03",
     "category": "Garden",
     "label": "Shrub 03",
     "source": "https://polyhaven.com/a/shrub_03",
-    "code": "A056"
+    "code": "A056",
+    "path": "assets/environment/shrub_03.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "shrub_04",
     "category": "Garden",
     "label": "Shrub 04",
     "source": "https://polyhaven.com/a/shrub_04",
-    "code": "A057"
+    "code": "A057",
+    "path": "assets/environment/shrub_04.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "stone_fire_pit",
     "category": "Garden",
     "label": "Stone Fire Pit",
     "source": "https://polyhaven.com/a/stone_fire_pit",
-    "code": "A058"
+    "code": "A058",
+    "path": "assets/environment/stone_fire_pit.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "tree_small_02",
@@ -426,63 +600,90 @@
     "label": "Tree Small 02",
     "source": "https://polyhaven.com/a/tree_small_02",
     "existing": true,
-    "code": "A059"
+    "code": "A059",
+    "path": "assets/environment/tree_small_02.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "tree_stump_01",
     "category": "Garden",
     "label": "Tree Stump 01",
     "source": "https://polyhaven.com/a/tree_stump_01",
-    "code": "A060"
+    "code": "A060",
+    "path": "assets/environment/tree_stump_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "watering_can_metal_01",
     "category": "Garden",
     "label": "Watering Can Metal 01",
     "source": "https://polyhaven.com/a/watering_can_metal_01",
-    "code": "A061"
+    "code": "A061",
+    "path": "assets/environment/watering_can_metal_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "wooden_picnic_table",
     "category": "Garden",
     "label": "Wooden Picnic Table",
     "source": "https://polyhaven.com/a/wooden_picnic_table",
-    "code": "A062"
+    "code": "A062",
+    "path": "assets/environment/wooden_picnic_table.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "ceiling_fan",
     "category": "Home",
     "label": "Ceiling Fan",
     "source": "https://polyhaven.com/a/ceiling_fan",
-    "code": "A063"
+    "code": "A063",
+    "path": "assets/environment/ceiling_fan.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "dining_chair_02",
     "category": "Home",
     "label": "Dining Chair 02",
     "source": "https://polyhaven.com/a/dining_chair_02",
-    "code": "A064"
+    "code": "A064",
+    "path": "assets/environment/dining_chair_02.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "dining_table",
     "category": "Home",
     "label": "Dining Table",
     "source": "https://polyhaven.com/a/dining_table",
-    "code": "A065"
+    "code": "A065",
+    "path": "assets/environment/dining_table.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "drawer_cabinet",
     "category": "Home",
     "label": "Drawer Cabinet",
     "source": "https://polyhaven.com/a/drawer_cabinet",
-    "code": "A066"
+    "code": "A066",
+    "path": "assets/environment/drawer_cabinet.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "electric_stove",
     "category": "Home",
     "label": "Electric Stove",
     "source": "https://polyhaven.com/a/electric_stove",
-    "code": "A067"
+    "code": "A067",
+    "path": "assets/environment/electric_stove.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "metal_office_desk",
@@ -490,119 +691,170 @@
     "label": "Metal Office Desk",
     "source": "https://polyhaven.com/a/metal_office_desk",
     "existing": true,
-    "code": "A068"
+    "code": "A068",
+    "path": "assets/environment/metal_office_desk.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "modern_arm_chair_01",
     "category": "Home",
     "label": "Modern Arm Chair 01",
     "source": "https://polyhaven.com/a/modern_arm_chair_01",
-    "code": "A069"
+    "code": "A069",
+    "path": "assets/environment/modern_arm_chair_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "modern_ceiling_lamp_01",
     "category": "Home",
     "label": "Modern Ceiling Lamp 01",
     "source": "https://polyhaven.com/a/modern_ceiling_lamp_01",
-    "code": "A070"
+    "code": "A070",
+    "path": "assets/environment/modern_ceiling_lamp_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "modern_coffee_table_01",
     "category": "Home",
     "label": "Modern Coffee Table 01",
     "source": "https://polyhaven.com/a/modern_coffee_table_01",
-    "code": "A071"
+    "code": "A071",
+    "path": "assets/environment/modern_coffee_table_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "modern_wooden_cabinet",
     "category": "Home",
     "label": "Modern Wooden Cabinet",
     "source": "https://polyhaven.com/a/modern_wooden_cabinet",
-    "code": "A072"
+    "code": "A072",
+    "path": "assets/environment/modern_wooden_cabinet.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "old_bed_frame",
     "category": "Home",
     "label": "Old Bed Frame",
     "source": "https://polyhaven.com/a/old_bed_frame",
-    "code": "A073"
+    "code": "A073",
+    "path": "assets/environment/old_bed_frame.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "sofa_02",
     "category": "Home",
     "label": "Sofa 02",
     "source": "https://polyhaven.com/a/sofa_02",
-    "code": "A074"
+    "code": "A074",
+    "path": "assets/environment/sofa_02.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "television_02",
     "category": "Home",
     "label": "Television 02",
     "source": "https://polyhaven.com/a/television_02",
-    "code": "A075"
+    "code": "A075",
+    "path": "assets/environment/television_02.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "vintage_microwave",
     "category": "Home",
     "label": "Vintage Microwave",
     "source": "https://polyhaven.com/a/vintage_microwave",
-    "code": "A076"
+    "code": "A076",
+    "path": "assets/environment/vintage_microwave.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "wall_clock",
     "category": "Home",
     "label": "Wall Clock",
     "source": "https://polyhaven.com/a/wall_clock",
-    "code": "A077"
+    "code": "A077",
+    "path": "assets/environment/wall_clock.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "wooden_bookshelf_worn",
     "category": "Home",
     "label": "Wooden Bookshelf Worn",
     "source": "https://polyhaven.com/a/wooden_bookshelf_worn",
-    "code": "A078"
+    "code": "A078",
+    "path": "assets/environment/wooden_bookshelf_worn.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "blue-suburban-house",
     "category": "Houses",
     "label": "Blue Suburban House",
     "source": "https://mint.gg/free-3d-models/blue-suburban-house",
-    "code": "A079"
+    "code": "A079",
+    "path": "assets/environment/blue-suburban-house.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "craftsman-bungalow-house",
     "category": "Houses",
     "label": "Craftsman Bungalow House",
     "source": "https://mint.gg/free-3d-models/craftsman-bungalow-house",
-    "code": "A080"
+    "code": "A080",
+    "path": "assets/environment/craftsman-bungalow-house.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "house-with-garage",
     "category": "Houses",
     "label": "House With Garage",
     "source": "https://mint.gg/free-3d-models/house-with-garage",
-    "code": "A081"
+    "code": "A081",
+    "path": "assets/environment/house-with-garage.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "ranch-style-house",
     "category": "Houses",
     "label": "Ranch Style House",
     "source": "https://mint.gg/free-3d-models/ranch-style-house",
-    "code": "A082"
+    "code": "A082",
+    "path": "assets/environment/ranch-style-house.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "concrete_road_barrier",
     "category": "Street",
     "label": "Concrete Road Barrier",
     "source": "https://polyhaven.com/a/concrete_road_barrier",
-    "code": "A083"
+    "code": "A083",
+    "path": "assets/environment/concrete_road_barrier.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "concrete_road_barrier_02",
     "category": "Street",
     "label": "Concrete Road Barrier 02",
     "source": "https://polyhaven.com/a/concrete_road_barrier_02",
-    "code": "A084"
+    "code": "A084",
+    "path": "assets/environment/concrete_road_barrier_02.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "covered_car",
@@ -610,14 +862,20 @@
     "label": "Covered Car",
     "source": "https://polyhaven.com/a/covered_car",
     "existing": true,
-    "code": "A085"
+    "code": "A085",
+    "path": "assets/environment/covered_car.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "exterior_aircon_unit",
     "category": "Street",
     "label": "Exterior Aircon Unit",
     "source": "https://polyhaven.com/a/exterior_aircon_unit",
-    "code": "A086"
+    "code": "A086",
+    "path": "assets/environment/exterior_aircon_unit.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "fire_hydrant",
@@ -625,28 +883,40 @@
     "label": "Fire Hydrant",
     "source": "https://polyhaven.com/a/fire_hydrant",
     "existing": true,
-    "code": "A087"
+    "code": "A087",
+    "path": "assets/environment/fire_hydrant.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "flood_lights",
     "category": "Street",
     "label": "Flood Lights",
     "source": "https://polyhaven.com/a/flood_lights",
-    "code": "A088"
+    "code": "A088",
+    "path": "assets/environment/flood_lights.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "hand_truck",
     "category": "Street",
     "label": "Hand Truck",
     "source": "https://polyhaven.com/a/hand_truck",
-    "code": "A089"
+    "code": "A089",
+    "path": "assets/environment/hand_truck.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "korean_public_payphone_01",
     "category": "Street",
     "label": "Korean Public Payphone 01",
     "source": "https://polyhaven.com/a/korean_public_payphone_01",
-    "code": "A090"
+    "code": "A090",
+    "path": "assets/environment/korean_public_payphone_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "metal_trash_can",
@@ -654,7 +924,10 @@
     "label": "Metal Trash Can",
     "source": "https://polyhaven.com/a/metal_trash_can",
     "existing": true,
-    "code": "A091"
+    "code": "A091",
+    "path": "assets/environment/metal_trash_can.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "modular_chainlink_fence",
@@ -662,42 +935,60 @@
     "label": "Modular Chainlink Fence",
     "source": "https://polyhaven.com/a/modular_chainlink_fence",
     "existing": true,
-    "code": "A092"
+    "code": "A092",
+    "path": "assets/environment/modular_chainlink_fence.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "modular_electricity_poles",
     "category": "Street",
     "label": "Modular Electricity Poles",
     "source": "https://polyhaven.com/a/modular_electricity_poles",
-    "code": "A093"
+    "code": "A093",
+    "path": "assets/environment/modular_electricity_poles.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "modular_fire_escape",
     "category": "Street",
     "label": "Modular Fire Escape",
     "source": "https://polyhaven.com/a/modular_fire_escape",
-    "code": "A094"
+    "code": "A094",
+    "path": "assets/environment/modular_fire_escape.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "modular_street_seating",
     "category": "Street",
     "label": "Modular Street Seating",
     "source": "https://polyhaven.com/a/modular_street_seating",
-    "code": "A095"
+    "code": "A095",
+    "path": "assets/environment/modular_street_seating.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "modular_wooden_pier",
     "category": "Street",
     "label": "Modular Wooden Pier",
     "source": "https://polyhaven.com/a/modular_wooden_pier",
-    "code": "A096"
+    "code": "A096",
+    "path": "assets/environment/modular_wooden_pier.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "power_box_01",
     "category": "Street",
     "label": "Power Box 01",
     "source": "https://polyhaven.com/a/power_box_01",
-    "code": "A097"
+    "code": "A097",
+    "path": "assets/environment/power_box_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Prop_ACUnit",
@@ -705,7 +996,10 @@
     "label": "Prop Acunit",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
     "existing": true,
-    "code": "A098"
+    "code": "A098",
+    "path": "assets/environment/Prop_ACUnit.gltf",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Prop_Bollard",
@@ -713,7 +1007,10 @@
     "label": "Prop Bollard",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
     "existing": true,
-    "code": "A099"
+    "code": "A099",
+    "path": "assets/environment/Prop_Bollard.gltf",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Prop_Drain",
@@ -721,7 +1018,10 @@
     "label": "Prop Drain",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
     "existing": true,
-    "code": "A100"
+    "code": "A100",
+    "path": "assets/environment/Prop_Drain.gltf",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Prop_ManholeCover",
@@ -729,7 +1029,10 @@
     "label": "Prop Manholecover",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
     "existing": true,
-    "code": "A101"
+    "code": "A101",
+    "path": "assets/environment/Prop_ManholeCover.gltf",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Prop_Planter_Single",
@@ -737,21 +1040,30 @@
     "label": "Prop Planter Single",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
     "existing": true,
-    "code": "A102"
+    "code": "A102",
+    "path": "assets/environment/Prop_Planter_Single.gltf",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "security_camera_01",
     "category": "Street",
     "label": "Security Camera 01",
     "source": "https://polyhaven.com/a/security_camera_01",
-    "code": "A103"
+    "code": "A103",
+    "path": "assets/environment/security_camera_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "security_light",
     "category": "Street",
     "label": "Security Light",
     "source": "https://polyhaven.com/a/security_light",
-    "code": "A104"
+    "code": "A104",
+    "path": "assets/environment/security_light.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Sidewalk_Straight_3m",
@@ -759,7 +1071,10 @@
     "label": "Sidewalk Straight 3M",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
     "existing": true,
-    "code": "A105"
+    "code": "A105",
+    "path": "assets/environment/Sidewalk_Straight_3m.gltf",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Street_2Lane",
@@ -767,7 +1082,10 @@
     "label": "Street 2Lane",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
     "existing": true,
-    "code": "A106"
+    "code": "A106",
+    "path": "assets/environment/Street_2Lane.gltf",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Street_4Lane",
@@ -775,7 +1093,10 @@
     "label": "Street 4Lane",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
     "existing": true,
-    "code": "A107"
+    "code": "A107",
+    "path": "assets/environment/Street_4Lane.gltf",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Street_4WayIntersection",
@@ -783,7 +1104,10 @@
     "label": "Street 4Wayintersection",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
     "existing": true,
-    "code": "A108"
+    "code": "A108",
+    "path": "assets/environment/Street_4WayIntersection.gltf",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Street_Asphalt_6x6",
@@ -791,7 +1115,10 @@
     "label": "Street Asphalt 6X6",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
     "existing": true,
-    "code": "A109"
+    "code": "A109",
+    "path": "assets/environment/Street_Asphalt_6x6.gltf",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "street_lamp_01",
@@ -799,14 +1126,20 @@
     "label": "Street Lamp 01",
     "source": "https://polyhaven.com/a/street_lamp_01",
     "existing": true,
-    "code": "A110"
+    "code": "A110",
+    "path": "assets/environment/street_lamp_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "street_lamp_02",
     "category": "Street",
     "label": "Street Lamp 02",
     "source": "https://polyhaven.com/a/street_lamp_02",
-    "code": "A111"
+    "code": "A111",
+    "path": "assets/environment/street_lamp_02.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "Street_TIntersection",
@@ -814,35 +1147,50 @@
     "label": "Street Tintersection",
     "source": "https://quaternius.com/packs/downtowncitymegakit.html",
     "existing": true,
-    "code": "A112"
+    "code": "A112",
+    "path": "assets/environment/Street_TIntersection.gltf",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "trashbag",
     "category": "Street",
     "label": "Trashbag",
     "source": "https://polyhaven.com/a/trashbag",
-    "code": "A113"
+    "code": "A113",
+    "path": "assets/environment/trashbag.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "utility_box_01",
     "category": "Street",
     "label": "Utility Box 01",
     "source": "https://polyhaven.com/a/utility_box_01",
-    "code": "A114"
+    "code": "A114",
+    "path": "assets/environment/utility_box_01.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "utility_box_02",
     "category": "Street",
     "label": "Utility Box 02",
     "source": "https://polyhaven.com/a/utility_box_02",
-    "code": "A115"
+    "code": "A115",
+    "path": "assets/environment/utility_box_02.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "water_manhole_cover",
     "category": "Street",
     "label": "Water Manhole Cover",
     "source": "https://polyhaven.com/a/water_manhole_cover",
-    "code": "A116"
+    "code": "A116",
+    "path": "assets/environment/water_manhole_cover.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "area-rug",
@@ -850,7 +1198,10 @@
     "label": "Area Rug",
     "source": "https://mint.gg/free-3d-models/area-rug",
     "existing": false,
-    "code": "A117"
+    "code": "A117",
+    "path": "assets/environment/area-rug.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "bedroom-wardrobe",
@@ -858,7 +1209,10 @@
     "label": "Bedroom Wardrobe",
     "source": "https://mint.gg/free-3d-models/bedroom-wardrobe",
     "existing": false,
-    "code": "A118"
+    "code": "A118",
+    "path": "assets/environment/bedroom-wardrobe.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "double-bed-with-headboard",
@@ -866,7 +1220,10 @@
     "label": "Double Bed With Headboard",
     "source": "https://mint.gg/free-3d-models/double-bed-with-headboard",
     "existing": false,
-    "code": "A119"
+    "code": "A119",
+    "path": "assets/environment/double-bed-with-headboard.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "modern-freestanding-bathtub",
@@ -874,7 +1231,10 @@
     "label": "Modern Freestanding Bathtub",
     "source": "https://mint.gg/free-3d-models/modern-freestanding-bathtub",
     "existing": false,
-    "code": "A120"
+    "code": "A120",
+    "path": "assets/environment/modern-freestanding-bathtub.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "stainless-steel-kitchen-sink",
@@ -882,7 +1242,10 @@
     "label": "Stainless Steel Kitchen Sink",
     "source": "https://mint.gg/free-3d-models/stainless-steel-kitchen-sink",
     "existing": false,
-    "code": "A121"
+    "code": "A121",
+    "path": "assets/environment/stainless-steel-kitchen-sink.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "white-porcelain-toilet",
@@ -890,7 +1253,10 @@
     "label": "White Porcelain Toilet",
     "source": "https://mint.gg/free-3d-models/white-porcelain-toilet",
     "existing": false,
-    "code": "A122"
+    "code": "A122",
+    "path": "assets/environment/white-porcelain-toilet.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "white-top-freezer-refrigerator",
@@ -898,7 +1264,10 @@
     "label": "White Top Freezer Refrigerator",
     "source": "https://mint.gg/free-3d-models/white-top-freezer-refrigerator",
     "existing": false,
-    "code": "A123"
+    "code": "A123",
+    "path": "assets/environment/white-top-freezer-refrigerator.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
   },
   {
     "id": "wooden-bathroom-vanity",
@@ -906,6 +1275,3455 @@
     "label": "Wooden Bathroom Vanity",
     "source": "https://mint.gg/free-3d-models/wooden-bathroom-vanity",
     "existing": false,
-    "code": "A124"
+    "code": "A124",
+    "path": "assets/environment/wooden-bathroom-vanity.glb",
+    "lazy": false,
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "aisha_formal",
+    "label": "Aisha Formal",
+    "category": "Characters",
+    "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+    "license": "MIT",
+    "path": "assets/characters/aisha_formal.glb",
+    "lazy": false,
+    "code": "A125"
+  },
+  {
+    "id": "andre_casual",
+    "label": "Andre Casual",
+    "category": "Characters",
+    "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+    "license": "MIT",
+    "path": "assets/characters/andre_casual.glb",
+    "lazy": false,
+    "code": "A126"
+  },
+  {
+    "id": "arjun_smart",
+    "label": "Arjun Smart",
+    "category": "Characters",
+    "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+    "license": "MIT",
+    "path": "assets/characters/arjun_smart.glb",
+    "lazy": false,
+    "code": "A127"
+  },
+  {
+    "id": "carlos_casual",
+    "label": "Carlos Casual",
+    "category": "Characters",
+    "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+    "license": "MIT",
+    "path": "assets/characters/carlos_casual.glb",
+    "lazy": false,
+    "code": "A128"
+  },
+  {
+    "id": "emma_casual",
+    "label": "Emma Casual",
+    "category": "Characters",
+    "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+    "license": "MIT",
+    "path": "assets/characters/emma_casual.glb",
+    "lazy": false,
+    "code": "A129"
+  },
+  {
+    "id": "ethan_casual",
+    "label": "Ethan Casual",
+    "category": "Characters",
+    "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+    "license": "MIT",
+    "path": "assets/characters/ethan_casual.glb",
+    "lazy": false,
+    "code": "A130"
+  },
+  {
+    "id": "hannah_casual",
+    "label": "Hannah Casual",
+    "category": "Characters",
+    "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+    "license": "MIT",
+    "path": "assets/characters/hannah_casual.glb",
+    "lazy": false,
+    "code": "A131"
+  },
+  {
+    "id": "kenji_formal",
+    "label": "Kenji Formal",
+    "category": "Characters",
+    "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+    "license": "MIT",
+    "path": "assets/characters/kenji_formal.glb",
+    "lazy": false,
+    "code": "A132"
+  },
+  {
+    "id": "marcus_formal",
+    "label": "Marcus Formal",
+    "category": "Characters",
+    "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+    "license": "MIT",
+    "path": "assets/characters/marcus_formal.glb",
+    "lazy": false,
+    "code": "A133"
+  },
+  {
+    "id": "mei_casual",
+    "label": "Mei Casual",
+    "category": "Characters",
+    "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+    "license": "MIT",
+    "path": "assets/characters/mei_casual.glb",
+    "lazy": false,
+    "code": "A134"
+  },
+  {
+    "id": "noah_smart",
+    "label": "Noah Smart",
+    "category": "Characters",
+    "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+    "license": "MIT",
+    "path": "assets/characters/noah_smart.glb",
+    "lazy": false,
+    "code": "A135"
+  },
+  {
+    "id": "olivia_smart",
+    "label": "Olivia Smart",
+    "category": "Characters",
+    "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+    "license": "MIT",
+    "path": "assets/characters/olivia_smart.glb",
+    "lazy": false,
+    "code": "A136"
+  },
+  {
+    "id": "priya_casual",
+    "label": "Priya Casual",
+    "category": "Characters",
+    "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+    "license": "MIT",
+    "path": "assets/characters/priya_casual.glb",
+    "lazy": false,
+    "code": "A137"
+  },
+  {
+    "id": "sophia_formal",
+    "label": "Sophia Formal",
+    "category": "Characters",
+    "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+    "license": "MIT",
+    "path": "assets/characters/sophia_formal.glb",
+    "lazy": false,
+    "code": "A138"
+  },
+  {
+    "id": "black-and-white-police-car",
+    "label": "Black And White Police Car",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/black-and-white-police-car",
+    "license": "CC0-1.0",
+    "path": "assets/vehicles/black-and-white-police-car.glb",
+    "lazy": false,
+    "code": "A139"
+  },
+  {
+    "id": "black-city-taxi",
+    "label": "Black City Taxi",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/black-city-taxi",
+    "license": "CC0-1.0",
+    "path": "assets/vehicles/black-city-taxi.glb",
+    "lazy": false,
+    "code": "A140"
+  },
+  {
+    "id": "box-ambulance-truck",
+    "label": "Box Ambulance Truck",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/box-ambulance-truck",
+    "license": "CC0-1.0",
+    "path": "assets/vehicles/box-ambulance-truck.glb",
+    "lazy": false,
+    "code": "A141"
+  },
+  {
+    "id": "car-concept",
+    "label": "Car Concept",
+    "category": "Vehicles",
+    "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept",
+    "license": "CC-BY-4.0",
+    "path": "assets/vehicles/car-concept.glb",
+    "lazy": false,
+    "code": "A142"
+  },
+  {
+    "id": "compact-cargo-van",
+    "label": "Compact Cargo Van",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/compact-cargo-van",
+    "license": "CC0-1.0",
+    "path": "assets/vehicles/compact-cargo-van.glb",
+    "lazy": false,
+    "code": "A143"
+  },
+  {
+    "id": "executive-sedan",
+    "label": "Executive Sedan",
+    "category": "Vehicles",
+    "source": "https://sketchfab.com/3d-models/bmw-m4-competition-m-package-5c0a2dafb1ad408d9fc9eeef9aee531b",
+    "license": "CC-BY-4.0",
+    "path": "assets/vehicles/executive-sedan.glb",
+    "lazy": false,
+    "code": "A144"
+  },
+  {
+    "id": "green-sports-car",
+    "label": "Green Sports Car",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/green-sports-car",
+    "license": "CC0-1.0",
+    "path": "assets/vehicles/green-sports-car.glb",
+    "lazy": false,
+    "code": "A145"
+  },
+  {
+    "id": "jdm-tuner-sports-car",
+    "label": "Jdm Tuner Sports Car",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/jdm-tuner-sports-car",
+    "license": "CC0-1.0",
+    "path": "assets/vehicles/jdm-tuner-sports-car.glb",
+    "lazy": false,
+    "code": "A146"
+  },
+  {
+    "id": "matte-black-coupe",
+    "label": "Matte Black Coupe",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/matte-black-coupe",
+    "license": "CC0-1.0",
+    "path": "assets/vehicles/matte-black-coupe.glb",
+    "lazy": false,
+    "code": "A147"
+  },
+  {
+    "id": "purple-sedan-car",
+    "label": "Purple Sedan Car",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/purple-sedan-car",
+    "license": "CC0-1.0",
+    "path": "assets/vehicles/purple-sedan-car.glb",
+    "lazy": false,
+    "code": "A148"
+  },
+  {
+    "id": "1960s-fastback-coupe",
+    "label": "1960S Fastback Coupe",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/1960s-fastback-coupe",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/1960s-fastback-coupe.glb",
+    "lazy": true,
+    "triangles": 16419,
+    "texture": 768,
+    "animations": [],
+    "code": "A149"
+  },
+  {
+    "id": "1980s-boxy-sedan",
+    "label": "1980S Boxy Sedan",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/1980s-boxy-sedan",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/1980s-boxy-sedan.glb",
+    "lazy": true,
+    "triangles": 16509,
+    "texture": 768,
+    "animations": [],
+    "code": "A150"
+  },
+  {
+    "id": "1980s-square-body-pickup",
+    "label": "1980S Square Body Pickup",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/1980s-square-body-pickup",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/1980s-square-body-pickup.glb",
+    "lazy": true,
+    "triangles": 16796,
+    "texture": 768,
+    "animations": [],
+    "code": "A151"
+  },
+  {
+    "id": "1990s-family-sedan",
+    "label": "1990S Family Sedan",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/1990s-family-sedan",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/1990s-family-sedan.glb",
+    "lazy": true,
+    "triangles": 16946,
+    "texture": 768,
+    "animations": [],
+    "code": "A152"
+  },
+  {
+    "id": "ArmChair_01",
+    "label": "Armchair 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/ArmChair_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Kirill Sannikov": "All"
+    },
+    "path": "assets/environment/ArmChair_01.glb",
+    "lazy": true,
+    "triangles": 2137,
+    "texture": 512,
+    "animations": [],
+    "code": "A153"
+  },
+  {
+    "id": "BarberShopChair_01",
+    "label": "Barbershopchair 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/BarberShopChair_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Fernando Quinn": "All"
+    },
+    "path": "assets/environment/BarberShopChair_01.glb",
+    "lazy": true,
+    "triangles": 3325,
+    "texture": 512,
+    "animations": [],
+    "code": "A154"
+  },
+  {
+    "id": "Camera_01",
+    "label": "Camera 01",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/Camera_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Rajil Jose Macatangay": "All"
+    },
+    "path": "assets/environment/Camera_01.glb",
+    "lazy": true,
+    "triangles": 10248,
+    "texture": 512,
+    "animations": [],
+    "code": "A155"
+  },
+  {
+    "id": "ClassicConsole_01",
+    "label": "Classicconsole 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/ClassicConsole_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Kirill Sannikov": "All"
+    },
+    "path": "assets/environment/ClassicConsole_01.glb",
+    "lazy": true,
+    "triangles": 2870,
+    "texture": 512,
+    "animations": [],
+    "code": "A156"
+  },
+  {
+    "id": "ClassicNightstand_01",
+    "label": "Classicnightstand 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/ClassicNightstand_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Kirill Sannikov": "All"
+    },
+    "path": "assets/environment/ClassicNightstand_01.glb",
+    "lazy": true,
+    "triangles": 760,
+    "texture": 512,
+    "animations": [],
+    "code": "A157"
+  },
+  {
+    "id": "CoffeeCart_01",
+    "label": "Coffeecart 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/CoffeeCart_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Joe Seabuhr": "All"
+    },
+    "path": "assets/environment/CoffeeCart_01.glb",
+    "lazy": true,
+    "triangles": 10508,
+    "texture": 512,
+    "animations": [],
+    "code": "A158"
+  },
+  {
+    "id": "CoffeeTable_01",
+    "label": "Coffeetable 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/CoffeeTable_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Fernando Quinn": "All"
+    },
+    "path": "assets/environment/CoffeeTable_01.glb",
+    "lazy": true,
+    "triangles": 3952,
+    "texture": 512,
+    "animations": [],
+    "code": "A159"
+  },
+  {
+    "id": "Drill_01",
+    "label": "Drill 01",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/Drill_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Fernando Quinn": "All"
+    },
+    "path": "assets/environment/Drill_01.glb",
+    "lazy": true,
+    "triangles": 1111,
+    "texture": 512,
+    "animations": [],
+    "code": "A160"
+  },
+  {
+    "id": "GothicBed_01",
+    "label": "Gothicbed 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/GothicBed_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Kirill Sannikov": "All"
+    },
+    "path": "assets/environment/GothicBed_01.glb",
+    "lazy": true,
+    "triangles": 7123,
+    "texture": 512,
+    "animations": [],
+    "code": "A161"
+  },
+  {
+    "id": "GothicCabinet_01",
+    "label": "Gothiccabinet 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/GothicCabinet_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Kirill Sannikov": "All"
+    },
+    "path": "assets/environment/GothicCabinet_01.glb",
+    "lazy": true,
+    "triangles": 4621,
+    "texture": 512,
+    "animations": [],
+    "code": "A162"
+  },
+  {
+    "id": "GreenChair_01",
+    "label": "Greenchair 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/GreenChair_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Kirill Sannikov": "All"
+    },
+    "path": "assets/environment/GreenChair_01.glb",
+    "lazy": true,
+    "triangles": 1600,
+    "texture": 512,
+    "animations": [],
+    "code": "A163"
+  },
+  {
+    "id": "Megaphone_01",
+    "label": "Megaphone 01",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/Megaphone_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Ethan Simon-Law": "All"
+    },
+    "path": "assets/environment/Megaphone_01.glb",
+    "lazy": true,
+    "triangles": 6008,
+    "texture": 512,
+    "animations": [],
+    "code": "A164"
+  },
+  {
+    "id": "Ottoman_01",
+    "label": "Ottoman 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/Ottoman_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Caspian Fortune": "All"
+    },
+    "path": "assets/environment/Ottoman_01.glb",
+    "lazy": true,
+    "triangles": 1610,
+    "texture": 512,
+    "animations": [],
+    "code": "A165"
+  },
+  {
+    "id": "Rockingchair_01",
+    "label": "Rockingchair 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/Rockingchair_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Jorge Camacho": "All"
+    },
+    "path": "assets/environment/Rockingchair_01.glb",
+    "lazy": true,
+    "triangles": 4509,
+    "texture": 512,
+    "animations": [],
+    "code": "A166"
+  },
+  {
+    "id": "SchoolChair_01",
+    "label": "Schoolchair 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/SchoolChair_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Ethan Place": "All"
+    },
+    "path": "assets/environment/SchoolChair_01.glb",
+    "lazy": true,
+    "triangles": 1927,
+    "texture": 512,
+    "animations": [],
+    "code": "A167"
+  },
+  {
+    "id": "SchoolDesk_01",
+    "label": "Schooldesk 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/SchoolDesk_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Ethan Place": "All"
+    },
+    "path": "assets/environment/SchoolDesk_01.glb",
+    "lazy": true,
+    "triangles": 1580,
+    "texture": 512,
+    "animations": [],
+    "code": "A168"
+  },
+  {
+    "id": "Shelf_01",
+    "label": "Shelf 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/Shelf_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Gabriel Radi\u0107": "All"
+    },
+    "path": "assets/environment/Shelf_01.glb",
+    "lazy": true,
+    "triangles": 170,
+    "texture": 512,
+    "animations": [],
+    "code": "A169"
+  },
+  {
+    "id": "Television_01",
+    "label": "Television 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/Television_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Gabriel Radi\u0107": "All"
+    },
+    "path": "assets/environment/Television_01.glb",
+    "lazy": true,
+    "triangles": 728,
+    "texture": 512,
+    "animations": [],
+    "code": "A170"
+  },
+  {
+    "id": "Ukulele_01",
+    "label": "Ukulele 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/Ukulele_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Joseph Burgan": "All"
+    },
+    "path": "assets/environment/Ukulele_01.glb",
+    "lazy": true,
+    "triangles": 3385,
+    "texture": 512,
+    "animations": [],
+    "code": "A171"
+  },
+  {
+    "id": "WetFloorSign_01",
+    "label": "Wetfloorsign 01",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/WetFloorSign_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Fran Calvente": "All"
+    },
+    "path": "assets/environment/WetFloorSign_01.glb",
+    "lazy": true,
+    "triangles": 104,
+    "texture": 512,
+    "animations": [],
+    "code": "A172"
+  },
+  {
+    "id": "WoodenChair_01",
+    "label": "Woodenchair 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/WoodenChair_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Jake Mobley": "All"
+    },
+    "path": "assets/environment/WoodenChair_01.glb",
+    "lazy": true,
+    "triangles": 7596,
+    "texture": 512,
+    "animations": [],
+    "code": "A173"
+  },
+  {
+    "id": "WoodenTable_01",
+    "label": "Woodentable 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/WoodenTable_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Ethan Place": "All"
+    },
+    "path": "assets/environment/WoodenTable_01.glb",
+    "lazy": true,
+    "triangles": 404,
+    "texture": 512,
+    "animations": [],
+    "code": "A174"
+  },
+  {
+    "id": "adjustable_wrench",
+    "label": "Adjustable Wrench",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/adjustable_wrench",
+    "license": "CC0-1.0",
+    "author": {
+      "Mateusz Sadek": "All"
+    },
+    "path": "assets/environment/adjustable_wrench.glb",
+    "lazy": true,
+    "triangles": 2046,
+    "texture": 512,
+    "animations": [],
+    "code": "A175"
+  },
+  {
+    "id": "adventure-touring-motorcycle",
+    "label": "Adventure Touring Motorcycle",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/adventure-touring-motorcycle",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/adventure-touring-motorcycle.glb",
+    "lazy": true,
+    "triangles": 15946,
+    "texture": 768,
+    "animations": [],
+    "code": "A176"
+  },
+  {
+    "id": "aerial-ladder-fire-truck",
+    "label": "Aerial Ladder Fire Truck",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/aerial-ladder-fire-truck",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/aerial-ladder-fire-truck.glb",
+    "lazy": false,
+    "triangles": 16558,
+    "texture": 768,
+    "animations": [],
+    "code": "A177"
+  },
+  {
+    "id": "airport-shuttle-bus",
+    "label": "Airport Shuttle Bus",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/airport-shuttle-bus",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/airport-shuttle-bus.glb",
+    "lazy": true,
+    "triangles": 16857,
+    "texture": 768,
+    "animations": [],
+    "code": "A178"
+  },
+  {
+    "id": "airport-terminal-building",
+    "label": "Airport Terminal Building",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/airport-terminal-building",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/airport-terminal-building.glb",
+    "lazy": false,
+    "triangles": 15831,
+    "texture": 768,
+    "animations": [],
+    "code": "A179"
+  },
+  {
+    "id": "alarm_clock_01",
+    "label": "Alarm Clock 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/alarm_clock_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Yann Kervran": "Rigging",
+      "James Ray Cock": "Modeling & Texturing"
+    },
+    "path": "assets/environment/alarm_clock_01.glb",
+    "lazy": true,
+    "triangles": 3413,
+    "texture": 512,
+    "animations": [],
+    "code": "A180"
+  },
+  {
+    "id": "all_purpose_cleaner",
+    "label": "All Purpose Cleaner",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/all_purpose_cleaner",
+    "license": "CC0-1.0",
+    "author": {
+      "Kuutti Siitonen": "All"
+    },
+    "path": "assets/environment/all_purpose_cleaner.glb",
+    "lazy": true,
+    "triangles": 1756,
+    "texture": 512,
+    "animations": [],
+    "code": "A181"
+  },
+  {
+    "id": "american_football",
+    "label": "American Football",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/american_football",
+    "license": "CC0-1.0",
+    "author": {
+      "Riley Queen": "All"
+    },
+    "path": "assets/environment/american_football.glb",
+    "lazy": true,
+    "triangles": 1702,
+    "texture": 512,
+    "animations": [],
+    "code": "A182"
+  },
+  {
+    "id": "anthurium_botany_01",
+    "label": "Anthurium Botany 01",
+    "category": "Garden",
+    "source": "https://polyhaven.com/a/anthurium_botany_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Rob Tuytel": "scanning",
+      "Rico Cilliers": "modeling"
+    },
+    "path": "assets/environment/anthurium_botany_01.glb",
+    "lazy": true,
+    "triangles": 25509,
+    "texture": 512,
+    "animations": [],
+    "code": "A183"
+  },
+  {
+    "id": "apartment-tower-block",
+    "label": "Apartment Tower Block",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/apartment-tower-block",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/apartment-tower-block.glb",
+    "lazy": false,
+    "triangles": 16952,
+    "texture": 768,
+    "animations": [],
+    "code": "A184"
+  },
+  {
+    "id": "art-deco-apartment-building",
+    "label": "Art Deco Apartment Building",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/art-deco-apartment-building",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/art-deco-apartment-building.glb",
+    "lazy": true,
+    "triangles": 16133,
+    "texture": 768,
+    "animations": [],
+    "code": "A185"
+  },
+  {
+    "id": "art-deco-house",
+    "label": "Art Deco House",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/art-deco-house",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/art-deco-house.glb",
+    "lazy": true,
+    "triangles": 15844,
+    "texture": 768,
+    "animations": [],
+    "code": "A186"
+  },
+  {
+    "id": "articulated-city-bus",
+    "label": "Articulated City Bus",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/articulated-city-bus",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/articulated-city-bus.glb",
+    "lazy": true,
+    "triangles": 16680,
+    "texture": 768,
+    "animations": [],
+    "code": "A187"
+  },
+  {
+    "id": "bananas",
+    "label": "Bananas",
+    "category": "Food",
+    "source": "https://polyhaven.com/a/bananas",
+    "license": "CC0-1.0",
+    "author": {
+      "Alexander Shulha": "All"
+    },
+    "path": "assets/environment/bananas.glb",
+    "lazy": true,
+    "triangles": 17806,
+    "texture": 512,
+    "animations": [],
+    "code": "A188"
+  },
+  {
+    "id": "bar_chair_round_01",
+    "label": "Bar Chair Round 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/bar_chair_round_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Dairon Sanchez": "All"
+    },
+    "path": "assets/environment/bar_chair_round_01.glb",
+    "lazy": true,
+    "triangles": 14372,
+    "texture": 512,
+    "animations": [],
+    "code": "A189"
+  },
+  {
+    "id": "barber-shop-building",
+    "label": "Barber Shop Building",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/barber-shop-building",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/barber-shop-building.glb",
+    "lazy": false,
+    "triangles": 16419,
+    "texture": 768,
+    "animations": [],
+    "code": "A190"
+  },
+  {
+    "id": "bark_debris_01",
+    "label": "Bark Debris 01",
+    "category": "Garden",
+    "source": "https://polyhaven.com/a/bark_debris_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Greg Zaal": "photography",
+      "Jenelle van Heerden": "modeling"
+    },
+    "path": "assets/environment/bark_debris_01.glb",
+    "lazy": true,
+    "triangles": 73468,
+    "texture": 512,
+    "animations": [],
+    "code": "A191"
+  },
+  {
+    "id": "beach-house-on-stilts",
+    "label": "Beach House On Stilts",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/beach-house-on-stilts",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/beach-house-on-stilts.glb",
+    "lazy": true,
+    "triangles": 16908,
+    "texture": 768,
+    "animations": [],
+    "code": "A192"
+  },
+  {
+    "id": "bench_vice_01",
+    "label": "Bench Vice 01",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/bench_vice_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Yann Kervran": "Rigging",
+      "Antanas Kep": "Modeling & Texturing"
+    },
+    "path": "assets/environment/bench_vice_01.glb",
+    "lazy": true,
+    "triangles": 1113,
+    "texture": 512,
+    "animations": [],
+    "code": "A193"
+  },
+  {
+    "id": "binder_notebook",
+    "label": "Binder Notebook",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/binder_notebook",
+    "license": "CC0-1.0",
+    "author": {
+      "DaDrood": "All"
+    },
+    "path": "assets/environment/binder_notebook.glb",
+    "lazy": true,
+    "triangles": 6866,
+    "texture": 512,
+    "animations": [],
+    "code": "A194"
+  },
+  {
+    "id": "binoculars",
+    "label": "Binoculars",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/binoculars",
+    "license": "CC0-1.0",
+    "author": {
+      "Derek Wight": "All"
+    },
+    "path": "assets/environment/binoculars.glb",
+    "lazy": true,
+    "triangles": 7309,
+    "texture": 512,
+    "animations": [],
+    "code": "A195"
+  },
+  {
+    "id": "blue-farm-tractor",
+    "label": "Blue Farm Tractor",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/blue-farm-tractor",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/blue-farm-tractor.glb",
+    "lazy": false,
+    "triangles": 16014,
+    "texture": 768,
+    "animations": [],
+    "code": "A196"
+  },
+  {
+    "id": "book_encyclopedia_set_01",
+    "label": "Book Encyclopedia Set 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/book_encyclopedia_set_01",
+    "license": "CC0-1.0",
+    "author": {
+      "John Malcolm": "All"
+    },
+    "path": "assets/environment/book_encyclopedia_set_01.glb",
+    "lazy": false,
+    "triangles": 36934,
+    "texture": 512,
+    "animations": [],
+    "code": "A197"
+  },
+  {
+    "id": "boombox",
+    "label": "Boombox",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/boombox",
+    "license": "CC0-1.0",
+    "author": {
+      "Thomas Paul Mouilleron": "All"
+    },
+    "path": "assets/environment/boombox.glb",
+    "lazy": true,
+    "triangles": 3896,
+    "texture": 512,
+    "animations": [],
+    "code": "A198"
+  },
+  {
+    "id": "brass_blowtorch",
+    "label": "Brass Blowtorch",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/brass_blowtorch",
+    "license": "CC0-1.0",
+    "author": {
+      "Ulan Cabanilla": "All"
+    },
+    "path": "assets/environment/brass_blowtorch.glb",
+    "lazy": true,
+    "triangles": 4464,
+    "texture": 512,
+    "animations": [],
+    "code": "A199"
+  },
+  {
+    "id": "brick-apartment-building",
+    "label": "Brick Apartment Building",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/brick-apartment-building",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/brick-apartment-building.glb",
+    "lazy": false,
+    "triangles": 16123,
+    "texture": 768,
+    "animations": [],
+    "code": "A200"
+  },
+  {
+    "id": "brick-bakery-shop",
+    "label": "Brick Bakery Shop",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/brick-bakery-shop",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/brick-bakery-shop.glb",
+    "lazy": true,
+    "triangles": 15969,
+    "texture": 768,
+    "animations": [],
+    "code": "A201"
+  },
+  {
+    "id": "brick-bungalow-house",
+    "label": "Brick Bungalow House",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/brick-bungalow-house",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/brick-bungalow-house.glb",
+    "lazy": false,
+    "triangles": 16767,
+    "texture": 768,
+    "animations": [],
+    "code": "A202"
+  },
+  {
+    "id": "british-terraced-house",
+    "label": "British Terraced House",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/british-terraced-house",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/british-terraced-house.glb",
+    "lazy": true,
+    "triangles": 16782,
+    "texture": 768,
+    "animations": [],
+    "code": "A203"
+  },
+  {
+    "id": "bronze_whale_statue",
+    "label": "Bronze Whale Statue",
+    "category": "Street",
+    "source": "https://polyhaven.com/a/bronze_whale_statue",
+    "license": "CC0-1.0",
+    "author": {
+      "Tina": "All"
+    },
+    "path": "assets/environment/bronze_whale_statue.glb",
+    "lazy": true,
+    "triangles": 1449,
+    "texture": 512,
+    "animations": [],
+    "code": "A204"
+  },
+  {
+    "id": "building-under-construction",
+    "label": "Building Under Construction",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/building-under-construction",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/building-under-construction.glb",
+    "lazy": false,
+    "triangles": 16169,
+    "texture": 768,
+    "animations": [],
+    "code": "A205"
+  },
+  {
+    "id": "bus-station",
+    "label": "Bus Station",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/bus-station",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/bus-station.glb",
+    "lazy": false,
+    "triangles": 16849,
+    "texture": 768,
+    "animations": [],
+    "code": "A206"
+  },
+  {
+    "id": "caged_hanging_light",
+    "label": "Caged Hanging Light",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/caged_hanging_light",
+    "license": "CC0-1.0",
+    "author": {
+      "Ulan Cabanilla": "All"
+    },
+    "path": "assets/environment/caged_hanging_light.glb",
+    "lazy": true,
+    "triangles": 8698,
+    "texture": 512,
+    "animations": [],
+    "code": "A207"
+  },
+  {
+    "id": "calathea_orbifolia_01",
+    "label": "Calathea Orbifolia 01",
+    "category": "Garden",
+    "source": "https://polyhaven.com/a/calathea_orbifolia_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Rob Tuytel": "scanning",
+      "Rico Cilliers": "modeling"
+    },
+    "path": "assets/environment/calathea_orbifolia_01.glb",
+    "lazy": true,
+    "triangles": 6336,
+    "texture": 512,
+    "animations": [],
+    "code": "A208"
+  },
+  {
+    "id": "cape-cod-house",
+    "label": "Cape Cod House",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/cape-cod-house",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/cape-cod-house.glb",
+    "lazy": false,
+    "triangles": 16478,
+    "texture": 768,
+    "animations": [],
+    "code": "A209"
+  },
+  {
+    "id": "car-wash-building",
+    "label": "Car Wash Building",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/car-wash-building",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/car-wash-building.glb",
+    "lazy": false,
+    "triangles": 16249,
+    "texture": 768,
+    "animations": [],
+    "code": "A210"
+  },
+  {
+    "id": "cardboard_box_01",
+    "label": "Cardboard Box 01",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/cardboard_box_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Rahul Chaudhary": "All"
+    },
+    "path": "assets/environment/cardboard_box_01.glb",
+    "lazy": false,
+    "triangles": 6440,
+    "texture": 512,
+    "animations": [],
+    "code": "A211"
+  },
+  {
+    "id": "carrot_cake",
+    "label": "Carrot Cake",
+    "category": "Food",
+    "source": "https://polyhaven.com/a/carrot_cake",
+    "license": "CC0-1.0",
+    "author": {
+      "Greg Zaal": "photography",
+      "James Ray Cock": "processing"
+    },
+    "path": "assets/environment/carrot_cake.glb",
+    "lazy": true,
+    "triangles": 5233,
+    "texture": 512,
+    "animations": [],
+    "code": "A212"
+  },
+  {
+    "id": "cassette_player",
+    "label": "Cassette Player",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/cassette_player",
+    "license": "CC0-1.0",
+    "author": {
+      "Oday Abuzaeed": "All"
+    },
+    "path": "assets/environment/cassette_player.glb",
+    "lazy": true,
+    "triangles": 1832,
+    "texture": 512,
+    "animations": [],
+    "code": "A213"
+  },
+  {
+    "id": "cement-mixer-truck",
+    "label": "Cement Mixer Truck",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/cement-mixer-truck",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/cement-mixer-truck.glb",
+    "lazy": true,
+    "triangles": 15978,
+    "texture": 768,
+    "animations": [],
+    "code": "A214"
+  },
+  {
+    "id": "cement_bag",
+    "label": "Cement Bag",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/cement_bag",
+    "license": "CC0-1.0",
+    "author": {
+      "PierreB3D": "All"
+    },
+    "path": "assets/environment/cement_bag.glb",
+    "lazy": true,
+    "triangles": 319,
+    "texture": 512,
+    "animations": [],
+    "code": "A215"
+  },
+  {
+    "id": "chess_set",
+    "label": "Chess Set",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/chess_set",
+    "license": "CC0-1.0",
+    "author": {
+      "Riley Queen": "All"
+    },
+    "path": "assets/environment/chess_set.glb",
+    "lazy": true,
+    "triangles": 15112,
+    "texture": 512,
+    "animations": [],
+    "code": "A216"
+  },
+  {
+    "id": "chinese_armchair",
+    "label": "Chinese Armchair",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/chinese_armchair",
+    "license": "CC0-1.0",
+    "author": {
+      "Kirill Sannikov": "All"
+    },
+    "path": "assets/environment/chinese_armchair.glb",
+    "lazy": true,
+    "triangles": 1015,
+    "texture": 512,
+    "animations": [],
+    "code": "A217"
+  },
+  {
+    "id": "chinese_cabinet",
+    "label": "Chinese Cabinet",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/chinese_cabinet",
+    "license": "CC0-1.0",
+    "author": {
+      "Kirill Sannikov": "All"
+    },
+    "path": "assets/environment/chinese_cabinet.glb",
+    "lazy": true,
+    "triangles": 5946,
+    "texture": 512,
+    "animations": [],
+    "code": "A218"
+  },
+  {
+    "id": "chinese_console_table",
+    "label": "Chinese Console Table",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/chinese_console_table",
+    "license": "CC0-1.0",
+    "author": {
+      "Kirill Sannikov": "All"
+    },
+    "path": "assets/environment/chinese_console_table.glb",
+    "lazy": true,
+    "triangles": 5185,
+    "texture": 512,
+    "animations": [],
+    "code": "A219"
+  },
+  {
+    "id": "city-hall-building",
+    "label": "City Hall Building",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/city-hall-building",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/city-hall-building.glb",
+    "lazy": false,
+    "triangles": 15945,
+    "texture": 768,
+    "animations": [],
+    "code": "A220"
+  },
+  {
+    "id": "city-transit-bus",
+    "label": "City Transit Bus",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/city-transit-bus",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/city-transit-bus.glb",
+    "lazy": false,
+    "triangles": 16528,
+    "texture": 768,
+    "animations": [],
+    "code": "A221"
+  },
+  {
+    "id": "classic_laptop",
+    "label": "Classic Laptop",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/classic_laptop",
+    "license": "CC0-1.0",
+    "author": {
+      "Arrangemonk": "All"
+    },
+    "path": "assets/environment/classic_laptop.glb",
+    "lazy": false,
+    "triangles": 5487,
+    "texture": 512,
+    "animations": [],
+    "code": "A222"
+  },
+  {
+    "id": "clipboard",
+    "label": "Clipboard",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/clipboard",
+    "license": "CC0-1.0",
+    "author": {
+      "ProgrammerOnCoffee": "All"
+    },
+    "path": "assets/environment/clipboard.glb",
+    "lazy": false,
+    "triangles": 2346,
+    "texture": 512,
+    "animations": [],
+    "code": "A223"
+  },
+  {
+    "id": "coffee_table_round_01",
+    "label": "Coffee Table Round 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/coffee_table_round_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Ulan Cabanilla": "All"
+    },
+    "path": "assets/environment/coffee_table_round_01.glb",
+    "lazy": true,
+    "triangles": 1535,
+    "texture": 512,
+    "animations": [],
+    "code": "A224"
+  },
+  {
+    "id": "colonial-style-house",
+    "label": "Colonial Style House",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/colonial-style-house",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/colonial-style-house.glb",
+    "lazy": false,
+    "triangles": 16912,
+    "texture": 768,
+    "animations": [],
+    "code": "A225"
+  },
+  {
+    "id": "combination_wrench",
+    "label": "Combination Wrench",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/combination_wrench",
+    "license": "CC0-1.0",
+    "author": {
+      "BKS": "All"
+    },
+    "path": "assets/environment/combination_wrench.glb",
+    "lazy": true,
+    "triangles": 754,
+    "texture": 512,
+    "animations": [],
+    "code": "A226"
+  },
+  {
+    "id": "compact-boxy-minivan",
+    "label": "Compact Boxy Minivan",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/compact-boxy-minivan",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/compact-boxy-minivan.glb",
+    "lazy": true,
+    "triangles": 16563,
+    "texture": 768,
+    "animations": [],
+    "code": "A227"
+  },
+  {
+    "id": "compact-suv",
+    "label": "Compact Suv",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/compact-suv",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/compact-suv.glb",
+    "lazy": true,
+    "triangles": 16170,
+    "texture": 768,
+    "animations": [],
+    "code": "A228"
+  },
+  {
+    "id": "concrete_cat_statue",
+    "label": "Concrete Cat Statue",
+    "category": "Street",
+    "source": "https://polyhaven.com/a/concrete_cat_statue",
+    "license": "CC0-1.0",
+    "author": {
+      "Rico Cilliers": "Guidance",
+      "Riley Queen": "All"
+    },
+    "path": "assets/environment/concrete_cat_statue.glb",
+    "lazy": true,
+    "triangles": 4540,
+    "texture": 512,
+    "animations": [],
+    "code": "A229"
+  },
+  {
+    "id": "construction-site-office-container",
+    "label": "Construction Site Office Container",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/construction-site-office-container",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/construction-site-office-container.glb",
+    "lazy": false,
+    "triangles": 16058,
+    "texture": 768,
+    "animations": [],
+    "code": "A230"
+  },
+  {
+    "id": "convenience-store-building",
+    "label": "Convenience Store Building",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/convenience-store-building",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/convenience-store-building.glb",
+    "lazy": false,
+    "triangles": 16529,
+    "texture": 768,
+    "animations": [],
+    "code": "A231"
+  },
+  {
+    "id": "corner-cafe-building",
+    "label": "Corner Cafe Building",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/corner-cafe-building",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/corner-cafe-building.glb",
+    "lazy": false,
+    "triangles": 15807,
+    "texture": 768,
+    "animations": [],
+    "code": "A232"
+  },
+  {
+    "id": "corner-grocery-store",
+    "label": "Corner Grocery Store",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/corner-grocery-store",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/corner-grocery-store.glb",
+    "lazy": false,
+    "triangles": 16127,
+    "texture": 768,
+    "animations": [],
+    "code": "A233"
+  },
+  {
+    "id": "croissant",
+    "label": "Croissant",
+    "category": "Food",
+    "source": "https://polyhaven.com/a/croissant",
+    "license": "CC0-1.0",
+    "author": {
+      "Greg Zaal": "Processing",
+      "Dario Barresi": "Scanning"
+    },
+    "path": "assets/environment/croissant.glb",
+    "lazy": true,
+    "triangles": 756,
+    "texture": 512,
+    "animations": [],
+    "code": "A234"
+  },
+  {
+    "id": "cross_pein_hammer",
+    "label": "Cross Pein Hammer",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/cross_pein_hammer",
+    "license": "CC0-1.0",
+    "author": {
+      "Tics": "All"
+    },
+    "path": "assets/environment/cross_pein_hammer.glb",
+    "lazy": true,
+    "triangles": 806,
+    "texture": 512,
+    "animations": [],
+    "code": "A235"
+  },
+  {
+    "id": "dandelion_01",
+    "label": "Dandelion 01",
+    "category": "Garden",
+    "source": "https://polyhaven.com/a/dandelion_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Rob Tuytel": "Photography",
+      "Rico Cilliers": "Modeling"
+    },
+    "path": "assets/environment/dandelion_01.glb",
+    "lazy": true,
+    "triangles": 20807,
+    "texture": 512,
+    "animations": [],
+    "code": "A236"
+  },
+  {
+    "id": "daniel_formal",
+    "label": "Daniel Formal",
+    "category": "Characters",
+    "source": "https://github.com/memoriesrohit/avatar-studio",
+    "license": "MIT",
+    "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+    "path": "assets/characters/daniel_formal.glb",
+    "lazy": true,
+    "triangles": 8424,
+    "texture": 768,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Wave",
+      "Talk",
+      "Argue",
+      "Laugh",
+      "Think",
+      "Phone"
+    ],
+    "code": "A237"
+  },
+  {
+    "id": "dartboard",
+    "label": "Dartboard",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/dartboard",
+    "license": "CC0-1.0",
+    "author": {
+      "Satyaki Mandal": "All"
+    },
+    "path": "assets/environment/dartboard.glb",
+    "lazy": true,
+    "triangles": 2583,
+    "texture": 512,
+    "animations": [],
+    "code": "A238"
+  },
+  {
+    "id": "day-cab-semi-truck",
+    "label": "Day Cab Semi Truck",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/day-cab-semi-truck",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/day-cab-semi-truck.glb",
+    "lazy": true,
+    "triangles": 16157,
+    "texture": 768,
+    "animations": [],
+    "code": "A239"
+  },
+  {
+    "id": "delivery-motorcycle-with-box",
+    "label": "Delivery Motorcycle With Box",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/delivery-motorcycle-with-box",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/delivery-motorcycle-with-box.glb",
+    "lazy": true,
+    "triangles": 16415,
+    "texture": 768,
+    "animations": [],
+    "code": "A240"
+  },
+  {
+    "id": "desk_lamp_arm_01",
+    "label": "Desk Lamp Arm 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/desk_lamp_arm_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Yann Kervran": "Rigging",
+      "Kuutti Siitonen": "Modeling & texturing"
+    },
+    "path": "assets/environment/desk_lamp_arm_01.glb",
+    "lazy": false,
+    "triangles": 9153,
+    "texture": 512,
+    "animations": [],
+    "code": "A241"
+  },
+  {
+    "id": "drain_cleaner",
+    "label": "Drain Cleaner",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/drain_cleaner",
+    "license": "CC0-1.0",
+    "author": {
+      "James Ray Cock": "All"
+    },
+    "path": "assets/environment/drain_cleaner.glb",
+    "lazy": true,
+    "triangles": 1648,
+    "texture": 512,
+    "animations": [],
+    "code": "A242"
+  },
+  {
+    "id": "drill_press_01",
+    "label": "Drill Press 01",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/drill_press_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Viktor": "All"
+    },
+    "path": "assets/environment/drill_press_01.glb",
+    "lazy": true,
+    "triangles": 22227,
+    "texture": 512,
+    "animations": [],
+    "code": "A243"
+  },
+  {
+    "id": "duplex-house",
+    "label": "Duplex House",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/duplex-house",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/duplex-house.glb",
+    "lazy": false,
+    "triangles": 15976,
+    "texture": 768,
+    "animations": [],
+    "code": "A244"
+  },
+  {
+    "id": "dustpan",
+    "label": "Dustpan",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/dustpan",
+    "license": "CC0-1.0",
+    "author": {
+      "Balen": "All"
+    },
+    "path": "assets/environment/dustpan.glb",
+    "lazy": true,
+    "triangles": 1646,
+    "texture": 512,
+    "animations": [],
+    "code": "A245"
+  },
+  {
+    "id": "electric-delivery-van",
+    "label": "Electric Delivery Van",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/electric-delivery-van",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/electric-delivery-van.glb",
+    "lazy": true,
+    "triangles": 16769,
+    "texture": 768,
+    "animations": [],
+    "code": "A246"
+  },
+  {
+    "id": "electric-motorcycle",
+    "label": "Electric Motorcycle",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/electric-motorcycle",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/electric-motorcycle.glb",
+    "lazy": true,
+    "triangles": 16500,
+    "texture": 768,
+    "animations": [],
+    "code": "A247"
+  },
+  {
+    "id": "electric-pickup-truck",
+    "label": "Electric Pickup Truck",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/electric-pickup-truck",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/electric-pickup-truck.glb",
+    "lazy": true,
+    "triangles": 16826,
+    "texture": 768,
+    "animations": [],
+    "code": "A248"
+  },
+  {
+    "id": "factory-complex-diorama",
+    "label": "Factory Complex Diorama",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/factory-complex-diorama",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/factory-complex-diorama.glb",
+    "lazy": false,
+    "triangles": 16685,
+    "texture": 768,
+    "animations": [],
+    "code": "A249"
+  },
+  {
+    "id": "fancy_picture_frame_01",
+    "label": "Fancy Picture Frame 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/fancy_picture_frame_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Rob Tuytel": "Scan & Painting",
+      "Rico Cilliers": "modeling"
+    },
+    "path": "assets/environment/fancy_picture_frame_01.glb",
+    "lazy": true,
+    "triangles": 356,
+    "texture": 512,
+    "animations": [],
+    "code": "A250"
+  },
+  {
+    "id": "fir_sapling",
+    "label": "Fir Sapling",
+    "category": "Garden",
+    "source": "https://polyhaven.com/a/fir_sapling",
+    "license": "CC0-1.0",
+    "author": {
+      "Rob Tuytel": "photography",
+      "Rico Cilliers": "modeling"
+    },
+    "path": "assets/environment/fir_sapling.glb",
+    "lazy": false,
+    "triangles": 69279,
+    "texture": 512,
+    "animations": [],
+    "code": "A251"
+  },
+  {
+    "id": "flatbed-tow-truck",
+    "label": "Flatbed Tow Truck",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/flatbed-tow-truck",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/flatbed-tow-truck.glb",
+    "lazy": false,
+    "triangles": 16266,
+    "texture": 768,
+    "animations": [],
+    "code": "A252"
+  },
+  {
+    "id": "flathead_screwdriver",
+    "label": "Flathead Screwdriver",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/flathead_screwdriver",
+    "license": "CC0-1.0",
+    "author": {
+      "Dylan Detwiller": "All"
+    },
+    "path": "assets/environment/flathead_screwdriver.glb",
+    "lazy": true,
+    "triangles": 873,
+    "texture": 512,
+    "animations": [],
+    "code": "A253"
+  },
+  {
+    "id": "flatiron-building",
+    "label": "Flatiron Building",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/flatiron-building",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/flatiron-building.glb",
+    "lazy": true,
+    "triangles": 16890,
+    "texture": 768,
+    "animations": [],
+    "code": "A254"
+  },
+  {
+    "id": "florida-stucco-house",
+    "label": "Florida Stucco House",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/florida-stucco-house",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/florida-stucco-house.glb",
+    "lazy": false,
+    "triangles": 16758,
+    "texture": 768,
+    "animations": [],
+    "code": "A255"
+  },
+  {
+    "id": "flower_gazania",
+    "label": "Flower Gazania",
+    "category": "Garden",
+    "source": "https://polyhaven.com/a/flower_gazania",
+    "license": "CC0-1.0",
+    "author": {
+      "James Ray Cock": "modeling",
+      "Jenelle van Heerden": "Photography"
+    },
+    "path": "assets/environment/flower_gazania.glb",
+    "lazy": false,
+    "triangles": 5426,
+    "texture": 512,
+    "animations": [],
+    "code": "A256"
+  },
+  {
+    "id": "folding_wooden_stool",
+    "label": "Folding Wooden Stool",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/folding_wooden_stool",
+    "license": "CC0-1.0",
+    "author": {
+      "Ulan Cabanilla": "All"
+    },
+    "path": "assets/environment/folding_wooden_stool.glb",
+    "lazy": true,
+    "triangles": 2403,
+    "texture": 512,
+    "animations": [],
+    "code": "A257"
+  },
+  {
+    "id": "food-truck",
+    "label": "Food Truck",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/food-truck",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/food-truck.glb",
+    "lazy": true,
+    "triangles": 15803,
+    "texture": 768,
+    "animations": [],
+    "code": "A258"
+  },
+  {
+    "id": "food_apple_01",
+    "label": "Food Apple 01",
+    "category": "Food",
+    "source": "https://polyhaven.com/a/food_apple_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Oliver Harries": "All"
+    },
+    "path": "assets/environment/food_apple_01.glb",
+    "lazy": true,
+    "triangles": 2664,
+    "texture": 512,
+    "animations": [],
+    "code": "A259"
+  },
+  {
+    "id": "food_avocado_01",
+    "label": "Food Avocado 01",
+    "category": "Food",
+    "source": "https://polyhaven.com/a/food_avocado_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Oliver Harries": "All"
+    },
+    "path": "assets/environment/food_avocado_01.glb",
+    "lazy": true,
+    "triangles": 2942,
+    "texture": 512,
+    "animations": [],
+    "code": "A260"
+  },
+  {
+    "id": "food_lime_01",
+    "label": "Food Lime 01",
+    "category": "Food",
+    "source": "https://polyhaven.com/a/food_lime_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Oliver Harries": "All"
+    },
+    "path": "assets/environment/food_lime_01.glb",
+    "lazy": true,
+    "triangles": 3078,
+    "texture": 512,
+    "animations": [],
+    "code": "A261"
+  },
+  {
+    "id": "food_pomegranate_01",
+    "label": "Food Pomegranate 01",
+    "category": "Food",
+    "source": "https://polyhaven.com/a/food_pomegranate_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Oliver Harries": "All"
+    },
+    "path": "assets/environment/food_pomegranate_01.glb",
+    "lazy": true,
+    "triangles": 3093,
+    "texture": 512,
+    "animations": [],
+    "code": "A262"
+  },
+  {
+    "id": "front-loader-garbage-truck",
+    "label": "Front Loader Garbage Truck",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/front-loader-garbage-truck",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/front-loader-garbage-truck.glb",
+    "lazy": true,
+    "triangles": 16755,
+    "texture": 768,
+    "animations": [],
+    "code": "A263"
+  },
+  {
+    "id": "fuel-tanker-truck",
+    "label": "Fuel Tanker Truck",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/fuel-tanker-truck",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/fuel-tanker-truck.glb",
+    "lazy": false,
+    "triangles": 16755,
+    "texture": 768,
+    "animations": [],
+    "code": "A264"
+  },
+  {
+    "id": "gaming_console",
+    "label": "Gaming Console",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/gaming_console",
+    "license": "CC0-1.0",
+    "author": {
+      "Sean Buckley": "All"
+    },
+    "path": "assets/environment/gaming_console.glb",
+    "lazy": false,
+    "triangles": 25509,
+    "texture": 512,
+    "animations": [],
+    "code": "A265"
+  },
+  {
+    "id": "garden_gloves_01",
+    "label": "Garden Gloves 01",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/garden_gloves_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Satyaki Mandal": "All"
+    },
+    "path": "assets/environment/garden_gloves_01.glb",
+    "lazy": true,
+    "triangles": 2592,
+    "texture": 512,
+    "animations": [],
+    "code": "A266"
+  },
+  {
+    "id": "gate_latch_01",
+    "label": "Gate Latch 01",
+    "category": "Street",
+    "source": "https://polyhaven.com/a/gate_latch_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Desktoy": "All"
+    },
+    "path": "assets/environment/gate_latch_01.glb",
+    "lazy": true,
+    "triangles": 2080,
+    "texture": 512,
+    "animations": [],
+    "code": "A267"
+  },
+  {
+    "id": "grass_bermuda_01",
+    "label": "Grass Bermuda 01",
+    "category": "Garden",
+    "source": "https://polyhaven.com/a/grass_bermuda_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Rico Cilliers": "All"
+    },
+    "path": "assets/environment/grass_bermuda_01.glb",
+    "lazy": true,
+    "triangles": 235,
+    "texture": 512,
+    "animations": [],
+    "code": "A268"
+  },
+  {
+    "id": "grass_medium_01",
+    "label": "Grass Medium 01",
+    "category": "Garden",
+    "source": "https://polyhaven.com/a/grass_medium_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Rob Tuytel": "Photography",
+      "Rico Cilliers": "Modeling"
+    },
+    "path": "assets/environment/grass_medium_01.glb",
+    "lazy": true,
+    "triangles": 3953,
+    "texture": 512,
+    "animations": [],
+    "code": "A269"
+  },
+  {
+    "id": "hand_plane_no4",
+    "label": "Hand Plane No4",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/hand_plane_no4",
+    "license": "CC0-1.0",
+    "author": {
+      "Satyaki Mandal": "All"
+    },
+    "path": "assets/environment/hand_plane_no4.glb",
+    "lazy": true,
+    "triangles": 3122,
+    "texture": 512,
+    "animations": [],
+    "code": "A270"
+  },
+  {
+    "id": "handsaw_wood",
+    "label": "Handsaw Wood",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/handsaw_wood",
+    "license": "CC0-1.0",
+    "author": {
+      "Konrad Sza\u0142ankiewicz": "All"
+    },
+    "path": "assets/environment/handsaw_wood.glb",
+    "lazy": true,
+    "triangles": 967,
+    "texture": 512,
+    "animations": [],
+    "code": "A271"
+  },
+  {
+    "id": "hanging_industrial_lamp",
+    "label": "Hanging Industrial Lamp",
+    "category": "Street",
+    "source": "https://polyhaven.com/a/hanging_industrial_lamp",
+    "license": "CC0-1.0",
+    "author": {
+      "Kuutti Siitonen": "All"
+    },
+    "path": "assets/environment/hanging_industrial_lamp.glb",
+    "lazy": true,
+    "triangles": 3696,
+    "texture": 512,
+    "animations": [],
+    "code": "A272"
+  },
+  {
+    "id": "hanging_picture_frame_01",
+    "label": "Hanging Picture Frame 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/hanging_picture_frame_01",
+    "license": "CC0-1.0",
+    "author": {
+      "James Ray Cock": "All"
+    },
+    "path": "assets/environment/hanging_picture_frame_01.glb",
+    "lazy": true,
+    "triangles": 984,
+    "texture": 512,
+    "animations": [],
+    "code": "A273"
+  },
+  {
+    "id": "heavy-rescue-fire-truck",
+    "label": "Heavy Rescue Fire Truck",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/heavy-rescue-fire-truck",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/heavy-rescue-fire-truck.glb",
+    "lazy": true,
+    "triangles": 16395,
+    "texture": 768,
+    "animations": [],
+    "code": "A274"
+  },
+  {
+    "id": "hospital-building",
+    "label": "Hospital Building",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/hospital-building",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/hospital-building.glb",
+    "lazy": true,
+    "triangles": 16735,
+    "texture": 768,
+    "animations": [],
+    "code": "A275"
+  },
+  {
+    "id": "industrial_caged_sconce",
+    "label": "Industrial Caged Sconce",
+    "category": "Street",
+    "source": "https://polyhaven.com/a/industrial_caged_sconce",
+    "license": "CC0-1.0",
+    "author": {
+      "Ulan Cabanilla": "All"
+    },
+    "path": "assets/environment/industrial_caged_sconce.glb",
+    "lazy": true,
+    "triangles": 10211,
+    "texture": 512,
+    "animations": [],
+    "code": "A276"
+  },
+  {
+    "id": "industrial_microscope",
+    "label": "Industrial Microscope",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/industrial_microscope",
+    "license": "CC0-1.0",
+    "author": {
+      "Lukas Walzer": "All"
+    },
+    "path": "assets/environment/industrial_microscope.glb",
+    "lazy": true,
+    "triangles": 6305,
+    "texture": 512,
+    "animations": [],
+    "code": "A277"
+  },
+  {
+    "id": "james_formal",
+    "label": "James Formal",
+    "category": "Characters",
+    "source": "https://github.com/memoriesrohit/avatar-studio",
+    "license": "MIT",
+    "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+    "path": "assets/characters/james_formal.glb",
+    "lazy": true,
+    "triangles": 8049,
+    "texture": 768,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Wave",
+      "Talk",
+      "Argue",
+      "Laugh",
+      "Think",
+      "Phone"
+    ],
+    "code": "A278"
+  },
+  {
+    "id": "japanese-kei-truck",
+    "label": "Japanese Kei Truck",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/japanese-kei-truck",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/japanese-kei-truck.glb",
+    "lazy": true,
+    "triangles": 16737,
+    "texture": 768,
+    "animations": [],
+    "code": "A279"
+  },
+  {
+    "id": "large_iron_gate",
+    "label": "Large Iron Gate",
+    "category": "Street",
+    "source": "https://polyhaven.com/a/large_iron_gate",
+    "license": "CC0-1.0",
+    "author": {
+      "Josh Dean": "All"
+    },
+    "path": "assets/environment/large_iron_gate.glb",
+    "lazy": true,
+    "triangles": 14489,
+    "texture": 512,
+    "animations": [],
+    "code": "A280"
+  },
+  {
+    "id": "lateral_sea_marker",
+    "label": "Lateral Sea Marker",
+    "category": "Street",
+    "source": "https://polyhaven.com/a/lateral_sea_marker",
+    "license": "CC0-1.0",
+    "author": {
+      "James Ray Cock": "Additional texture wear",
+      "Kuutti Siitonen": "All"
+    },
+    "path": "assets/environment/lateral_sea_marker.glb",
+    "lazy": true,
+    "triangles": 4944,
+    "texture": 512,
+    "animations": [],
+    "code": "A281"
+  },
+  {
+    "id": "leo_smart",
+    "label": "Leo Smart",
+    "category": "Characters",
+    "source": "https://github.com/memoriesrohit/avatar-studio",
+    "license": "MIT",
+    "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+    "path": "assets/characters/leo_smart.glb",
+    "lazy": true,
+    "triangles": 8202,
+    "texture": 768,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Wave",
+      "Talk",
+      "Argue",
+      "Laugh",
+      "Think",
+      "Phone"
+    ],
+    "code": "A282"
+  },
+  {
+    "id": "lifebuoy",
+    "label": "Lifebuoy",
+    "category": "Street",
+    "source": "https://polyhaven.com/a/lifebuoy",
+    "license": "CC0-1.0",
+    "author": {
+      "Hank Kaamura": "All"
+    },
+    "path": "assets/environment/lifebuoy.glb",
+    "lazy": true,
+    "triangles": 4076,
+    "texture": 512,
+    "animations": [],
+    "code": "A283"
+  },
+  {
+    "id": "luca_smart",
+    "label": "Luca Smart",
+    "category": "Characters",
+    "source": "https://github.com/memoriesrohit/avatar-studio",
+    "license": "MIT",
+    "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+    "path": "assets/characters/luca_smart.glb",
+    "lazy": true,
+    "triangles": 7354,
+    "texture": 768,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Wave",
+      "Talk",
+      "Argue",
+      "Laugh",
+      "Think",
+      "Phone"
+    ],
+    "code": "A284"
+  },
+  {
+    "id": "mail-delivery-truck",
+    "label": "Mail Delivery Truck",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/mail-delivery-truck",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/mail-delivery-truck.glb",
+    "lazy": true,
+    "triangles": 16529,
+    "texture": 768,
+    "animations": [],
+    "code": "A285"
+  },
+  {
+    "id": "mantel_clock_01",
+    "label": "Mantel Clock 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/mantel_clock_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Yann Kervran": "Rigging",
+      "Rico Cilliers": "Modeling & Texturing"
+    },
+    "path": "assets/environment/mantel_clock_01.glb",
+    "lazy": true,
+    "triangles": 9773,
+    "texture": 512,
+    "animations": [],
+    "code": "A286"
+  },
+  {
+    "id": "measuring_tape_01",
+    "label": "Measuring Tape 01",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/measuring_tape_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Kuutti Siitonen": "All"
+    },
+    "path": "assets/environment/measuring_tape_01.glb",
+    "lazy": true,
+    "triangles": 1089,
+    "texture": 512,
+    "animations": [],
+    "code": "A287"
+  },
+  {
+    "id": "medical_tape",
+    "label": "Medical Tape",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/medical_tape",
+    "license": "CC0-1.0",
+    "author": {
+      "Miroslav Turura": "All"
+    },
+    "path": "assets/environment/medical_tape.glb",
+    "lazy": true,
+    "triangles": 534,
+    "texture": 512,
+    "animations": [],
+    "code": "A288"
+  },
+  {
+    "id": "metal_detector",
+    "label": "Metal Detector",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/metal_detector",
+    "license": "CC0-1.0",
+    "author": {
+      "Kuutti Siitonen": "All"
+    },
+    "path": "assets/environment/metal_detector.glb",
+    "lazy": true,
+    "triangles": 5895,
+    "texture": 512,
+    "animations": [],
+    "code": "A289"
+  },
+  {
+    "id": "mia_smart",
+    "label": "Mia Smart",
+    "category": "Characters",
+    "source": "https://github.com/memoriesrohit/avatar-studio",
+    "license": "MIT",
+    "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+    "path": "assets/characters/mia_smart.glb",
+    "lazy": true,
+    "triangles": 8728,
+    "texture": 768,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Wave",
+      "Talk",
+      "Argue",
+      "Laugh",
+      "Think",
+      "Phone"
+    ],
+    "code": "A290"
+  },
+  {
+    "id": "mid_century_lounge_chair",
+    "label": "Mid Century Lounge Chair",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/mid_century_lounge_chair",
+    "license": "CC0-1.0",
+    "author": {
+      "Kuutti Siitonen": "All"
+    },
+    "path": "assets/environment/mid_century_lounge_chair.glb",
+    "lazy": false,
+    "triangles": 2336,
+    "texture": 512,
+    "animations": [],
+    "code": "A291"
+  },
+  {
+    "id": "mining-haul-truck",
+    "label": "Mining Haul Truck",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/mining-haul-truck",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/mining-haul-truck.glb",
+    "lazy": true,
+    "triangles": 16943,
+    "texture": 768,
+    "animations": [],
+    "code": "A292"
+  },
+  {
+    "id": "modern_coffee_table_02",
+    "label": "Modern Coffee Table 02",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/modern_coffee_table_02",
+    "license": "CC0-1.0",
+    "author": {
+      "Amin": "All"
+    },
+    "path": "assets/environment/modern_coffee_table_02.glb",
+    "lazy": false,
+    "triangles": 11957,
+    "texture": 512,
+    "animations": [],
+    "code": "A293"
+  },
+  {
+    "id": "modular_airduct_circular_01",
+    "label": "Modular Airduct Circular 01",
+    "category": "Street",
+    "source": "https://polyhaven.com/a/modular_airduct_circular_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Riley Queen": "All"
+    },
+    "path": "assets/environment/modular_airduct_circular_01.glb",
+    "lazy": true,
+    "triangles": 6209,
+    "texture": 512,
+    "animations": [],
+    "code": "A294"
+  },
+  {
+    "id": "modular_electric_cables",
+    "label": "Modular Electric Cables",
+    "category": "Street",
+    "source": "https://polyhaven.com/a/modular_electric_cables",
+    "license": "CC0-1.0",
+    "author": {
+      "Kuutti Siitonen": "All"
+    },
+    "path": "assets/environment/modular_electric_cables.glb",
+    "lazy": true,
+    "triangles": 16016,
+    "texture": 512,
+    "animations": [],
+    "code": "A295"
+  },
+  {
+    "id": "modular_industrial_pipes_01",
+    "label": "Modular Industrial Pipes 01",
+    "category": "Street",
+    "source": "https://polyhaven.com/a/modular_industrial_pipes_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Jorge Camacho": "All"
+    },
+    "path": "assets/environment/modular_industrial_pipes_01.glb",
+    "lazy": true,
+    "triangles": 5931,
+    "texture": 512,
+    "animations": [],
+    "code": "A296"
+  },
+  {
+    "id": "modular_metal_gutter",
+    "label": "Modular Metal Gutter",
+    "category": "Street",
+    "source": "https://polyhaven.com/a/modular_metal_gutter",
+    "license": "CC0-1.0",
+    "author": {
+      "Maxim Domnin": "All"
+    },
+    "path": "assets/environment/modular_metal_gutter.glb",
+    "lazy": true,
+    "triangles": 6257,
+    "texture": 512,
+    "animations": [],
+    "code": "A297"
+  },
+  {
+    "id": "mounted_fluorescent_lights",
+    "label": "Mounted Fluorescent Lights",
+    "category": "Street",
+    "source": "https://polyhaven.com/a/mounted_fluorescent_lights",
+    "license": "CC0-1.0",
+    "author": {
+      "Ulan Cabanilla": "All"
+    },
+    "path": "assets/environment/mounted_fluorescent_lights.glb",
+    "lazy": true,
+    "triangles": 6758,
+    "texture": 512,
+    "animations": [],
+    "code": "A298"
+  },
+  {
+    "id": "nettle_plant",
+    "label": "Nettle Plant",
+    "category": "Garden",
+    "source": "https://polyhaven.com/a/nettle_plant",
+    "license": "CC0-1.0",
+    "author": {
+      "Rob Tuytel": "Photography",
+      "Rico Cilliers": "modeling"
+    },
+    "path": "assets/environment/nettle_plant.glb",
+    "lazy": true,
+    "triangles": 11885,
+    "texture": 512,
+    "animations": [],
+    "code": "A299"
+  },
+  {
+    "id": "ocean_buoy",
+    "label": "Ocean Buoy",
+    "category": "Street",
+    "source": "https://polyhaven.com/a/ocean_buoy",
+    "license": "CC0-1.0",
+    "author": {
+      "Mateusz Sadek": "All"
+    },
+    "path": "assets/environment/ocean_buoy.glb",
+    "lazy": true,
+    "triangles": 4650,
+    "texture": 512,
+    "animations": [],
+    "code": "A300"
+  },
+  {
+    "id": "oil_tin",
+    "label": "Oil Tin",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/oil_tin",
+    "license": "CC0-1.0",
+    "author": {
+      "Niklas": "All"
+    },
+    "path": "assets/environment/oil_tin.glb",
+    "lazy": true,
+    "triangles": 1076,
+    "texture": 512,
+    "animations": [],
+    "code": "A301"
+  },
+  {
+    "id": "old_military_compressor",
+    "label": "Old Military Compressor",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/old_military_compressor",
+    "license": "CC0-1.0",
+    "author": {
+      "Brian Speight": "All"
+    },
+    "path": "assets/environment/old_military_compressor.glb",
+    "lazy": true,
+    "triangles": 30127,
+    "texture": 512,
+    "animations": [],
+    "code": "A302"
+  },
+  {
+    "id": "ornate_mirror_01",
+    "label": "Ornate Mirror 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/ornate_mirror_01",
+    "license": "CC0-1.0",
+    "author": {
+      "James Ray Cock": "All"
+    },
+    "path": "assets/environment/ornate_mirror_01.glb",
+    "lazy": true,
+    "triangles": 5412,
+    "texture": 512,
+    "animations": [],
+    "code": "A303"
+  },
+  {
+    "id": "overhead_crane",
+    "label": "Overhead Crane",
+    "category": "Street",
+    "source": "https://polyhaven.com/a/overhead_crane",
+    "license": "CC0-1.0",
+    "author": {
+      "Timothy3D": "All"
+    },
+    "path": "assets/environment/overhead_crane.glb",
+    "lazy": false,
+    "triangles": 34209,
+    "texture": 512,
+    "animations": [],
+    "code": "A304"
+  },
+  {
+    "id": "painted_wooden_cabinet",
+    "label": "Painted Wooden Cabinet",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/painted_wooden_cabinet",
+    "license": "CC0-1.0",
+    "author": {
+      "Kirill Sannikov": "All"
+    },
+    "path": "assets/environment/painted_wooden_cabinet.glb",
+    "lazy": true,
+    "triangles": 862,
+    "texture": 512,
+    "animations": [],
+    "code": "A305"
+  },
+  {
+    "id": "painted_wooden_nightstand",
+    "label": "Painted Wooden Nightstand",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/painted_wooden_nightstand",
+    "license": "CC0-1.0",
+    "author": {
+      "Kirill Sannikov": "All"
+    },
+    "path": "assets/environment/painted_wooden_nightstand.glb",
+    "lazy": false,
+    "triangles": 193,
+    "texture": 512,
+    "animations": [],
+    "code": "A306"
+  },
+  {
+    "id": "painted_wooden_shelves",
+    "label": "Painted Wooden Shelves",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/painted_wooden_shelves",
+    "license": "CC0-1.0",
+    "author": {
+      "Kirill Sannikov": "All"
+    },
+    "path": "assets/environment/painted_wooden_shelves.glb",
+    "lazy": false,
+    "triangles": 198,
+    "texture": 512,
+    "animations": [],
+    "code": "A307"
+  },
+  {
+    "id": "painted_wooden_sofa",
+    "label": "Painted Wooden Sofa",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/painted_wooden_sofa",
+    "license": "CC0-1.0",
+    "author": {
+      "Kirill Sannikov": "All"
+    },
+    "path": "assets/environment/painted_wooden_sofa.glb",
+    "lazy": true,
+    "triangles": 2213,
+    "texture": 512,
+    "animations": [],
+    "code": "A308"
+  },
+  {
+    "id": "park-ranger-suv",
+    "label": "Park Ranger Suv",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/park-ranger-suv",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/park-ranger-suv.glb",
+    "lazy": true,
+    "triangles": 16892,
+    "texture": 768,
+    "animations": [],
+    "code": "A309"
+  },
+  {
+    "id": "periwinkle_plant",
+    "label": "Periwinkle Plant",
+    "category": "Garden",
+    "source": "https://polyhaven.com/a/periwinkle_plant",
+    "license": "CC0-1.0",
+    "author": {
+      "Amal Kumar": "All"
+    },
+    "path": "assets/environment/periwinkle_plant.glb",
+    "lazy": true,
+    "triangles": 13021,
+    "texture": 512,
+    "animations": [],
+    "code": "A310"
+  },
+  {
+    "id": "plastic_broom",
+    "label": "Plastic Broom",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/plastic_broom",
+    "license": "CC0-1.0",
+    "author": {
+      "L": "All"
+    },
+    "path": "assets/environment/plastic_broom.glb",
+    "lazy": true,
+    "triangles": 7117,
+    "texture": 512,
+    "animations": [],
+    "code": "A311"
+  },
+  {
+    "id": "pliers",
+    "label": "Pliers",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/pliers",
+    "license": "CC0-1.0",
+    "author": {
+      "PierreB3D": "All"
+    },
+    "path": "assets/environment/pliers.glb",
+    "lazy": true,
+    "triangles": 1724,
+    "texture": 512,
+    "animations": [],
+    "code": "A312"
+  },
+  {
+    "id": "police-station-building",
+    "label": "Police Station Building",
+    "category": "Architecture",
+    "source": "https://mint.gg/free-3d-models/police-station-building",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/environment/police-station-building.glb",
+    "lazy": true,
+    "triangles": 16769,
+    "texture": 768,
+    "animations": [],
+    "code": "A313"
+  },
+  {
+    "id": "police-suv",
+    "label": "Police Suv",
+    "category": "Vehicles",
+    "source": "https://mint.gg/free-3d-models/police-suv",
+    "license": "CC0-1.0",
+    "author": "Mint",
+    "path": "assets/vehicles/police-suv.glb",
+    "lazy": true,
+    "triangles": 16286,
+    "texture": 768,
+    "animations": [],
+    "code": "A314"
+  },
+  {
+    "id": "projector_screen",
+    "label": "Projector Screen",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/projector_screen",
+    "license": "CC0-1.0",
+    "author": {
+      "PeterM": "All"
+    },
+    "path": "assets/environment/projector_screen.glb",
+    "lazy": true,
+    "triangles": 3311,
+    "texture": 512,
+    "animations": [],
+    "code": "A315"
+  },
+  {
+    "id": "propane_tank",
+    "label": "Propane Tank",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/propane_tank",
+    "license": "CC0-1.0",
+    "author": {
+      "Slinc": "All"
+    },
+    "path": "assets/environment/propane_tank.glb",
+    "lazy": true,
+    "triangles": 1989,
+    "texture": 512,
+    "animations": [],
+    "code": "A316"
+  },
+  {
+    "id": "quiver_tree_01",
+    "label": "Quiver Tree 01",
+    "category": "Garden",
+    "source": "https://polyhaven.com/a/quiver_tree_01",
+    "license": "CC0-1.0",
+    "author": {
+      "James Ray Cock": "Photography",
+      "Dario Barresi": "Photography",
+      "Rico Cilliers": "modeling"
+    },
+    "path": "assets/environment/quiver_tree_01.glb",
+    "lazy": true,
+    "triangles": 24011,
+    "texture": 512,
+    "animations": [],
+    "code": "A317"
+  },
+  {
+    "id": "retro_multimeter",
+    "label": "Retro Multimeter",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/retro_multimeter",
+    "license": "CC0-1.0",
+    "author": {
+      "elli moeller": "All"
+    },
+    "path": "assets/environment/retro_multimeter.glb",
+    "lazy": true,
+    "triangles": 3468,
+    "texture": 512,
+    "animations": [],
+    "code": "A318"
+  },
+  {
+    "id": "rock_moss_set_02",
+    "label": "Rock Moss Set 02",
+    "category": "Garden",
+    "source": "https://polyhaven.com/a/rock_moss_set_02",
+    "license": "CC0-1.0",
+    "author": {
+      "Kless Gyzen": "All"
+    },
+    "path": "assets/environment/rock_moss_set_02.glb",
+    "lazy": true,
+    "triangles": 21898,
+    "texture": 512,
+    "animations": [],
+    "code": "A319"
+  },
+  {
+    "id": "rollershutter_window_01",
+    "label": "Rollershutter Window 01",
+    "category": "Street",
+    "source": "https://polyhaven.com/a/rollershutter_window_01",
+    "license": "CC0-1.0",
+    "author": {
+      "MP": "All"
+    },
+    "path": "assets/environment/rollershutter_window_01.glb",
+    "lazy": true,
+    "triangles": 822,
+    "texture": 512,
+    "animations": [],
+    "code": "A320"
+  },
+  {
+    "id": "round_wooden_table_01",
+    "label": "Round Wooden Table 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/round_wooden_table_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Ulan Cabanilla": "All"
+    },
+    "path": "assets/environment/round_wooden_table_01.glb",
+    "lazy": true,
+    "triangles": 3281,
+    "texture": 512,
+    "animations": [],
+    "code": "A321"
+  },
+  {
+    "id": "rusted_spade_01",
+    "label": "Rusted Spade 01",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/rusted_spade_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Blemonade": "All"
+    },
+    "path": "assets/environment/rusted_spade_01.glb",
+    "lazy": true,
+    "triangles": 4345,
+    "texture": 512,
+    "animations": [],
+    "code": "A322"
+  },
+  {
+    "id": "ryan_smart",
+    "label": "Ryan Smart",
+    "category": "Characters",
+    "source": "https://github.com/memoriesrohit/avatar-studio",
+    "license": "MIT",
+    "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+    "path": "assets/characters/ryan_smart.glb",
+    "lazy": true,
+    "triangles": 7978,
+    "texture": 768,
+    "animations": [
+      "Idle",
+      "Walk",
+      "Wave",
+      "Talk",
+      "Argue",
+      "Laugh",
+      "Think",
+      "Phone"
+    ],
+    "code": "A323"
+  },
+  {
+    "id": "screwdriver",
+    "label": "Screwdriver",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/screwdriver",
+    "license": "CC0-1.0",
+    "author": {
+      "PierreB3D": "All"
+    },
+    "path": "assets/environment/screwdriver.glb",
+    "lazy": true,
+    "triangles": 1296,
+    "texture": 512,
+    "animations": [],
+    "code": "A324"
+  },
+  {
+    "id": "security_camera_02",
+    "label": "Security Camera 02",
+    "category": "Street",
+    "source": "https://polyhaven.com/a/security_camera_02",
+    "license": "CC0-1.0",
+    "author": {
+      "Garrison Gager": "Modeling & Texturing",
+      "Yann Kervran": "Rigging"
+    },
+    "path": "assets/environment/security_camera_02.glb",
+    "lazy": true,
+    "triangles": 4740,
+    "texture": 512,
+    "animations": [],
+    "code": "A325"
+  },
+  {
+    "id": "seeding_tray_01",
+    "label": "Seeding Tray 01",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/seeding_tray_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Satyaki Mandal": "All"
+    },
+    "path": "assets/environment/seeding_tray_01.glb",
+    "lazy": true,
+    "triangles": 3166,
+    "texture": 512,
+    "animations": [],
+    "code": "A326"
+  },
+  {
+    "id": "shrub_sorrel_01",
+    "label": "Shrub Sorrel 01",
+    "category": "Garden",
+    "source": "https://polyhaven.com/a/shrub_sorrel_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Rico Cilliers": "All"
+    },
+    "path": "assets/environment/shrub_sorrel_01.glb",
+    "lazy": true,
+    "triangles": 530,
+    "texture": 512,
+    "animations": [],
+    "code": "A327"
+  },
+  {
+    "id": "side_table_01",
+    "label": "Side Table 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/side_table_01",
+    "license": "CC0-1.0",
+    "author": {
+      "James Ray Cock": "All"
+    },
+    "path": "assets/environment/side_table_01.glb",
+    "lazy": true,
+    "triangles": 1046,
+    "texture": 512,
+    "animations": [],
+    "code": "A328"
+  },
+  {
+    "id": "signal_flashlight",
+    "label": "Signal Flashlight",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/signal_flashlight",
+    "license": "CC0-1.0",
+    "author": {
+      "Ji\u0159\u00ed Pt\u00e1\u010dek": "All"
+    },
+    "path": "assets/environment/signal_flashlight.glb",
+    "lazy": true,
+    "triangles": 3722,
+    "texture": 512,
+    "animations": [],
+    "code": "A329"
+  },
+  {
+    "id": "sledgehammer_01",
+    "label": "Sledgehammer 01",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/sledgehammer_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Dylan Guzman": "All"
+    },
+    "path": "assets/environment/sledgehammer_01.glb",
+    "lazy": true,
+    "triangles": 985,
+    "texture": 512,
+    "animations": [],
+    "code": "A330"
+  },
+  {
+    "id": "small_oil_can_01",
+    "label": "Small Oil Can 01",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/small_oil_can_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Raven van de Werken": "All"
+    },
+    "path": "assets/environment/small_oil_can_01.glb",
+    "lazy": true,
+    "triangles": 6363,
+    "texture": 512,
+    "animations": [],
+    "code": "A331"
+  },
+  {
+    "id": "sofa_03",
+    "label": "Sofa 03",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/sofa_03",
+    "license": "CC0-1.0",
+    "author": {
+      "Fran Calvente": "All"
+    },
+    "path": "assets/environment/sofa_03.glb",
+    "lazy": false,
+    "triangles": 3039,
+    "texture": 512,
+    "animations": [],
+    "code": "A332"
+  },
+  {
+    "id": "standing_chalkboard_01",
+    "label": "Standing Chalkboard 01",
+    "category": "Street",
+    "source": "https://polyhaven.com/a/standing_chalkboard_01",
+    "license": "CC0-1.0",
+    "author": {
+      "ParzivalCG": "All"
+    },
+    "path": "assets/environment/standing_chalkboard_01.glb",
+    "lazy": true,
+    "triangles": 906,
+    "texture": 512,
+    "animations": [],
+    "code": "A333"
+  },
+  {
+    "id": "steel_frame_shelves_02",
+    "label": "Steel Frame Shelves 02",
+    "category": "Street",
+    "source": "https://polyhaven.com/a/steel_frame_shelves_02",
+    "license": "CC0-1.0",
+    "author": {
+      "James Ray Cock": "All"
+    },
+    "path": "assets/environment/steel_frame_shelves_02.glb",
+    "lazy": true,
+    "triangles": 1652,
+    "texture": 512,
+    "animations": [],
+    "code": "A334"
+  },
+  {
+    "id": "stone_01",
+    "label": "Stone 01",
+    "category": "Garden",
+    "source": "https://polyhaven.com/a/stone_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Dario Barresi": "Photography",
+      "Rico Cilliers": "photography, processing"
+    },
+    "path": "assets/environment/stone_01.glb",
+    "lazy": true,
+    "triangles": 20336,
+    "texture": 512,
+    "animations": [],
+    "code": "A335"
+  },
+  {
+    "id": "tea_set_01",
+    "label": "Tea Set 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/tea_set_01",
+    "license": "CC0-1.0",
+    "author": {
+      "James Ray Cock": "texturing",
+      "Rico Cilliers": "modeling",
+      "Jurita Burger": "graphic design"
+    },
+    "path": "assets/environment/tea_set_01.glb",
+    "lazy": true,
+    "triangles": 15302,
+    "texture": 512,
+    "animations": [],
+    "code": "A336"
+  },
+  {
+    "id": "throw_pillows_01",
+    "label": "Throw Pillows 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/throw_pillows_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Serhii Khromov": "All"
+    },
+    "path": "assets/environment/throw_pillows_01.glb",
+    "lazy": false,
+    "triangles": 2416,
+    "texture": 512,
+    "animations": [],
+    "code": "A337"
+  },
+  {
+    "id": "tree_stump_02",
+    "label": "Tree Stump 02",
+    "category": "Garden",
+    "source": "https://polyhaven.com/a/tree_stump_02",
+    "license": "CC0-1.0",
+    "author": {
+      "Rob Tuytel": "All"
+    },
+    "path": "assets/environment/tree_stump_02.glb",
+    "lazy": true,
+    "triangles": 9969,
+    "texture": 512,
+    "animations": [],
+    "code": "A338"
+  },
+  {
+    "id": "trowel_01",
+    "label": "Trowel 01",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/trowel_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Satyaki Mandal": "All"
+    },
+    "path": "assets/environment/trowel_01.glb",
+    "lazy": true,
+    "triangles": 1990,
+    "texture": 512,
+    "animations": [],
+    "code": "A339"
+  },
+  {
+    "id": "vintage_crutches_01",
+    "label": "Vintage Crutches 01",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/vintage_crutches_01",
+    "license": "CC0-1.0",
+    "author": {
+      "James Ray Cock": "All"
+    },
+    "path": "assets/environment/vintage_crutches_01.glb",
+    "lazy": true,
+    "triangles": 4037,
+    "texture": 512,
+    "animations": [],
+    "code": "A340"
+  },
+  {
+    "id": "vintage_day_bed",
+    "label": "Vintage Day Bed",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/vintage_day_bed",
+    "license": "CC0-1.0",
+    "author": {
+      "Aron \u0141yczek": "All"
+    },
+    "path": "assets/environment/vintage_day_bed.glb",
+    "lazy": true,
+    "triangles": 1031,
+    "texture": 512,
+    "animations": [],
+    "code": "A341"
+  },
+  {
+    "id": "vintage_electric_kettle",
+    "label": "Vintage Electric Kettle",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/vintage_electric_kettle",
+    "license": "CC0-1.0",
+    "author": {
+      "SV Garip": "All"
+    },
+    "path": "assets/environment/vintage_electric_kettle.glb",
+    "lazy": false,
+    "triangles": 5635,
+    "texture": 512,
+    "animations": [],
+    "code": "A342"
+  },
+  {
+    "id": "vintage_flashlight",
+    "label": "Vintage Flashlight",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/vintage_flashlight",
+    "license": "CC0-1.0",
+    "author": {
+      "Omar M. El-Safy": "All"
+    },
+    "path": "assets/environment/vintage_flashlight.glb",
+    "lazy": true,
+    "triangles": 4013,
+    "texture": 512,
+    "animations": [],
+    "code": "A343"
+  },
+  {
+    "id": "vintage_grandfather_clock_01",
+    "label": "Vintage Grandfather Clock 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/vintage_grandfather_clock_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Yann Kervran": "Rigging",
+      "James Ray Cock": "Modeling & Texturing"
+    },
+    "path": "assets/environment/vintage_grandfather_clock_01.glb",
+    "lazy": true,
+    "triangles": 3258,
+    "texture": 512,
+    "animations": [],
+    "code": "A344"
+  },
+  {
+    "id": "vintage_stapler",
+    "label": "Vintage Stapler",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/vintage_stapler",
+    "license": "CC0-1.0",
+    "author": {
+      "Mateusz Sadek": "All"
+    },
+    "path": "assets/environment/vintage_stapler.glb",
+    "lazy": true,
+    "triangles": 1693,
+    "texture": 512,
+    "animations": [],
+    "code": "A345"
+  },
+  {
+    "id": "vintage_suitcase",
+    "label": "Vintage Suitcase",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/vintage_suitcase",
+    "license": "CC0-1.0",
+    "author": {
+      "Maximilian Schuster": "All"
+    },
+    "path": "assets/environment/vintage_suitcase.glb",
+    "lazy": false,
+    "triangles": 6258,
+    "texture": 512,
+    "animations": [],
+    "code": "A346"
+  },
+  {
+    "id": "wicker_basket_01",
+    "label": "Wicker Basket 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/wicker_basket_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Kuutti Siitonen": "All"
+    },
+    "path": "assets/environment/wicker_basket_01.glb",
+    "lazy": true,
+    "triangles": 8464,
+    "texture": 512,
+    "animations": [],
+    "code": "A347"
+  },
+  {
+    "id": "wooden_bowl_01",
+    "label": "Wooden Bowl 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/wooden_bowl_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Oliver Harries": "All"
+    },
+    "path": "assets/environment/wooden_bowl_01.glb",
+    "lazy": true,
+    "triangles": 5366,
+    "texture": 512,
+    "animations": [],
+    "code": "A348"
+  },
+  {
+    "id": "wooden_bucket_01",
+    "label": "Wooden Bucket 01",
+    "category": "Equipment",
+    "source": "https://polyhaven.com/a/wooden_bucket_01",
+    "license": "CC0-1.0",
+    "author": {
+      "James Ray Cock": "All"
+    },
+    "path": "assets/environment/wooden_bucket_01.glb",
+    "lazy": true,
+    "triangles": 1943,
+    "texture": 512,
+    "animations": [],
+    "code": "A349"
+  },
+  {
+    "id": "wooden_cutting_board",
+    "label": "Wooden Cutting Board",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/wooden_cutting_board",
+    "license": "CC0-1.0",
+    "author": {
+      "Kuutti Siitonen": "All"
+    },
+    "path": "assets/environment/wooden_cutting_board.glb",
+    "lazy": true,
+    "triangles": 1337,
+    "texture": 512,
+    "animations": [],
+    "code": "A350"
+  },
+  {
+    "id": "wooden_display_shelves_01",
+    "label": "Wooden Display Shelves 01",
+    "category": "Home",
+    "source": "https://polyhaven.com/a/wooden_display_shelves_01",
+    "license": "CC0-1.0",
+    "author": {
+      "James Ray Cock": "All"
+    },
+    "path": "assets/environment/wooden_display_shelves_01.glb",
+    "lazy": true,
+    "triangles": 1204,
+    "texture": 512,
+    "animations": [],
+    "code": "A351"
   }
 ]

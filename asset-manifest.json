@@ -1,6 +1,6 @@
 {
   "project": "SOUTHLINE \u2014 Living City",
-  "asset_count": 135,
+  "asset_count": 338,
   "assets": [
     {
       "name": "Downtown City MegaKit \u2014 Free Standard version",
@@ -3338,8 +3338,4432 @@
           "sha256": "7ef8f4b3fa204297b50d36c813972e7ea48067a9feb1805a6083b7ee2099618c"
         }
       ]
+    },
+    {
+      "name": "1960s-fastback-coupe",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/1960s-fastback-coupe",
+      "download": "https://mint.gg/free-3d-models/download/1960s-fastback-coupe.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16419,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/1960s-fastback-coupe.glb",
+          "bytes": 396288,
+          "sha256": "03b677f8ac41f670fa1428250b932aff4da1a0a25b93e17c0af0fb8d2348c115"
+        }
+      ]
+    },
+    {
+      "name": "1980s-boxy-sedan",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/1980s-boxy-sedan",
+      "download": "https://mint.gg/free-3d-models/download/1980s-boxy-sedan.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16509,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/1980s-boxy-sedan.glb",
+          "bytes": 380172,
+          "sha256": "fe22c007c21769975c92e4f4fcccb973ee5bb71821ed76f6be4c696a3b5fb544"
+        }
+      ]
+    },
+    {
+      "name": "1980s-square-body-pickup",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/1980s-square-body-pickup",
+      "download": "https://mint.gg/free-3d-models/download/1980s-square-body-pickup.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16796,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/1980s-square-body-pickup.glb",
+          "bytes": 430560,
+          "sha256": "11d46e29bccaef906c283989ea309c0a1fe0d079d4ba6f343869bcb5542910fb"
+        }
+      ]
+    },
+    {
+      "name": "1990s-family-sedan",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/1990s-family-sedan",
+      "download": "https://mint.gg/free-3d-models/download/1990s-family-sedan.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16946,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/1990s-family-sedan.glb",
+          "bytes": 351028,
+          "sha256": "1488164b9ae8000dba0a96425328985461c0acb9771d0bc37301dd4c95d4f4b8"
+        }
+      ]
+    },
+    {
+      "name": "ArmChair_01",
+      "author": {
+        "Kirill Sannikov": "All"
+      },
+      "source": "https://polyhaven.com/a/ArmChair_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/ArmChair_01/ArmChair_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 2137,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/ArmChair_01.glb",
+          "bytes": 145980,
+          "sha256": "969f586b26f3647f10d6276b8a06aa1363675314964ed1a666d4480990e2bd33"
+        }
+      ]
+    },
+    {
+      "name": "BarberShopChair_01",
+      "author": {
+        "Fernando Quinn": "All"
+      },
+      "source": "https://polyhaven.com/a/BarberShopChair_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/BarberShopChair_01/BarberShopChair_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 3325,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/BarberShopChair_01.glb",
+          "bytes": 254204,
+          "sha256": "bc2ddd494dcb83df80eec891108c9feabdb122e94de2888d5b61c69aeb1a0f63"
+        }
+      ]
+    },
+    {
+      "name": "Camera_01",
+      "author": {
+        "Rajil Jose Macatangay": "All"
+      },
+      "source": "https://polyhaven.com/a/Camera_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/Camera_01/Camera_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 10248,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/Camera_01.glb",
+          "bytes": 423352,
+          "sha256": "6b6b18fa0eaba76a05cef2f5b80b329b7fc400ceb16938b80f61e9bfe1a1bafc"
+        }
+      ]
+    },
+    {
+      "name": "ClassicConsole_01",
+      "author": {
+        "Kirill Sannikov": "All"
+      },
+      "source": "https://polyhaven.com/a/ClassicConsole_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/ClassicConsole_01/ClassicConsole_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 2870,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/ClassicConsole_01.glb",
+          "bytes": 159092,
+          "sha256": "251ef3fd1c2111bb1310bbccd45173bd94c1c0fd6f95aafe0de5a8a8867f67d6"
+        }
+      ]
+    },
+    {
+      "name": "ClassicNightstand_01",
+      "author": {
+        "Kirill Sannikov": "All"
+      },
+      "source": "https://polyhaven.com/a/ClassicNightstand_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/ClassicNightstand_01/ClassicNightstand_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 760,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/ClassicNightstand_01.glb",
+          "bytes": 76824,
+          "sha256": "1f0e31d6727a4caf59b11efa112b3a7503b7ef0fc8a68d09d1eb316c01d0b2c1"
+        }
+      ]
+    },
+    {
+      "name": "CoffeeCart_01",
+      "author": {
+        "Joe Seabuhr": "All"
+      },
+      "source": "https://polyhaven.com/a/CoffeeCart_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/CoffeeCart_01/CoffeeCart_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 10508,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/CoffeeCart_01.glb",
+          "bytes": 333136,
+          "sha256": "41149f5d4f436a924e4de0919b369c0d780842d6d8554fd01b62109e049662c7"
+        }
+      ]
+    },
+    {
+      "name": "CoffeeTable_01",
+      "author": {
+        "Fernando Quinn": "All"
+      },
+      "source": "https://polyhaven.com/a/CoffeeTable_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/CoffeeTable_01/CoffeeTable_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 3952,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/CoffeeTable_01.glb",
+          "bytes": 170612,
+          "sha256": "d3542d8da6a6b94d031ceedee6d14719e40b2639a02bf3f59f751137e56f82a4"
+        }
+      ]
+    },
+    {
+      "name": "Drill_01",
+      "author": {
+        "Fernando Quinn": "All"
+      },
+      "source": "https://polyhaven.com/a/Drill_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/Drill_01/Drill_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1111,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/Drill_01.glb",
+          "bytes": 106928,
+          "sha256": "2f198d55e4bf16cb93377fdc067c55b66f17e48568e35b8fe07615bf42d17398"
+        }
+      ]
+    },
+    {
+      "name": "GothicBed_01",
+      "author": {
+        "Kirill Sannikov": "All"
+      },
+      "source": "https://polyhaven.com/a/GothicBed_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/GothicBed_01/GothicBed_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 7123,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/GothicBed_01.glb",
+          "bytes": 212436,
+          "sha256": "80dc31aae25a923587e7c71ebac2ed1c251b57dcc2be7d5399b99482f76b175f"
+        }
+      ]
+    },
+    {
+      "name": "GothicCabinet_01",
+      "author": {
+        "Kirill Sannikov": "All"
+      },
+      "source": "https://polyhaven.com/a/GothicCabinet_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/GothicCabinet_01/GothicCabinet_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 4621,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/GothicCabinet_01.glb",
+          "bytes": 192236,
+          "sha256": "612dc102f77f7d81146f6483d47ebf043d9f996b0976507e04bd7ee29ff2e804"
+        }
+      ]
+    },
+    {
+      "name": "GreenChair_01",
+      "author": {
+        "Kirill Sannikov": "All"
+      },
+      "source": "https://polyhaven.com/a/GreenChair_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/GreenChair_01/GreenChair_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1600,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/GreenChair_01.glb",
+          "bytes": 125624,
+          "sha256": "534de2cf8c902fb32e09efd415c8583a6e7434155bae645f4b3f090039921e27"
+        }
+      ]
+    },
+    {
+      "name": "Megaphone_01",
+      "author": {
+        "Ethan Simon-Law": "All"
+      },
+      "source": "https://polyhaven.com/a/Megaphone_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/Megaphone_01/Megaphone_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 6008,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/Megaphone_01.glb",
+          "bytes": 141284,
+          "sha256": "d0fd1c24298da5b8f596b0a4db6fe6aeeb2f0a4267a7bf634cc91e680939b6e5"
+        }
+      ]
+    },
+    {
+      "name": "Ottoman_01",
+      "author": {
+        "Caspian Fortune": "All"
+      },
+      "source": "https://polyhaven.com/a/Ottoman_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/Ottoman_01/Ottoman_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1610,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/Ottoman_01.glb",
+          "bytes": 107240,
+          "sha256": "926a7efb2742874171a6aaf6b3f49113e9e9f982a6ba78667b4f26fe14b5c8cf"
+        }
+      ]
+    },
+    {
+      "name": "Rockingchair_01",
+      "author": {
+        "Jorge Camacho": "All"
+      },
+      "source": "https://polyhaven.com/a/Rockingchair_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/Rockingchair_01/Rockingchair_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 4509,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/Rockingchair_01.glb",
+          "bytes": 157764,
+          "sha256": "6ad9246f749592dbc236bfbde55cd6062aff99d060f22f689bea506f037755a1"
+        }
+      ]
+    },
+    {
+      "name": "SchoolChair_01",
+      "author": {
+        "Ethan Place": "All"
+      },
+      "source": "https://polyhaven.com/a/SchoolChair_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/SchoolChair_01/SchoolChair_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1927,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/SchoolChair_01.glb",
+          "bytes": 87016,
+          "sha256": "d84bc4c87ed61df14c1a1b0a24375510bdb92ed0b6d308b67ac0b192b769d62f"
+        }
+      ]
+    },
+    {
+      "name": "SchoolDesk_01",
+      "author": {
+        "Ethan Place": "All"
+      },
+      "source": "https://polyhaven.com/a/SchoolDesk_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/SchoolDesk_01/SchoolDesk_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1580,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/SchoolDesk_01.glb",
+          "bytes": 72680,
+          "sha256": "5f9e964aa94879f6c47cb4938e0d00b50ce3b18967cac6e55467e9c3079c1d97"
+        }
+      ]
+    },
+    {
+      "name": "Shelf_01",
+      "author": {
+        "Gabriel Radi\u0107": "All"
+      },
+      "source": "https://polyhaven.com/a/Shelf_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/Shelf_01/Shelf_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 170,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/Shelf_01.glb",
+          "bytes": 109232,
+          "sha256": "8d32e78c7c3d0934c69c368d521200010fa56a378e46b22862b84503b3c7011f"
+        }
+      ]
+    },
+    {
+      "name": "Television_01",
+      "author": {
+        "Gabriel Radi\u0107": "All"
+      },
+      "source": "https://polyhaven.com/a/Television_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/Television_01/Television_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 728,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/Television_01.glb",
+          "bytes": 99164,
+          "sha256": "b4d16dd791f2075c8ffcb66554cfc0c24cf42bbbe6494edaf814185ea7d24023"
+        }
+      ]
+    },
+    {
+      "name": "Ukulele_01",
+      "author": {
+        "Joseph Burgan": "All"
+      },
+      "source": "https://polyhaven.com/a/Ukulele_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/Ukulele_01/Ukulele_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 3385,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/Ukulele_01.glb",
+          "bytes": 160412,
+          "sha256": "f5fae8025e3e52fe0eac5725ac7a66b64b742729b3061e196d4881fff6cb25f9"
+        }
+      ]
+    },
+    {
+      "name": "WetFloorSign_01",
+      "author": {
+        "Fran Calvente": "All"
+      },
+      "source": "https://polyhaven.com/a/WetFloorSign_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/WetFloorSign_01/WetFloorSign_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 104,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/WetFloorSign_01.glb",
+          "bytes": 55000,
+          "sha256": "b9a1f066c2eae2e05dfd16f475063b5fea722a6d2a14c9c3ec76414a71df98e3"
+        }
+      ]
+    },
+    {
+      "name": "WoodenChair_01",
+      "author": {
+        "Jake Mobley": "All"
+      },
+      "source": "https://polyhaven.com/a/WoodenChair_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/WoodenChair_01/WoodenChair_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 7596,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/WoodenChair_01.glb",
+          "bytes": 212376,
+          "sha256": "585218e94afdce0c8d8ae4321e7df04188e9b63ce1059b2b025c56e6f8eb355b"
+        }
+      ]
+    },
+    {
+      "name": "WoodenTable_01",
+      "author": {
+        "Ethan Place": "All"
+      },
+      "source": "https://polyhaven.com/a/WoodenTable_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/WoodenTable_01/WoodenTable_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 404,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/WoodenTable_01.glb",
+          "bytes": 108180,
+          "sha256": "cc1202eb4001e424ade5cdccabbe6835010a76065fb4f989fb2258ec065aa11e"
+        }
+      ]
+    },
+    {
+      "name": "adjustable_wrench",
+      "author": {
+        "Mateusz Sadek": "All"
+      },
+      "source": "https://polyhaven.com/a/adjustable_wrench",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/adjustable_wrench/adjustable_wrench_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 2046,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/adjustable_wrench.glb",
+          "bytes": 189108,
+          "sha256": "8deca79657ff13700f09db35a7731c4129cdd1540dc8acd36e4b7d649f6484c1"
+        }
+      ]
+    },
+    {
+      "name": "adventure-touring-motorcycle",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/adventure-touring-motorcycle",
+      "download": "https://mint.gg/free-3d-models/download/adventure-touring-motorcycle.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 15946,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/adventure-touring-motorcycle.glb",
+          "bytes": 421320,
+          "sha256": "596e9e2d45d9e4bd9a7b6bad40acdeec59250f89dfc4921aa33d944f6184e075"
+        }
+      ]
+    },
+    {
+      "name": "aerial-ladder-fire-truck",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/aerial-ladder-fire-truck",
+      "download": "https://mint.gg/free-3d-models/download/aerial-ladder-fire-truck.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16558,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/vehicles/aerial-ladder-fire-truck.glb",
+          "bytes": 585264,
+          "sha256": "37b2499efe6310b34a47f90bd60483a18bf96ef54ac213509605fef1f5ba7ce6"
+        }
+      ]
+    },
+    {
+      "name": "airport-shuttle-bus",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/airport-shuttle-bus",
+      "download": "https://mint.gg/free-3d-models/download/airport-shuttle-bus.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16857,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/airport-shuttle-bus.glb",
+          "bytes": 409324,
+          "sha256": "b82fcd955299d05fcb4cc4bcdcfe4b81ace9f3c0b29f5fa0ca37aa641f13bea4"
+        }
+      ]
+    },
+    {
+      "name": "airport-terminal-building",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/airport-terminal-building",
+      "download": "https://mint.gg/free-3d-models/download/airport-terminal-building.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 15831,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/airport-terminal-building.glb",
+          "bytes": 420856,
+          "sha256": "2898262c9b5c0d6a82e756657320caced0267c07bd6f0ed510514acdd9f26877"
+        }
+      ]
+    },
+    {
+      "name": "alarm_clock_01",
+      "author": {
+        "Yann Kervran": "Rigging",
+        "James Ray Cock": "Modeling & Texturing"
+      },
+      "source": "https://polyhaven.com/a/alarm_clock_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/alarm_clock_01/alarm_clock_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 3413,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/alarm_clock_01.glb",
+          "bytes": 137088,
+          "sha256": "9e3af21c33058bdb85a58dcfaf39d996130aa45092880615ce4b7644ad4c63e3"
+        }
+      ]
+    },
+    {
+      "name": "all_purpose_cleaner",
+      "author": {
+        "Kuutti Siitonen": "All"
+      },
+      "source": "https://polyhaven.com/a/all_purpose_cleaner",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/all_purpose_cleaner/all_purpose_cleaner_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1756,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/all_purpose_cleaner.glb",
+          "bytes": 67828,
+          "sha256": "088e7d55ff9fa6bf16c824ac6cc48981e58412dcc63abc346c6e7a5dea319eb2"
+        }
+      ]
+    },
+    {
+      "name": "american_football",
+      "author": {
+        "Riley Queen": "All"
+      },
+      "source": "https://polyhaven.com/a/american_football",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/american_football/american_football_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1702,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/american_football.glb",
+          "bytes": 181860,
+          "sha256": "b1007cb243ecb3348a587b09285dcdc1da1c19a5660c7354b269723f8d83e269"
+        }
+      ]
+    },
+    {
+      "name": "anthurium_botany_01",
+      "author": {
+        "Rob Tuytel": "scanning",
+        "Rico Cilliers": "modeling"
+      },
+      "source": "https://polyhaven.com/a/anthurium_botany_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/anthurium_botany_01/anthurium_botany_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 25509,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/anthurium_botany_01.glb",
+          "bytes": 339420,
+          "sha256": "e1280ab5967b4a040458a5d1bfa0b5710c53b0ba4394e78ee53e6b0e73637d3b"
+        }
+      ]
+    },
+    {
+      "name": "apartment-tower-block",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/apartment-tower-block",
+      "download": "https://mint.gg/free-3d-models/download/apartment-tower-block.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16952,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/apartment-tower-block.glb",
+          "bytes": 637820,
+          "sha256": "4b8623d0ad3d0bc1b5fa91931b3bf669160888c753e1d78a488a3b048d811a2c"
+        }
+      ]
+    },
+    {
+      "name": "art-deco-apartment-building",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/art-deco-apartment-building",
+      "download": "https://mint.gg/free-3d-models/download/art-deco-apartment-building.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16133,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/art-deco-apartment-building.glb",
+          "bytes": 345552,
+          "sha256": "6f330cea41af08e944ae3447c56ccf10dc0c707b3abf7e27e01504c863b08ffe"
+        }
+      ]
+    },
+    {
+      "name": "art-deco-house",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/art-deco-house",
+      "download": "https://mint.gg/free-3d-models/download/art-deco-house.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 15844,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/art-deco-house.glb",
+          "bytes": 284884,
+          "sha256": "fde435397fb7d22e12b2848b5633736bf205ea14c302858caf7da140cbf0eae8"
+        }
+      ]
+    },
+    {
+      "name": "articulated-city-bus",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/articulated-city-bus",
+      "download": "https://mint.gg/free-3d-models/download/articulated-city-bus.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16680,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/articulated-city-bus.glb",
+          "bytes": 326932,
+          "sha256": "7d54320069929dfc9dc8ff36a3051257782e79985cba08336c8dc375109817b8"
+        }
+      ]
+    },
+    {
+      "name": "bananas",
+      "author": {
+        "Alexander Shulha": "All"
+      },
+      "source": "https://polyhaven.com/a/bananas",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/bananas/bananas_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 17806,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/bananas.glb",
+          "bytes": 243620,
+          "sha256": "393927eb9673c56422ee84a93a76cb2524c27b4edafdd4d73e796749e5d1f817"
+        }
+      ]
+    },
+    {
+      "name": "bar_chair_round_01",
+      "author": {
+        "Dairon Sanchez": "All"
+      },
+      "source": "https://polyhaven.com/a/bar_chair_round_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/bar_chair_round_01/bar_chair_round_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 14372,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/bar_chair_round_01.glb",
+          "bytes": 515188,
+          "sha256": "83d48efdecfca74c11cf4bff485a61c3c238d05af96f804f5d97d2449d75e1e1"
+        }
+      ]
+    },
+    {
+      "name": "barber-shop-building",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/barber-shop-building",
+      "download": "https://mint.gg/free-3d-models/download/barber-shop-building.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16419,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/barber-shop-building.glb",
+          "bytes": 279268,
+          "sha256": "2872bb6fd9b49ffbc2231eff71d2b552f6b1ea1fab9e6dab313457980311fc9d"
+        }
+      ]
+    },
+    {
+      "name": "bark_debris_01",
+      "author": {
+        "Greg Zaal": "photography",
+        "Jenelle van Heerden": "modeling"
+      },
+      "source": "https://polyhaven.com/a/bark_debris_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/bark_debris_01/bark_debris_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 73468,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/bark_debris_01.glb",
+          "bytes": 1025644,
+          "sha256": "769e172bf09359fd75fb97f2cb3c972ef0649985f36093543ea6343fb8135d1e"
+        }
+      ]
+    },
+    {
+      "name": "beach-house-on-stilts",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/beach-house-on-stilts",
+      "download": "https://mint.gg/free-3d-models/download/beach-house-on-stilts.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16908,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/beach-house-on-stilts.glb",
+          "bytes": 489892,
+          "sha256": "eb2207cf08d65786ff992c114df8c42667f7538360a777d69312aabc5fb11f4d"
+        }
+      ]
+    },
+    {
+      "name": "bench_vice_01",
+      "author": {
+        "Yann Kervran": "Rigging",
+        "Antanas Kep": "Modeling & Texturing"
+      },
+      "source": "https://polyhaven.com/a/bench_vice_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/bench_vice_01/bench_vice_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1113,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/bench_vice_01.glb",
+          "bytes": 164364,
+          "sha256": "cd0a5c5b2b1ac158abed93c51bbb0c6e9c06341096b300408faea559d6503b5d"
+        }
+      ]
+    },
+    {
+      "name": "binder_notebook",
+      "author": {
+        "DaDrood": "All"
+      },
+      "source": "https://polyhaven.com/a/binder_notebook",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/binder_notebook/binder_notebook_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 6866,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/binder_notebook.glb",
+          "bytes": 150172,
+          "sha256": "a94cb669836ab3d2665720ce30ffe5a925c266de6937f0fbe2f7d47350594ec4"
+        }
+      ]
+    },
+    {
+      "name": "binoculars",
+      "author": {
+        "Derek Wight": "All"
+      },
+      "source": "https://polyhaven.com/a/binoculars",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/binoculars/binoculars_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 7309,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/binoculars.glb",
+          "bytes": 185304,
+          "sha256": "9c3c62203492554d144c7cccfb8117ac3545351c5f065e921656838dc844d13d"
+        }
+      ]
+    },
+    {
+      "name": "blue-farm-tractor",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/blue-farm-tractor",
+      "download": "https://mint.gg/free-3d-models/download/blue-farm-tractor.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16014,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/vehicles/blue-farm-tractor.glb",
+          "bytes": 361868,
+          "sha256": "19297477bbf38000b2953b13e5a0ba5897f90a0ed34aa3dfbb20f0f77926c6e5"
+        }
+      ]
+    },
+    {
+      "name": "book_encyclopedia_set_01",
+      "author": {
+        "John Malcolm": "All"
+      },
+      "source": "https://polyhaven.com/a/book_encyclopedia_set_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/book_encyclopedia_set_01/book_encyclopedia_set_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 36934,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/book_encyclopedia_set_01.glb",
+          "bytes": 596680,
+          "sha256": "7b0ee4fb48a95e097ffe47cad433a845d07ae3c49bcc26f3c9fb0ddb14c5e90e"
+        }
+      ]
+    },
+    {
+      "name": "boombox",
+      "author": {
+        "Thomas Paul Mouilleron": "All"
+      },
+      "source": "https://polyhaven.com/a/boombox",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/boombox/boombox_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 3896,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/boombox.glb",
+          "bytes": 250840,
+          "sha256": "98e0026d9f20a0950e6368533a9613555cfcd47a2a6bba63aba78f0c3c4afe8b"
+        }
+      ]
+    },
+    {
+      "name": "brass_blowtorch",
+      "author": {
+        "Ulan Cabanilla": "All"
+      },
+      "source": "https://polyhaven.com/a/brass_blowtorch",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/brass_blowtorch/brass_blowtorch_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 4464,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/brass_blowtorch.glb",
+          "bytes": 171260,
+          "sha256": "5b89a64f7536003fd93b6e76c5ece4b301ced103cbfed6f75be6387681b5f0c8"
+        }
+      ]
+    },
+    {
+      "name": "brick-apartment-building",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/brick-apartment-building",
+      "download": "https://mint.gg/free-3d-models/download/brick-apartment-building.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16123,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/brick-apartment-building.glb",
+          "bytes": 422876,
+          "sha256": "1b2cb651383758cc92b065dafd72b7624bf4072e439c1c395b3b759c33034c66"
+        }
+      ]
+    },
+    {
+      "name": "brick-bakery-shop",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/brick-bakery-shop",
+      "download": "https://mint.gg/free-3d-models/download/brick-bakery-shop.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 15969,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/brick-bakery-shop.glb",
+          "bytes": 415188,
+          "sha256": "1abd947282e6f5fd78e3c8201d465454744e4c94055cce2cd852003099da4278"
+        }
+      ]
+    },
+    {
+      "name": "brick-bungalow-house",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/brick-bungalow-house",
+      "download": "https://mint.gg/free-3d-models/download/brick-bungalow-house.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16767,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/brick-bungalow-house.glb",
+          "bytes": 395528,
+          "sha256": "16ab1f04c5dba953f06d0d26127e707540b4d1752f6de53f8662a4304349b26f"
+        }
+      ]
+    },
+    {
+      "name": "british-terraced-house",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/british-terraced-house",
+      "download": "https://mint.gg/free-3d-models/download/british-terraced-house.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16782,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/british-terraced-house.glb",
+          "bytes": 409008,
+          "sha256": "3482529038a13a16b45f3c7074b21427edd174f0f9fe8fd2b37564f4259a95b4"
+        }
+      ]
+    },
+    {
+      "name": "bronze_whale_statue",
+      "author": {
+        "Tina": "All"
+      },
+      "source": "https://polyhaven.com/a/bronze_whale_statue",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/bronze_whale_statue/bronze_whale_statue_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1449,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/bronze_whale_statue.glb",
+          "bytes": 139660,
+          "sha256": "48c80367b963ce95b79defe641b4b8784c220f8b5156af7ad38808806b402610"
+        }
+      ]
+    },
+    {
+      "name": "building-under-construction",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/building-under-construction",
+      "download": "https://mint.gg/free-3d-models/download/building-under-construction.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16169,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/building-under-construction.glb",
+          "bytes": 337820,
+          "sha256": "7f41a916389e130080635af736fc4e5c945b89ca799862c4b983dd329da9a0e1"
+        }
+      ]
+    },
+    {
+      "name": "bus-station",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/bus-station",
+      "download": "https://mint.gg/free-3d-models/download/bus-station.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16849,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/bus-station.glb",
+          "bytes": 343600,
+          "sha256": "0e0a14678175d8677441fc8c85997f6b3ec521c1f1ad5d454612e103e7794a1d"
+        }
+      ]
+    },
+    {
+      "name": "caged_hanging_light",
+      "author": {
+        "Ulan Cabanilla": "All"
+      },
+      "source": "https://polyhaven.com/a/caged_hanging_light",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/caged_hanging_light/caged_hanging_light_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 8698,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/caged_hanging_light.glb",
+          "bytes": 266776,
+          "sha256": "44e028876b6050ef5e78ad3998526160c5b328db33ba8bfc817818ddfdde4463"
+        }
+      ]
+    },
+    {
+      "name": "calathea_orbifolia_01",
+      "author": {
+        "Rob Tuytel": "scanning",
+        "Rico Cilliers": "modeling"
+      },
+      "source": "https://polyhaven.com/a/calathea_orbifolia_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/calathea_orbifolia_01/calathea_orbifolia_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 6336,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/calathea_orbifolia_01.glb",
+          "bytes": 145524,
+          "sha256": "881dcff87bbd04c351ae896240aacf60a1dcd75fdc1ceb4b6429374e247dd819"
+        }
+      ]
+    },
+    {
+      "name": "cape-cod-house",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/cape-cod-house",
+      "download": "https://mint.gg/free-3d-models/download/cape-cod-house.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16478,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/cape-cod-house.glb",
+          "bytes": 408964,
+          "sha256": "b8faeef0f4affdff0b359ef966caeeb60417e39c3f0e50b1e0e9f1490912d095"
+        }
+      ]
+    },
+    {
+      "name": "car-wash-building",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/car-wash-building",
+      "download": "https://mint.gg/free-3d-models/download/car-wash-building.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16249,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/car-wash-building.glb",
+          "bytes": 245796,
+          "sha256": "2d2f00fd1965518a2f412177cbea87586d20d2718784f08f8174c363ffe8727b"
+        }
+      ]
+    },
+    {
+      "name": "cardboard_box_01",
+      "author": {
+        "Rahul Chaudhary": "All"
+      },
+      "source": "https://polyhaven.com/a/cardboard_box_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/cardboard_box_01/cardboard_box_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 6440,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/cardboard_box_01.glb",
+          "bytes": 153480,
+          "sha256": "794491b81b5191445567093ede2c049c1f56a93627cc6c8b9aa008b93e328440"
+        }
+      ]
+    },
+    {
+      "name": "carrot_cake",
+      "author": {
+        "Greg Zaal": "photography",
+        "James Ray Cock": "processing"
+      },
+      "source": "https://polyhaven.com/a/carrot_cake",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/carrot_cake/carrot_cake_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 5233,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/carrot_cake.glb",
+          "bytes": 313000,
+          "sha256": "4c109b2294377973d6971e6b92a894a62e495594792f0a536f793128d91968e5"
+        }
+      ]
+    },
+    {
+      "name": "cassette_player",
+      "author": {
+        "Oday Abuzaeed": "All"
+      },
+      "source": "https://polyhaven.com/a/cassette_player",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/cassette_player/cassette_player_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1832,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/cassette_player.glb",
+          "bytes": 179916,
+          "sha256": "f762eea7454d05d8eaedd1e09e912b998eacb8a0ae07a355dcab79db9486e824"
+        }
+      ]
+    },
+    {
+      "name": "cement-mixer-truck",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/cement-mixer-truck",
+      "download": "https://mint.gg/free-3d-models/download/cement-mixer-truck.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 15978,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/cement-mixer-truck.glb",
+          "bytes": 449396,
+          "sha256": "34221a72699a92a24f579d4fa9409a3f70c01f94bb4bc524e2d771f9dd23e6e5"
+        }
+      ]
+    },
+    {
+      "name": "cement_bag",
+      "author": {
+        "PierreB3D": "All"
+      },
+      "source": "https://polyhaven.com/a/cement_bag",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/cement_bag/cement_bag_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 319,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/cement_bag.glb",
+          "bytes": 58032,
+          "sha256": "2fb3c4317d6235fc6137e182671dfbb88eba519bdda45cdbd345910d01f1c23b"
+        }
+      ]
+    },
+    {
+      "name": "chess_set",
+      "author": {
+        "Riley Queen": "All"
+      },
+      "source": "https://polyhaven.com/a/chess_set",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/chess_set/chess_set_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 15112,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/chess_set.glb",
+          "bytes": 691168,
+          "sha256": "a7efa874d30f5cd02d3ba1694c9a6a6bfa132b0ddeb078f88f9bdd70d1271774"
+        }
+      ]
+    },
+    {
+      "name": "chinese_armchair",
+      "author": {
+        "Kirill Sannikov": "All"
+      },
+      "source": "https://polyhaven.com/a/chinese_armchair",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/chinese_armchair/chinese_armchair_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1015,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/chinese_armchair.glb",
+          "bytes": 104868,
+          "sha256": "3f11fd901f65b183c6800b459fc53f916cbd54f202e28b9456c9a5bc575b41e4"
+        }
+      ]
+    },
+    {
+      "name": "chinese_cabinet",
+      "author": {
+        "Kirill Sannikov": "All"
+      },
+      "source": "https://polyhaven.com/a/chinese_cabinet",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/chinese_cabinet/chinese_cabinet_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 5946,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/chinese_cabinet.glb",
+          "bytes": 185140,
+          "sha256": "246d154c95fed08bf354cbf627deeee25229dbf2416995312922789c6c0ff1d8"
+        }
+      ]
+    },
+    {
+      "name": "chinese_console_table",
+      "author": {
+        "Kirill Sannikov": "All"
+      },
+      "source": "https://polyhaven.com/a/chinese_console_table",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/chinese_console_table/chinese_console_table_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 5185,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/chinese_console_table.glb",
+          "bytes": 244448,
+          "sha256": "beba7b3b1294cb6d83c5111042879e9d59c19078409794434432e9a50c19555a"
+        }
+      ]
+    },
+    {
+      "name": "city-hall-building",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/city-hall-building",
+      "download": "https://mint.gg/free-3d-models/download/city-hall-building.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 15945,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/city-hall-building.glb",
+          "bytes": 506028,
+          "sha256": "d268cd4e15b76ff817a05bab5226fc7d1a603a83f24cf0df3d5514c303b4cc1b"
+        }
+      ]
+    },
+    {
+      "name": "city-transit-bus",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/city-transit-bus",
+      "download": "https://mint.gg/free-3d-models/download/city-transit-bus.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16528,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/vehicles/city-transit-bus.glb",
+          "bytes": 355372,
+          "sha256": "f80f4d9b63f2cb7aeec4d74c7f1da995e0234c9d95bc517705e4d296fd9e16ce"
+        }
+      ]
+    },
+    {
+      "name": "classic_laptop",
+      "author": {
+        "Arrangemonk": "All"
+      },
+      "source": "https://polyhaven.com/a/classic_laptop",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/classic_laptop/classic_laptop_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 5487,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/classic_laptop.glb",
+          "bytes": 204632,
+          "sha256": "1b6238d6654d07259018bc7efd8d57ca7c2b045933d4beff996b664c2dfe13c2"
+        }
+      ]
+    },
+    {
+      "name": "clipboard",
+      "author": {
+        "ProgrammerOnCoffee": "All"
+      },
+      "source": "https://polyhaven.com/a/clipboard",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/clipboard/clipboard_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 2346,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/clipboard.glb",
+          "bytes": 91116,
+          "sha256": "fe353b9ba672a61a950539ff13fefaaba066c80619c8d65428e5a0e88dabd73e"
+        }
+      ]
+    },
+    {
+      "name": "coffee_table_round_01",
+      "author": {
+        "Ulan Cabanilla": "All"
+      },
+      "source": "https://polyhaven.com/a/coffee_table_round_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/coffee_table_round_01/coffee_table_round_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1535,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/coffee_table_round_01.glb",
+          "bytes": 93292,
+          "sha256": "f237026503bbed04e82cc5e07520802cd2cb032fc4816fb119f8d6f40347846a"
+        }
+      ]
+    },
+    {
+      "name": "colonial-style-house",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/colonial-style-house",
+      "download": "https://mint.gg/free-3d-models/download/colonial-style-house.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16912,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/colonial-style-house.glb",
+          "bytes": 339352,
+          "sha256": "2d8d9696796c20863e24db2b70eb84457efba67088add406c3e9891a9bf0754e"
+        }
+      ]
+    },
+    {
+      "name": "combination_wrench",
+      "author": {
+        "BKS": "All"
+      },
+      "source": "https://polyhaven.com/a/combination_wrench",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/combination_wrench/combination_wrench_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 754,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/combination_wrench.glb",
+          "bytes": 73892,
+          "sha256": "f4045f329246cc7871a7425e0e4690bd53540278224b2b044c0febcadff199fa"
+        }
+      ]
+    },
+    {
+      "name": "compact-boxy-minivan",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/compact-boxy-minivan",
+      "download": "https://mint.gg/free-3d-models/download/compact-boxy-minivan.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16563,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/compact-boxy-minivan.glb",
+          "bytes": 370804,
+          "sha256": "5c0da78b49023d464ce70cb957b65e057b36f2ac66331dcedf44cf8818f9c9a6"
+        }
+      ]
+    },
+    {
+      "name": "compact-suv",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/compact-suv",
+      "download": "https://mint.gg/free-3d-models/download/compact-suv.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16170,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/compact-suv.glb",
+          "bytes": 371608,
+          "sha256": "320e4d25ccfb8d9037f34cdb7b84975ce1cfba3b3019c6715d0f2c64d8eb5386"
+        }
+      ]
+    },
+    {
+      "name": "concrete_cat_statue",
+      "author": {
+        "Rico Cilliers": "Guidance",
+        "Riley Queen": "All"
+      },
+      "source": "https://polyhaven.com/a/concrete_cat_statue",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/concrete_cat_statue/concrete_cat_statue_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 4540,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/concrete_cat_statue.glb",
+          "bytes": 251732,
+          "sha256": "f921dcb7e640f87c605e4919927686810ee2b239cfeff6cccd2b40fe5943c035"
+        }
+      ]
+    },
+    {
+      "name": "construction-site-office-container",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/construction-site-office-container",
+      "download": "https://mint.gg/free-3d-models/download/construction-site-office-container.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16058,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/construction-site-office-container.glb",
+          "bytes": 397988,
+          "sha256": "8faedac578d9f5cc80eb113d6baeea3fb8003cf808e4d09b6b7195b5abd9371b"
+        }
+      ]
+    },
+    {
+      "name": "convenience-store-building",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/convenience-store-building",
+      "download": "https://mint.gg/free-3d-models/download/convenience-store-building.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16529,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/convenience-store-building.glb",
+          "bytes": 280192,
+          "sha256": "97814d7068a94573c75e0eee8fb53f1ce8c379a277bce4e502e627fbe9209711"
+        }
+      ]
+    },
+    {
+      "name": "corner-cafe-building",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/corner-cafe-building",
+      "download": "https://mint.gg/free-3d-models/download/corner-cafe-building.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 15807,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/corner-cafe-building.glb",
+          "bytes": 365128,
+          "sha256": "ce8188b0049dd41e56e604bf5cd49522681f5c232e32a7b80bb8fa6f999a5f54"
+        }
+      ]
+    },
+    {
+      "name": "corner-grocery-store",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/corner-grocery-store",
+      "download": "https://mint.gg/free-3d-models/download/corner-grocery-store.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16127,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/corner-grocery-store.glb",
+          "bytes": 426708,
+          "sha256": "6f087dc37583f4eefe4d707b264ceda86757c128972b12facbf7426b7799ba2e"
+        }
+      ]
+    },
+    {
+      "name": "croissant",
+      "author": {
+        "Greg Zaal": "Processing",
+        "Dario Barresi": "Scanning"
+      },
+      "source": "https://polyhaven.com/a/croissant",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/croissant/croissant_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 756,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/croissant.glb",
+          "bytes": 146264,
+          "sha256": "ec43921d9eeb64657ac179e8daedc8e170e563ceb3c06a7bbb6b3a98ba27e347"
+        }
+      ]
+    },
+    {
+      "name": "cross_pein_hammer",
+      "author": {
+        "Tics": "All"
+      },
+      "source": "https://polyhaven.com/a/cross_pein_hammer",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/cross_pein_hammer/cross_pein_hammer_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 806,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/cross_pein_hammer.glb",
+          "bytes": 95720,
+          "sha256": "8af730888244f63a61557758a0be44da83384a5b0bf5be2420a38f5293de8e1b"
+        }
+      ]
+    },
+    {
+      "name": "dandelion_01",
+      "author": {
+        "Rob Tuytel": "Photography",
+        "Rico Cilliers": "Modeling"
+      },
+      "source": "https://polyhaven.com/a/dandelion_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/dandelion_01/dandelion_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 20807,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/dandelion_01.glb",
+          "bytes": 403136,
+          "sha256": "cfd10ce23fa088a21886ec767ea938730bba5359ddb2eed5942532d9cb187501"
+        }
+      ]
+    },
+    {
+      "name": "daniel_formal",
+      "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+      "source": "https://github.com/memoriesrohit/avatar-studio",
+      "download": "https://raw.githubusercontent.com/memoriesrohit/avatar-studio/main/models/daniel_formal.glb",
+      "license": "MIT",
+      "license_file": "licenses/Rocketbox-MIT.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 8424,
+      "texture_max_px": 768,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Wave",
+        "Talk",
+        "Argue",
+        "Laugh",
+        "Think",
+        "Phone"
+      ],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/characters/daniel_formal.glb",
+          "bytes": 3762796,
+          "sha256": "2ae845ead6a0ff31e0f7908a3e17c91a7be958a15f72f2830d305add23d6404a"
+        }
+      ]
+    },
+    {
+      "name": "dartboard",
+      "author": {
+        "Satyaki Mandal": "All"
+      },
+      "source": "https://polyhaven.com/a/dartboard",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/dartboard/dartboard_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 2583,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/dartboard.glb",
+          "bytes": 223736,
+          "sha256": "2ffa2d44ec13574aefc87428959fca726e4b75df8f51b8c50b1aac9568fbfc18"
+        }
+      ]
+    },
+    {
+      "name": "day-cab-semi-truck",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/day-cab-semi-truck",
+      "download": "https://mint.gg/free-3d-models/download/day-cab-semi-truck.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16157,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/day-cab-semi-truck.glb",
+          "bytes": 425268,
+          "sha256": "7b871bf4fe5fe4b6616145c14d3ea0a1039ead442f5d512097e23bdbf1921ab1"
+        }
+      ]
+    },
+    {
+      "name": "delivery-motorcycle-with-box",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/delivery-motorcycle-with-box",
+      "download": "https://mint.gg/free-3d-models/download/delivery-motorcycle-with-box.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16415,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/delivery-motorcycle-with-box.glb",
+          "bytes": 426264,
+          "sha256": "c522028bacb1ce5f74e5878ba43da34d26bc6cb814e4dc1e06a962d44cca88ea"
+        }
+      ]
+    },
+    {
+      "name": "desk_lamp_arm_01",
+      "author": {
+        "Yann Kervran": "Rigging",
+        "Kuutti Siitonen": "Modeling & texturing"
+      },
+      "source": "https://polyhaven.com/a/desk_lamp_arm_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/desk_lamp_arm_01/desk_lamp_arm_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 9153,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/desk_lamp_arm_01.glb",
+          "bytes": 253832,
+          "sha256": "aa025fc44786f3d649876353dc9303a5ec9b447c5afef2e10219a379d5a89c4a"
+        }
+      ]
+    },
+    {
+      "name": "drain_cleaner",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "source": "https://polyhaven.com/a/drain_cleaner",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/drain_cleaner/drain_cleaner_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1648,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/drain_cleaner.glb",
+          "bytes": 84660,
+          "sha256": "18e220ea1642e788d40c43025a7ca1451045e0c5a41c1e4958e1d52952cc4371"
+        }
+      ]
+    },
+    {
+      "name": "drill_press_01",
+      "author": {
+        "Viktor": "All"
+      },
+      "source": "https://polyhaven.com/a/drill_press_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/drill_press_01/drill_press_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 22227,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/drill_press_01.glb",
+          "bytes": 413552,
+          "sha256": "1196e3031f51060afa1634af6f9efb0c9be9a3a56c0490d3b9ac91e4744c6513"
+        }
+      ]
+    },
+    {
+      "name": "duplex-house",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/duplex-house",
+      "download": "https://mint.gg/free-3d-models/download/duplex-house.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 15976,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/duplex-house.glb",
+          "bytes": 370288,
+          "sha256": "555d9c3ea2d4d8db787fe7d4e42185d37a866a3ae96c2b49e5a00729d2991f9d"
+        }
+      ]
+    },
+    {
+      "name": "dustpan",
+      "author": {
+        "Balen": "All"
+      },
+      "source": "https://polyhaven.com/a/dustpan",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/dustpan/dustpan_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1646,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/dustpan.glb",
+          "bytes": 142576,
+          "sha256": "1888067e49a902f74b180e5c3d3c007222fb1953d7f70512dd4d70e1f7b62458"
+        }
+      ]
+    },
+    {
+      "name": "electric-delivery-van",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/electric-delivery-van",
+      "download": "https://mint.gg/free-3d-models/download/electric-delivery-van.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16769,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/electric-delivery-van.glb",
+          "bytes": 332320,
+          "sha256": "929d0280b4489d0052a72d088e0ff4efa399ce72d930fa56fde302c1a8119a3d"
+        }
+      ]
+    },
+    {
+      "name": "electric-motorcycle",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/electric-motorcycle",
+      "download": "https://mint.gg/free-3d-models/download/electric-motorcycle.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16500,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/electric-motorcycle.glb",
+          "bytes": 350976,
+          "sha256": "58cf41c5f528bfedf115aa5bfa2781a3798853c8b7110548daa6cfa590c9120e"
+        }
+      ]
+    },
+    {
+      "name": "electric-pickup-truck",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/electric-pickup-truck",
+      "download": "https://mint.gg/free-3d-models/download/electric-pickup-truck.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16826,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/electric-pickup-truck.glb",
+          "bytes": 305212,
+          "sha256": "6284d6a3b1832f2c17d38b1034d433aa3c3cceb73ffc02dc5b14212a661b2b8d"
+        }
+      ]
+    },
+    {
+      "name": "factory-complex-diorama",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/factory-complex-diorama",
+      "download": "https://mint.gg/free-3d-models/download/factory-complex-diorama.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16685,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/factory-complex-diorama.glb",
+          "bytes": 446316,
+          "sha256": "d0cbf685991bf7cb8c4724d8175d313baad44998217b1f4c81998645f359b320"
+        }
+      ]
+    },
+    {
+      "name": "fancy_picture_frame_01",
+      "author": {
+        "Rob Tuytel": "Scan & Painting",
+        "Rico Cilliers": "modeling"
+      },
+      "source": "https://polyhaven.com/a/fancy_picture_frame_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/fancy_picture_frame_01/fancy_picture_frame_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 356,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/fancy_picture_frame_01.glb",
+          "bytes": 128276,
+          "sha256": "099bb9d91027f335c10bbb5def1667752bbb3ef0ab43a467d38fae27dbafff35"
+        }
+      ]
+    },
+    {
+      "name": "fir_sapling",
+      "author": {
+        "Rob Tuytel": "photography",
+        "Rico Cilliers": "modeling"
+      },
+      "source": "https://polyhaven.com/a/fir_sapling",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/fir_sapling/fir_sapling_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 69279,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/fir_sapling.glb",
+          "bytes": 2672900,
+          "sha256": "c237b6b76a47fa05160058388932925ac7df2c478958ee872b9b4173aadea7e7"
+        }
+      ]
+    },
+    {
+      "name": "flatbed-tow-truck",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/flatbed-tow-truck",
+      "download": "https://mint.gg/free-3d-models/download/flatbed-tow-truck.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16266,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/vehicles/flatbed-tow-truck.glb",
+          "bytes": 433860,
+          "sha256": "c303294a8e73a16c54a05586c58749ac9156d9d24cfde9365cf928ee16ce6e06"
+        }
+      ]
+    },
+    {
+      "name": "flathead_screwdriver",
+      "author": {
+        "Dylan Detwiller": "All"
+      },
+      "source": "https://polyhaven.com/a/flathead_screwdriver",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/flathead_screwdriver/flathead_screwdriver_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 873,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/flathead_screwdriver.glb",
+          "bytes": 109036,
+          "sha256": "35060e20fa4026cf3125e885fada15ab5aa3495cb77813d1bd5a2893e9d42007"
+        }
+      ]
+    },
+    {
+      "name": "flatiron-building",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/flatiron-building",
+      "download": "https://mint.gg/free-3d-models/download/flatiron-building.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16890,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/flatiron-building.glb",
+          "bytes": 587436,
+          "sha256": "ad49b31c5b0ed6d345b131734afcadc5c6fc97bee319de5954da56bf6c913ab5"
+        }
+      ]
+    },
+    {
+      "name": "florida-stucco-house",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/florida-stucco-house",
+      "download": "https://mint.gg/free-3d-models/download/florida-stucco-house.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16758,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/florida-stucco-house.glb",
+          "bytes": 448508,
+          "sha256": "776df2a06095c39b984a02d6f72f49f79c09056a6477406999d5cb0975fd5b4f"
+        }
+      ]
+    },
+    {
+      "name": "flower_gazania",
+      "author": {
+        "James Ray Cock": "modeling",
+        "Jenelle van Heerden": "Photography"
+      },
+      "source": "https://polyhaven.com/a/flower_gazania",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/flower_gazania/flower_gazania_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 5426,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/flower_gazania.glb",
+          "bytes": 279144,
+          "sha256": "f2b8009bee738a52f89b916e10d39a0a5a7568b0d341d2879fe9ca58091e12fc"
+        }
+      ]
+    },
+    {
+      "name": "folding_wooden_stool",
+      "author": {
+        "Ulan Cabanilla": "All"
+      },
+      "source": "https://polyhaven.com/a/folding_wooden_stool",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/folding_wooden_stool/folding_wooden_stool_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 2403,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/folding_wooden_stool.glb",
+          "bytes": 151504,
+          "sha256": "1d419c52574476168f598a59b6429a5304c9a42d62d772dbbe4aaee4ca9123d7"
+        }
+      ]
+    },
+    {
+      "name": "food-truck",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/food-truck",
+      "download": "https://mint.gg/free-3d-models/download/food-truck.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 15803,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/food-truck.glb",
+          "bytes": 373888,
+          "sha256": "a70488b2a377a22c27c20b761a16e30b22502bee09c4db76fbd3bec8f7fddab4"
+        }
+      ]
+    },
+    {
+      "name": "food_apple_01",
+      "author": {
+        "Oliver Harries": "All"
+      },
+      "source": "https://polyhaven.com/a/food_apple_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/food_apple_01/food_apple_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 2664,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/food_apple_01.glb",
+          "bytes": 94196,
+          "sha256": "be2ce9ffaf77fe5143e2825f415c2fcb0fd7c88268c44374790bb07b21f509ca"
+        }
+      ]
+    },
+    {
+      "name": "food_avocado_01",
+      "author": {
+        "Oliver Harries": "All"
+      },
+      "source": "https://polyhaven.com/a/food_avocado_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/food_avocado_01/food_avocado_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 2942,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/food_avocado_01.glb",
+          "bytes": 115484,
+          "sha256": "0edfbe583da0bdaad7b6eb9b84af45f6ec4d3e49d01ae009cdcd5ea72b9fb336"
+        }
+      ]
+    },
+    {
+      "name": "food_lime_01",
+      "author": {
+        "Oliver Harries": "All"
+      },
+      "source": "https://polyhaven.com/a/food_lime_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/food_lime_01/food_lime_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 3078,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/food_lime_01.glb",
+          "bytes": 114900,
+          "sha256": "4b08cb70fc65cbf8dcbb125b79dce957ee7c169b38855b08ab247a0355b1fe65"
+        }
+      ]
+    },
+    {
+      "name": "food_pomegranate_01",
+      "author": {
+        "Oliver Harries": "All"
+      },
+      "source": "https://polyhaven.com/a/food_pomegranate_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/food_pomegranate_01/food_pomegranate_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 3093,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/food_pomegranate_01.glb",
+          "bytes": 119200,
+          "sha256": "25869f00f3c3bf06ac2b5af9a49dbddce7051c28ab889fa70d1fb0540ffc477c"
+        }
+      ]
+    },
+    {
+      "name": "front-loader-garbage-truck",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/front-loader-garbage-truck",
+      "download": "https://mint.gg/free-3d-models/download/front-loader-garbage-truck.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16755,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/front-loader-garbage-truck.glb",
+          "bytes": 450448,
+          "sha256": "99ff47e6c6f87d962b0b6feeadccd26a6a569cd9110b5b238422f65b7a3ba394"
+        }
+      ]
+    },
+    {
+      "name": "fuel-tanker-truck",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/fuel-tanker-truck",
+      "download": "https://mint.gg/free-3d-models/download/fuel-tanker-truck.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16755,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/vehicles/fuel-tanker-truck.glb",
+          "bytes": 411448,
+          "sha256": "b2be7dfda4bfb83993a8b69e0de95cbd67633b6f15f7099df51b1857e55af0a8"
+        }
+      ]
+    },
+    {
+      "name": "gaming_console",
+      "author": {
+        "Sean Buckley": "All"
+      },
+      "source": "https://polyhaven.com/a/gaming_console",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/gaming_console/gaming_console_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 25509,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/gaming_console.glb",
+          "bytes": 360260,
+          "sha256": "f2a385f3548a2258e264c695ee114852950445164e5e8724b7a98a4ca7cf5d6e"
+        }
+      ]
+    },
+    {
+      "name": "garden_gloves_01",
+      "author": {
+        "Satyaki Mandal": "All"
+      },
+      "source": "https://polyhaven.com/a/garden_gloves_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/garden_gloves_01/garden_gloves_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 2592,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/garden_gloves_01.glb",
+          "bytes": 220308,
+          "sha256": "c428acda9d42aafa13652a1244177a253ffb5dbe88cb3ea1d1ac3c85f2896372"
+        }
+      ]
+    },
+    {
+      "name": "gate_latch_01",
+      "author": {
+        "Desktoy": "All"
+      },
+      "source": "https://polyhaven.com/a/gate_latch_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/gate_latch_01/gate_latch_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 2080,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/gate_latch_01.glb",
+          "bytes": 148136,
+          "sha256": "cf7df74f784b12184b0f588a56a284159d3e1118d2b3f7eec1e7d90e0c3eed26"
+        }
+      ]
+    },
+    {
+      "name": "grass_bermuda_01",
+      "author": {
+        "Rico Cilliers": "All"
+      },
+      "source": "https://polyhaven.com/a/grass_bermuda_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/grass_bermuda_01/grass_bermuda_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 235,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/grass_bermuda_01.glb",
+          "bytes": 128528,
+          "sha256": "83453963701ceac570588d66e26b326db70502cb8633469a9f711706dda8781b"
+        }
+      ]
+    },
+    {
+      "name": "grass_medium_01",
+      "author": {
+        "Rob Tuytel": "Photography",
+        "Rico Cilliers": "Modeling"
+      },
+      "source": "https://polyhaven.com/a/grass_medium_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/grass_medium_01/grass_medium_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 3953,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/grass_medium_01.glb",
+          "bytes": 291536,
+          "sha256": "42dc571594f34a2beac8f2e95df2b232a231a06e5abdc3ea64b84915087fea9c"
+        }
+      ]
+    },
+    {
+      "name": "hand_plane_no4",
+      "author": {
+        "Satyaki Mandal": "All"
+      },
+      "source": "https://polyhaven.com/a/hand_plane_no4",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/hand_plane_no4/hand_plane_no4_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 3122,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/hand_plane_no4.glb",
+          "bytes": 169160,
+          "sha256": "7413a397356df1bed53f865331df56073d80cafb4cf7218751369f77826822e4"
+        }
+      ]
+    },
+    {
+      "name": "handsaw_wood",
+      "author": {
+        "Konrad Sza\u0142ankiewicz": "All"
+      },
+      "source": "https://polyhaven.com/a/handsaw_wood",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/handsaw_wood/handsaw_wood_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 967,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/handsaw_wood.glb",
+          "bytes": 182540,
+          "sha256": "7e3f685285dabe17bceeb7a55607d0eab95acf5ff9ef9ab8caf065d381d9f7b9"
+        }
+      ]
+    },
+    {
+      "name": "hanging_industrial_lamp",
+      "author": {
+        "Kuutti Siitonen": "All"
+      },
+      "source": "https://polyhaven.com/a/hanging_industrial_lamp",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/hanging_industrial_lamp/hanging_industrial_lamp_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 3696,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/hanging_industrial_lamp.glb",
+          "bytes": 214096,
+          "sha256": "3646eed2ea5c8abfa7c67ed30abc90fea0448faab4278f142ba33f3ee6b7a0de"
+        }
+      ]
+    },
+    {
+      "name": "hanging_picture_frame_01",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "source": "https://polyhaven.com/a/hanging_picture_frame_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/hanging_picture_frame_01/hanging_picture_frame_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 984,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/hanging_picture_frame_01.glb",
+          "bytes": 53820,
+          "sha256": "63bfea11fea5d5d53b7f2f6815aa03f6bea11e6a4452a9dd33251c4b3554851c"
+        }
+      ]
+    },
+    {
+      "name": "heavy-rescue-fire-truck",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/heavy-rescue-fire-truck",
+      "download": "https://mint.gg/free-3d-models/download/heavy-rescue-fire-truck.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16395,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/heavy-rescue-fire-truck.glb",
+          "bytes": 543084,
+          "sha256": "d11e8d2320c876f558a65701640e1e0e7ab393ff0ef705fef6fa7f8e87294563"
+        }
+      ]
+    },
+    {
+      "name": "hospital-building",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/hospital-building",
+      "download": "https://mint.gg/free-3d-models/download/hospital-building.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16735,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/hospital-building.glb",
+          "bytes": 465944,
+          "sha256": "f9cbdb24abfb89ba28a6822d830daff0d83fd00117dc4fdbb8e34c1d0baa827d"
+        }
+      ]
+    },
+    {
+      "name": "industrial_caged_sconce",
+      "author": {
+        "Ulan Cabanilla": "All"
+      },
+      "source": "https://polyhaven.com/a/industrial_caged_sconce",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/industrial_caged_sconce/industrial_caged_sconce_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 10211,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/industrial_caged_sconce.glb",
+          "bytes": 321576,
+          "sha256": "e3a2244699c4ce25932a923e95ab30328af7038d46ded886510798401a2e1e24"
+        }
+      ]
+    },
+    {
+      "name": "industrial_microscope",
+      "author": {
+        "Lukas Walzer": "All"
+      },
+      "source": "https://polyhaven.com/a/industrial_microscope",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/industrial_microscope/industrial_microscope_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 6305,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/industrial_microscope.glb",
+          "bytes": 232488,
+          "sha256": "9c663ea72bf58fc6edd5a04f826745197e2b28cb445e3a74c7563295be7f1585"
+        }
+      ]
+    },
+    {
+      "name": "james_formal",
+      "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+      "source": "https://github.com/memoriesrohit/avatar-studio",
+      "download": "https://raw.githubusercontent.com/memoriesrohit/avatar-studio/main/models/james_formal.glb",
+      "license": "MIT",
+      "license_file": "licenses/Rocketbox-MIT.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 8049,
+      "texture_max_px": 768,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Wave",
+        "Talk",
+        "Argue",
+        "Laugh",
+        "Think",
+        "Phone"
+      ],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/characters/james_formal.glb",
+          "bytes": 3745504,
+          "sha256": "7b7655d70b5788c41b957fb1c6cdf5e60c4f378a5d0b4db1114d3019596f8ab6"
+        }
+      ]
+    },
+    {
+      "name": "japanese-kei-truck",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/japanese-kei-truck",
+      "download": "https://mint.gg/free-3d-models/download/japanese-kei-truck.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16737,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/japanese-kei-truck.glb",
+          "bytes": 381884,
+          "sha256": "5187e30dd61b1b9d631dd628f928f98bdc613963a81d66de57c2c2d6c75a786e"
+        }
+      ]
+    },
+    {
+      "name": "large_iron_gate",
+      "author": {
+        "Josh Dean": "All"
+      },
+      "source": "https://polyhaven.com/a/large_iron_gate",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/large_iron_gate/large_iron_gate_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 14489,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/large_iron_gate.glb",
+          "bytes": 273792,
+          "sha256": "d940bd3980ac43a0a427eadc099dd87eb9174a5242d4c96a988cd4ceac747744"
+        }
+      ]
+    },
+    {
+      "name": "lateral_sea_marker",
+      "author": {
+        "James Ray Cock": "Additional texture wear",
+        "Kuutti Siitonen": "All"
+      },
+      "source": "https://polyhaven.com/a/lateral_sea_marker",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/lateral_sea_marker/lateral_sea_marker_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 4944,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/lateral_sea_marker.glb",
+          "bytes": 198768,
+          "sha256": "07d0225865cea783d2aa585703f97c50d9cc2735914ff0f144edc94ae705bcc8"
+        }
+      ]
+    },
+    {
+      "name": "leo_smart",
+      "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+      "source": "https://github.com/memoriesrohit/avatar-studio",
+      "download": "https://raw.githubusercontent.com/memoriesrohit/avatar-studio/main/models/leo_smart.glb",
+      "license": "MIT",
+      "license_file": "licenses/Rocketbox-MIT.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 8202,
+      "texture_max_px": 768,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Wave",
+        "Talk",
+        "Argue",
+        "Laugh",
+        "Think",
+        "Phone"
+      ],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/characters/leo_smart.glb",
+          "bytes": 3729936,
+          "sha256": "51fcff6445a12bad73b912dd2ea4b7d1db1d71e07aadc581432241ad41221926"
+        }
+      ]
+    },
+    {
+      "name": "lifebuoy",
+      "author": {
+        "Hank Kaamura": "All"
+      },
+      "source": "https://polyhaven.com/a/lifebuoy",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/lifebuoy/lifebuoy_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 4076,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/lifebuoy.glb",
+          "bytes": 190048,
+          "sha256": "7d89ddc25223da07c59288081cb2ff86bf1697107c9af84c14477caa72980b96"
+        }
+      ]
+    },
+    {
+      "name": "luca_smart",
+      "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+      "source": "https://github.com/memoriesrohit/avatar-studio",
+      "download": "https://raw.githubusercontent.com/memoriesrohit/avatar-studio/main/models/luca_smart.glb",
+      "license": "MIT",
+      "license_file": "licenses/Rocketbox-MIT.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 7354,
+      "texture_max_px": 768,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Wave",
+        "Talk",
+        "Argue",
+        "Laugh",
+        "Think",
+        "Phone"
+      ],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/characters/luca_smart.glb",
+          "bytes": 3594336,
+          "sha256": "75a29fe60927c23bb76199d537058d419728d438137d647612ddf950dc226a2d"
+        }
+      ]
+    },
+    {
+      "name": "mail-delivery-truck",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/mail-delivery-truck",
+      "download": "https://mint.gg/free-3d-models/download/mail-delivery-truck.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16529,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/mail-delivery-truck.glb",
+          "bytes": 289188,
+          "sha256": "e50eeae325843e1ab1634ccf24b3fe95467f32e903897abaefb323162425b6eb"
+        }
+      ]
+    },
+    {
+      "name": "mantel_clock_01",
+      "author": {
+        "Yann Kervran": "Rigging",
+        "Rico Cilliers": "Modeling & Texturing"
+      },
+      "source": "https://polyhaven.com/a/mantel_clock_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/mantel_clock_01/mantel_clock_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 9773,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/mantel_clock_01.glb",
+          "bytes": 195668,
+          "sha256": "d7ee90ec77dcc1385b0313558644cf6299bd33e568d5c6f93d5da99209e6d417"
+        }
+      ]
+    },
+    {
+      "name": "measuring_tape_01",
+      "author": {
+        "Kuutti Siitonen": "All"
+      },
+      "source": "https://polyhaven.com/a/measuring_tape_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/measuring_tape_01/measuring_tape_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1089,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/measuring_tape_01.glb",
+          "bytes": 87308,
+          "sha256": "3cae46e466385233ca457a8734678ee83866663c0212efbc08b790613a9775fc"
+        }
+      ]
+    },
+    {
+      "name": "medical_tape",
+      "author": {
+        "Miroslav Turura": "All"
+      },
+      "source": "https://polyhaven.com/a/medical_tape",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/medical_tape/medical_tape_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 534,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/medical_tape.glb",
+          "bytes": 50760,
+          "sha256": "4cfedf14e9542c133dfbeca98d02444d814ba0ac11a6a8320d480c9e9bf22d46"
+        }
+      ]
+    },
+    {
+      "name": "metal_detector",
+      "author": {
+        "Kuutti Siitonen": "All"
+      },
+      "source": "https://polyhaven.com/a/metal_detector",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_detector/metal_detector_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 5895,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/metal_detector.glb",
+          "bytes": 167488,
+          "sha256": "62e9f06775fe49e0511ac1202ef70a8131a9fd597c53e13916606ac81133b07a"
+        }
+      ]
+    },
+    {
+      "name": "mia_smart",
+      "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+      "source": "https://github.com/memoriesrohit/avatar-studio",
+      "download": "https://raw.githubusercontent.com/memoriesrohit/avatar-studio/main/models/mia_smart.glb",
+      "license": "MIT",
+      "license_file": "licenses/Rocketbox-MIT.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 8728,
+      "texture_max_px": 768,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Wave",
+        "Talk",
+        "Argue",
+        "Laugh",
+        "Think",
+        "Phone"
+      ],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/characters/mia_smart.glb",
+          "bytes": 3200340,
+          "sha256": "3dc1d7ebb6ec90bb06823b94c071abee9707d0b54b19a6f6fe2d28d619775820"
+        }
+      ]
+    },
+    {
+      "name": "mid_century_lounge_chair",
+      "author": {
+        "Kuutti Siitonen": "All"
+      },
+      "source": "https://polyhaven.com/a/mid_century_lounge_chair",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/mid_century_lounge_chair/mid_century_lounge_chair_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 2336,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/mid_century_lounge_chair.glb",
+          "bytes": 122240,
+          "sha256": "4d850bfae2868a43d2089c6ab0131c95d6426a97f827c48336a2ed63875b549f"
+        }
+      ]
+    },
+    {
+      "name": "mining-haul-truck",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/mining-haul-truck",
+      "download": "https://mint.gg/free-3d-models/download/mining-haul-truck.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16943,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/mining-haul-truck.glb",
+          "bytes": 399744,
+          "sha256": "130e9d4d6314752ca9c804dd1195888468e22ba484d42783d69ffd7a1c858d4c"
+        }
+      ]
+    },
+    {
+      "name": "modern_coffee_table_02",
+      "author": {
+        "Amin": "All"
+      },
+      "source": "https://polyhaven.com/a/modern_coffee_table_02",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modern_coffee_table_02/modern_coffee_table_02_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 11957,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/modern_coffee_table_02.glb",
+          "bytes": 360404,
+          "sha256": "e4eee682ced2308131b063ead84719e239755733ae254c9b2a018d42fde75184"
+        }
+      ]
+    },
+    {
+      "name": "modular_airduct_circular_01",
+      "author": {
+        "Riley Queen": "All"
+      },
+      "source": "https://polyhaven.com/a/modular_airduct_circular_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_airduct_circular_01/modular_airduct_circular_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 6209,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/modular_airduct_circular_01.glb",
+          "bytes": 176996,
+          "sha256": "0085a59bf6f6df1ec7cd15ad908bccf04e08cfff0fa48b47d4863d2197568b86"
+        }
+      ]
+    },
+    {
+      "name": "modular_electric_cables",
+      "author": {
+        "Kuutti Siitonen": "All"
+      },
+      "source": "https://polyhaven.com/a/modular_electric_cables",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_electric_cables/modular_electric_cables_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 16016,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/modular_electric_cables.glb",
+          "bytes": 582204,
+          "sha256": "57f4334f65a758d354b3c6fb50d5922fa4c3400f6349141fba345b72d008022e"
+        }
+      ]
+    },
+    {
+      "name": "modular_industrial_pipes_01",
+      "author": {
+        "Jorge Camacho": "All"
+      },
+      "source": "https://polyhaven.com/a/modular_industrial_pipes_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_industrial_pipes_01/modular_industrial_pipes_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 5931,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/modular_industrial_pipes_01.glb",
+          "bytes": 353120,
+          "sha256": "94386ce1d7472988987f651715de22fea7f29c42662009cd7827f47cd5e4666e"
+        }
+      ]
+    },
+    {
+      "name": "modular_metal_gutter",
+      "author": {
+        "Maxim Domnin": "All"
+      },
+      "source": "https://polyhaven.com/a/modular_metal_gutter",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_metal_gutter/modular_metal_gutter_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 6257,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/modular_metal_gutter.glb",
+          "bytes": 198292,
+          "sha256": "2addbd0194094370c97e5ca3eca556d8d85ce0c730c41d489e804a9ef8e1d005"
+        }
+      ]
+    },
+    {
+      "name": "mounted_fluorescent_lights",
+      "author": {
+        "Ulan Cabanilla": "All"
+      },
+      "source": "https://polyhaven.com/a/mounted_fluorescent_lights",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/mounted_fluorescent_lights/mounted_fluorescent_lights_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 6758,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/mounted_fluorescent_lights.glb",
+          "bytes": 170736,
+          "sha256": "66a7724cc362529d8ec6c50b6af0be50d08e6c26163d22d8b12aa13cd9ed6777"
+        }
+      ]
+    },
+    {
+      "name": "nettle_plant",
+      "author": {
+        "Rob Tuytel": "Photography",
+        "Rico Cilliers": "modeling"
+      },
+      "source": "https://polyhaven.com/a/nettle_plant",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/nettle_plant/nettle_plant_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 11885,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/nettle_plant.glb",
+          "bytes": 278656,
+          "sha256": "28dd0cd2a2d23123539229e97fa293361eb85cf441399fd9b1bb59098ea3f5f9"
+        }
+      ]
+    },
+    {
+      "name": "ocean_buoy",
+      "author": {
+        "Mateusz Sadek": "All"
+      },
+      "source": "https://polyhaven.com/a/ocean_buoy",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/ocean_buoy/ocean_buoy_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 4650,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/ocean_buoy.glb",
+          "bytes": 234368,
+          "sha256": "e7347e285fb89fe4438a36d8344aa2abe564469f88da8fa6e1704c4b9f782e39"
+        }
+      ]
+    },
+    {
+      "name": "oil_tin",
+      "author": {
+        "Niklas": "All"
+      },
+      "source": "https://polyhaven.com/a/oil_tin",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/oil_tin/oil_tin_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1076,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/oil_tin.glb",
+          "bytes": 122724,
+          "sha256": "45ed017c67f75f576f3879eb552d955f6e81dabf0dfa16918794ca8cde1c6ff7"
+        }
+      ]
+    },
+    {
+      "name": "old_military_compressor",
+      "author": {
+        "Brian Speight": "All"
+      },
+      "source": "https://polyhaven.com/a/old_military_compressor",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/old_military_compressor/old_military_compressor_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 30127,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/old_military_compressor.glb",
+          "bytes": 517192,
+          "sha256": "c9436173da3c0e09dcdfb0a2e4b0614413c069a8059975896caca2fb352a3397"
+        }
+      ]
+    },
+    {
+      "name": "ornate_mirror_01",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "source": "https://polyhaven.com/a/ornate_mirror_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/ornate_mirror_01/ornate_mirror_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 5412,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/ornate_mirror_01.glb",
+          "bytes": 115772,
+          "sha256": "e5454020d76827e4457082866cc1f1d318908bbd6c2be04da5cf9680377ff00b"
+        }
+      ]
+    },
+    {
+      "name": "overhead_crane",
+      "author": {
+        "Timothy3D": "All"
+      },
+      "source": "https://polyhaven.com/a/overhead_crane",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/overhead_crane/overhead_crane_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 34209,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/overhead_crane.glb",
+          "bytes": 781668,
+          "sha256": "ebcbd0591029b9b64748e7b2e1f169515535b00d3e4f5c024ef4a554cc8b9938"
+        }
+      ]
+    },
+    {
+      "name": "painted_wooden_cabinet",
+      "author": {
+        "Kirill Sannikov": "All"
+      },
+      "source": "https://polyhaven.com/a/painted_wooden_cabinet",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_cabinet/painted_wooden_cabinet_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 862,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/painted_wooden_cabinet.glb",
+          "bytes": 118180,
+          "sha256": "45304ae68d47dd698884b1961d4cf5b668a6f755631fad77fba4ed9156a354ed"
+        }
+      ]
+    },
+    {
+      "name": "painted_wooden_nightstand",
+      "author": {
+        "Kirill Sannikov": "All"
+      },
+      "source": "https://polyhaven.com/a/painted_wooden_nightstand",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_nightstand/painted_wooden_nightstand_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 193,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/painted_wooden_nightstand.glb",
+          "bytes": 105936,
+          "sha256": "5b96675e4ae40638bac952456ca68942e9a3e79b01968069f1ef572b314aad34"
+        }
+      ]
+    },
+    {
+      "name": "painted_wooden_shelves",
+      "author": {
+        "Kirill Sannikov": "All"
+      },
+      "source": "https://polyhaven.com/a/painted_wooden_shelves",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_shelves/painted_wooden_shelves_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 198,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/painted_wooden_shelves.glb",
+          "bytes": 97212,
+          "sha256": "5641ba07ae576fc3556800f2a1952e32b85acde75fdb5481adb0e3d91571b4e0"
+        }
+      ]
+    },
+    {
+      "name": "painted_wooden_sofa",
+      "author": {
+        "Kirill Sannikov": "All"
+      },
+      "source": "https://polyhaven.com/a/painted_wooden_sofa",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_sofa/painted_wooden_sofa_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 2213,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/painted_wooden_sofa.glb",
+          "bytes": 135068,
+          "sha256": "6ddef9557fd682970028fc8a28ef4a2bc52d167f6c02ce3dcdfd80d35f1dfccc"
+        }
+      ]
+    },
+    {
+      "name": "park-ranger-suv",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/park-ranger-suv",
+      "download": "https://mint.gg/free-3d-models/download/park-ranger-suv.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16892,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/park-ranger-suv.glb",
+          "bytes": 414060,
+          "sha256": "04d414dab1107467e62dfaf5044b59a60e61ac49674032c91df147c29a294894"
+        }
+      ]
+    },
+    {
+      "name": "periwinkle_plant",
+      "author": {
+        "Amal Kumar": "All"
+      },
+      "source": "https://polyhaven.com/a/periwinkle_plant",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/periwinkle_plant/periwinkle_plant_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 13021,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/periwinkle_plant.glb",
+          "bytes": 402968,
+          "sha256": "3158b440c319ef487109bd7199beb0defc08c3f1ca53094ea4c6378e1ac29529"
+        }
+      ]
+    },
+    {
+      "name": "plastic_broom",
+      "author": {
+        "L": "All"
+      },
+      "source": "https://polyhaven.com/a/plastic_broom",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/plastic_broom/plastic_broom_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 7117,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/plastic_broom.glb",
+          "bytes": 141356,
+          "sha256": "02c5b90bf75a5168ed6cef1c621e69c23185dc36b83af479f8201695c9adf5ec"
+        }
+      ]
+    },
+    {
+      "name": "pliers",
+      "author": {
+        "PierreB3D": "All"
+      },
+      "source": "https://polyhaven.com/a/pliers",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/pliers/pliers_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1724,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/pliers.glb",
+          "bytes": 134492,
+          "sha256": "52bd956820005039559f3d9f0b7b75230d0ec84b1aa82fa5abc3a0961d79b0e6"
+        }
+      ]
+    },
+    {
+      "name": "police-station-building",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/police-station-building",
+      "download": "https://mint.gg/free-3d-models/download/police-station-building.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16769,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/police-station-building.glb",
+          "bytes": 320856,
+          "sha256": "57e2b3e96fad3780efdffb92bfc1ba9ce19596abadf6a9734c64477f63f95751"
+        }
+      ]
+    },
+    {
+      "name": "police-suv",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/police-suv",
+      "download": "https://mint.gg/free-3d-models/download/police-suv.glb",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Mint-generated mesh and materials; optimized for real-time rendering.",
+      "triangle_count": 16286,
+      "texture_max_px": 768,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/vehicles/police-suv.glb",
+          "bytes": 337364,
+          "sha256": "2e446a91edba41511c88a4ff20e593715c52d2b7004382344b0c5b10fc2633e0"
+        }
+      ]
+    },
+    {
+      "name": "projector_screen",
+      "author": {
+        "PeterM": "All"
+      },
+      "source": "https://polyhaven.com/a/projector_screen",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/projector_screen/projector_screen_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 3311,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/projector_screen.glb",
+          "bytes": 157036,
+          "sha256": "fe07cbb25d2ab7e620db6b1f4ea8d01f2a5ca4f517d8fe45bd593db1c0833315"
+        }
+      ]
+    },
+    {
+      "name": "propane_tank",
+      "author": {
+        "Slinc": "All"
+      },
+      "source": "https://polyhaven.com/a/propane_tank",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/propane_tank/propane_tank_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1989,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/propane_tank.glb",
+          "bytes": 121276,
+          "sha256": "f9511deaca17fe21f29598960aa0eaa0b2602c49513f528a701f407943ff7ced"
+        }
+      ]
+    },
+    {
+      "name": "quiver_tree_01",
+      "author": {
+        "James Ray Cock": "Photography",
+        "Dario Barresi": "Photography",
+        "Rico Cilliers": "modeling"
+      },
+      "source": "https://polyhaven.com/a/quiver_tree_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/quiver_tree_01/quiver_tree_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 24011,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/quiver_tree_01.glb",
+          "bytes": 532720,
+          "sha256": "00f951319f7c52b39353abe0ee5845230f17be629ba7aaef9c3b43eb250c52a5"
+        }
+      ]
+    },
+    {
+      "name": "retro_multimeter",
+      "author": {
+        "elli moeller": "All"
+      },
+      "source": "https://polyhaven.com/a/retro_multimeter",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/retro_multimeter/retro_multimeter_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 3468,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/retro_multimeter.glb",
+          "bytes": 110652,
+          "sha256": "6cd990cbfe73c5d10940b3b98703b8fa741d8c55a242f64cbb61627cc7ecab38"
+        }
+      ]
+    },
+    {
+      "name": "rock_moss_set_02",
+      "author": {
+        "Kless Gyzen": "All"
+      },
+      "source": "https://polyhaven.com/a/rock_moss_set_02",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rock_moss_set_02/rock_moss_set_02_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 21898,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/rock_moss_set_02.glb",
+          "bytes": 350624,
+          "sha256": "94c0e3de4c6500068dcaf626f67bb73c072383ceb769fe82d3c94432361d5cb6"
+        }
+      ]
+    },
+    {
+      "name": "rollershutter_window_01",
+      "author": {
+        "MP": "All"
+      },
+      "source": "https://polyhaven.com/a/rollershutter_window_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rollershutter_window_01/rollershutter_window_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 822,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/rollershutter_window_01.glb",
+          "bytes": 101848,
+          "sha256": "598ec61dc8d9cb9871b33dfc31923a510887d87284d6e98ae3a75eb20784d5f8"
+        }
+      ]
+    },
+    {
+      "name": "round_wooden_table_01",
+      "author": {
+        "Ulan Cabanilla": "All"
+      },
+      "source": "https://polyhaven.com/a/round_wooden_table_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/round_wooden_table_01/round_wooden_table_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 3281,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/round_wooden_table_01.glb",
+          "bytes": 95840,
+          "sha256": "0d6f2d54eec8fe0751119ae7fb0f33564b2a8c11717f1b61b702e286a8af3ff0"
+        }
+      ]
+    },
+    {
+      "name": "rusted_spade_01",
+      "author": {
+        "Blemonade": "All"
+      },
+      "source": "https://polyhaven.com/a/rusted_spade_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rusted_spade_01/rusted_spade_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 4345,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/rusted_spade_01.glb",
+          "bytes": 158804,
+          "sha256": "f791c2011342c5653dafa8726651d226d46cccdb635dc6e0a96ae2ac9cf57d93"
+        }
+      ]
+    },
+    {
+      "name": "ryan_smart",
+      "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+      "source": "https://github.com/memoriesrohit/avatar-studio",
+      "download": "https://raw.githubusercontent.com/memoriesrohit/avatar-studio/main/models/ryan_smart.glb",
+      "license": "MIT",
+      "license_file": "licenses/Rocketbox-MIT.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 7978,
+      "texture_max_px": 768,
+      "animations": [
+        "Idle",
+        "Walk",
+        "Wave",
+        "Talk",
+        "Argue",
+        "Laugh",
+        "Think",
+        "Phone"
+      ],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/characters/ryan_smart.glb",
+          "bytes": 3818324,
+          "sha256": "d1f7bee5319f8f8f6fe0e325a4750610915a4efa72862c3d253cbc7fb9f113f0"
+        }
+      ]
+    },
+    {
+      "name": "screwdriver",
+      "author": {
+        "PierreB3D": "All"
+      },
+      "source": "https://polyhaven.com/a/screwdriver",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/screwdriver/screwdriver_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1296,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/screwdriver.glb",
+          "bytes": 94880,
+          "sha256": "5e91e4a4ca9aa654a46a5641ab212e4c2ad0aca732ac81ec138ccc843444fa18"
+        }
+      ]
+    },
+    {
+      "name": "security_camera_02",
+      "author": {
+        "Garrison Gager": "Modeling & Texturing",
+        "Yann Kervran": "Rigging"
+      },
+      "source": "https://polyhaven.com/a/security_camera_02",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/security_camera_02/security_camera_02_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 4740,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/security_camera_02.glb",
+          "bytes": 127272,
+          "sha256": "faf5d19dc0801f1d2f60c95f2b7db40a5e21180a688808faaaa65b7703d767ce"
+        }
+      ]
+    },
+    {
+      "name": "seeding_tray_01",
+      "author": {
+        "Satyaki Mandal": "All"
+      },
+      "source": "https://polyhaven.com/a/seeding_tray_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/seeding_tray_01/seeding_tray_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 3166,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/seeding_tray_01.glb",
+          "bytes": 154964,
+          "sha256": "e164bcabe8c1be008305798e76caf6d0ec79ad99744ef38799e6dc93153c1570"
+        }
+      ]
+    },
+    {
+      "name": "shrub_sorrel_01",
+      "author": {
+        "Rico Cilliers": "All"
+      },
+      "source": "https://polyhaven.com/a/shrub_sorrel_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/shrub_sorrel_01/shrub_sorrel_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 530,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/shrub_sorrel_01.glb",
+          "bytes": 83792,
+          "sha256": "0d16c94bbb02153e49af70027b4bda7f82d142e0a6db6e84ef8d1c7063ad1271"
+        }
+      ]
+    },
+    {
+      "name": "side_table_01",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "source": "https://polyhaven.com/a/side_table_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/side_table_01/side_table_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1046,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/side_table_01.glb",
+          "bytes": 92164,
+          "sha256": "20f6e6fc690b673af31204637b94bfefac2f6ef53b29b672644c3ecc24bd1126"
+        }
+      ]
+    },
+    {
+      "name": "signal_flashlight",
+      "author": {
+        "Ji\u0159\u00ed Pt\u00e1\u010dek": "All"
+      },
+      "source": "https://polyhaven.com/a/signal_flashlight",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/signal_flashlight/signal_flashlight_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 3722,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/signal_flashlight.glb",
+          "bytes": 155068,
+          "sha256": "481cc70fcb5ad0adc0f35bd731a29b738faa8a86ec82d6ffa582bef78e5ada79"
+        }
+      ]
+    },
+    {
+      "name": "sledgehammer_01",
+      "author": {
+        "Dylan Guzman": "All"
+      },
+      "source": "https://polyhaven.com/a/sledgehammer_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/sledgehammer_01/sledgehammer_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 985,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/sledgehammer_01.glb",
+          "bytes": 98372,
+          "sha256": "c5a7ad71e865ce11ade31f1ccb5e33c08979ab1854e4cdc0ee255a8ceb0a8f6a"
+        }
+      ]
+    },
+    {
+      "name": "small_oil_can_01",
+      "author": {
+        "Raven van de Werken": "All"
+      },
+      "source": "https://polyhaven.com/a/small_oil_can_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/small_oil_can_01/small_oil_can_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 6363,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/small_oil_can_01.glb",
+          "bytes": 183644,
+          "sha256": "0f4648760335e0fca87b91c0c87dd94403174cff3876028c329a21432e67bfb0"
+        }
+      ]
+    },
+    {
+      "name": "sofa_03",
+      "author": {
+        "Fran Calvente": "All"
+      },
+      "source": "https://polyhaven.com/a/sofa_03",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/sofa_03/sofa_03_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 3039,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/sofa_03.glb",
+          "bytes": 136276,
+          "sha256": "9430ea88690353dd848fddf7a521fea4270f5b95d7ce9dc52d5a1fd181e4e548"
+        }
+      ]
+    },
+    {
+      "name": "standing_chalkboard_01",
+      "author": {
+        "ParzivalCG": "All"
+      },
+      "source": "https://polyhaven.com/a/standing_chalkboard_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/standing_chalkboard_01/standing_chalkboard_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 906,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/standing_chalkboard_01.glb",
+          "bytes": 110448,
+          "sha256": "e2da112dde4452cced8d76ff2c95e6bfedef4f19f31b6a4ec3e71ce8f9108f01"
+        }
+      ]
+    },
+    {
+      "name": "steel_frame_shelves_02",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "source": "https://polyhaven.com/a/steel_frame_shelves_02",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/steel_frame_shelves_02/steel_frame_shelves_02_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1652,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/steel_frame_shelves_02.glb",
+          "bytes": 92676,
+          "sha256": "53315ef893ae54410ef993a37cb07ebd1b4f8580cfb72b0219a92cae76e3451d"
+        }
+      ]
+    },
+    {
+      "name": "stone_01",
+      "author": {
+        "Dario Barresi": "Photography",
+        "Rico Cilliers": "photography, processing"
+      },
+      "source": "https://polyhaven.com/a/stone_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/stone_01/stone_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 20336,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/stone_01.glb",
+          "bytes": 357736,
+          "sha256": "f3750c776ef9bfe289591ed0155e2d4791048eeafdbe6930c6a34367eeaa02e7"
+        }
+      ]
+    },
+    {
+      "name": "tea_set_01",
+      "author": {
+        "James Ray Cock": "texturing",
+        "Rico Cilliers": "modeling",
+        "Jurita Burger": "graphic design"
+      },
+      "source": "https://polyhaven.com/a/tea_set_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/tea_set_01/tea_set_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 15302,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/tea_set_01.glb",
+          "bytes": 205140,
+          "sha256": "910b6da9f8542f2106ac7a0bbcd69175cf0bb04ee7d8bfc9480db08972068195"
+        }
+      ]
+    },
+    {
+      "name": "throw_pillows_01",
+      "author": {
+        "Serhii Khromov": "All"
+      },
+      "source": "https://polyhaven.com/a/throw_pillows_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/throw_pillows_01/throw_pillows_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 2416,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/throw_pillows_01.glb",
+          "bytes": 232040,
+          "sha256": "248c7fb338db3ccb098fdf5c97dbfaf2637632185db2a9f0bbfe0d70e0730608"
+        }
+      ]
+    },
+    {
+      "name": "tree_stump_02",
+      "author": {
+        "Rob Tuytel": "All"
+      },
+      "source": "https://polyhaven.com/a/tree_stump_02",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/tree_stump_02/tree_stump_02_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 9969,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/tree_stump_02.glb",
+          "bytes": 323740,
+          "sha256": "e5f130f5d8cdc7464c669556baa13ec69769f96b2fd72c829112f735e1f8bbbf"
+        }
+      ]
+    },
+    {
+      "name": "trowel_01",
+      "author": {
+        "Satyaki Mandal": "All"
+      },
+      "source": "https://polyhaven.com/a/trowel_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/trowel_01/trowel_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1990,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/trowel_01.glb",
+          "bytes": 121272,
+          "sha256": "6da81af7dea14baa3a3042d8fcc4d821fb13145eada17c3a48b17357b83b73a7"
+        }
+      ]
+    },
+    {
+      "name": "vintage_crutches_01",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "source": "https://polyhaven.com/a/vintage_crutches_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_crutches_01/vintage_crutches_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 4037,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/vintage_crutches_01.glb",
+          "bytes": 143116,
+          "sha256": "12366fa99312945dc869f4421da347e056f640ee8dcdfbd35fa27f01b0256f26"
+        }
+      ]
+    },
+    {
+      "name": "vintage_day_bed",
+      "author": {
+        "Aron \u0141yczek": "All"
+      },
+      "source": "https://polyhaven.com/a/vintage_day_bed",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_day_bed/vintage_day_bed_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1031,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/vintage_day_bed.glb",
+          "bytes": 172864,
+          "sha256": "e7c139e1e9355781b73ea32b609398dda32b9f46bd6f210918dec2353c948bf0"
+        }
+      ]
+    },
+    {
+      "name": "vintage_electric_kettle",
+      "author": {
+        "SV Garip": "All"
+      },
+      "source": "https://polyhaven.com/a/vintage_electric_kettle",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_electric_kettle/vintage_electric_kettle_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 5635,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/vintage_electric_kettle.glb",
+          "bytes": 192768,
+          "sha256": "c540660e69aec03809dcd28bcd6589484a2f3c17e8a34ceb4cb51cc34de26f23"
+        }
+      ]
+    },
+    {
+      "name": "vintage_flashlight",
+      "author": {
+        "Omar M. El-Safy": "All"
+      },
+      "source": "https://polyhaven.com/a/vintage_flashlight",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_flashlight/vintage_flashlight_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 4013,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/vintage_flashlight.glb",
+          "bytes": 145032,
+          "sha256": "d4b6d2a229bfeb4328294576968b042bc3fce85a7327ac23c1e8e53e73c27222"
+        }
+      ]
+    },
+    {
+      "name": "vintage_grandfather_clock_01",
+      "author": {
+        "Yann Kervran": "Rigging",
+        "James Ray Cock": "Modeling & Texturing"
+      },
+      "source": "https://polyhaven.com/a/vintage_grandfather_clock_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_grandfather_clock_01/vintage_grandfather_clock_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 3258,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/vintage_grandfather_clock_01.glb",
+          "bytes": 194108,
+          "sha256": "77d2c79af6780bba51bdbcaaed97f3d1f6d6c4a36fc2695a1ced9c2a7e43dc0f"
+        }
+      ]
+    },
+    {
+      "name": "vintage_stapler",
+      "author": {
+        "Mateusz Sadek": "All"
+      },
+      "source": "https://polyhaven.com/a/vintage_stapler",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_stapler/vintage_stapler_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1693,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/vintage_stapler.glb",
+          "bytes": 150256,
+          "sha256": "526088537eab27c80d92a0ba134a027c4f0bb8c8abfc303ba90251ecfe9aa185"
+        }
+      ]
+    },
+    {
+      "name": "vintage_suitcase",
+      "author": {
+        "Maximilian Schuster": "All"
+      },
+      "source": "https://polyhaven.com/a/vintage_suitcase",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_suitcase/vintage_suitcase_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 6258,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; curated world placement or mission equipment",
+      "files": [
+        {
+          "local": "assets/environment/vintage_suitcase.glb",
+          "bytes": 221624,
+          "sha256": "34b21620dfa235c9d7e8d52c44e1c0176a5c7a2d87d370bd089ef7da1b3a12ef"
+        }
+      ]
+    },
+    {
+      "name": "wicker_basket_01",
+      "author": {
+        "Kuutti Siitonen": "All"
+      },
+      "source": "https://polyhaven.com/a/wicker_basket_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wicker_basket_01/wicker_basket_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 8464,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/wicker_basket_01.glb",
+          "bytes": 238252,
+          "sha256": "79a982e7112a8711f01d512460969e04bfa9abd318f1918e6d4656af2c411007"
+        }
+      ]
+    },
+    {
+      "name": "wooden_bowl_01",
+      "author": {
+        "Oliver Harries": "All"
+      },
+      "source": "https://polyhaven.com/a/wooden_bowl_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_bowl_01/wooden_bowl_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 5366,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/wooden_bowl_01.glb",
+          "bytes": 129436,
+          "sha256": "674f6dc77704367c9aad76527574c3b6912b4108843b84916f9c92fbbc7ad6b3"
+        }
+      ]
+    },
+    {
+      "name": "wooden_bucket_01",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "source": "https://polyhaven.com/a/wooden_bucket_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_bucket_01/wooden_bucket_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1943,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/wooden_bucket_01.glb",
+          "bytes": 150208,
+          "sha256": "449c8fa14188182c6042b937e239ddbbda4243d22f1885b6169b637108588da1"
+        }
+      ]
+    },
+    {
+      "name": "wooden_cutting_board",
+      "author": {
+        "Kuutti Siitonen": "All"
+      },
+      "source": "https://polyhaven.com/a/wooden_cutting_board",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_cutting_board/wooden_cutting_board_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1337,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/wooden_cutting_board.glb",
+          "bytes": 96584,
+          "sha256": "5f91e373c21e24bcbf6fd7be2c59374723809697088a4b836a0655388ca4eaae"
+        }
+      ]
+    },
+    {
+      "name": "wooden_display_shelves_01",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "source": "https://polyhaven.com/a/wooden_display_shelves_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_display_shelves_01/wooden_display_shelves_01_1k.gltf",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Optimized GLB, Meshopt compressed geometry and resized WebP textures.",
+      "triangle_count": 1204,
+      "texture_max_px": 512,
+      "animations": [],
+      "usage": "Three-block exhibition; loaded on exhibit inspection",
+      "files": [
+        {
+          "local": "assets/environment/wooden_display_shelves_01.glb",
+          "bytes": 89340,
+          "sha256": "0af3086386e964eae39c30f3d21fdb3c26cecca49c82a20b6bc8c82f5d74b472"
+        }
+      ]
     }
   ],
   "runtime": "All models, engine, textures and animations use local relative paths. None depend on asset-provider hotlinks. Reviewed scene assets, player rig and collision shapes are separate.",
-  "review_catalog": "assets/catalog.json \u2014 124 unique environment/display models"
+  "review_catalog": "assets/catalog.json \u2014 351 unique display models (excluding LODs and texture maps)"
 }

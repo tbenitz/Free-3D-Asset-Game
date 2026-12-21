@@ -1,23 +1,26 @@
-# SOUTHLINE — Living City 4.0
-Original open-world browser game built with Three.js r170 and Rapier 0.14, with locally hosted assets. [Play Southline](https://tbenitz.github.io/Free-3D-Asset-Game/?v=4). No installation or account required.
+# SOUTHLINE — Living City 5.0
+An original open-world browser life/action game using locally hosted Three.js r170, Rapier, and licensed 3D assets. [Play Southline](https://tbenitz.github.io/Free-3D-Asset-Game/?v=5).
 
-## Play
-- **N / HOMES** opens the neighborhood directory. Start a street tour or set the route to an address. Park, press **E** to walk, and press **E** near doors or garage shutters. Inside homes the camera automatically moves into first person.
-- **WASD / arrows** drive or walk; **Shift** boost / sprint; **Space** handbrake; **V** camera; **R** recover to the closest road.
-- **P / J** contacts, missions and live calls; **Tab** map; **C** route to DMV/customs; **G** career garage.
-- **Q** equip/holster; **1** stun, **2** sidearm; click when aimed at hostile NPC; **T** reload; **F / X** quick stun/fire. Non-graphic fictional arcade system, hostile incident actors only.
-- **B** opens model review. Visit labeled exhibits, mark Keep/Remove, copy preferences. Preferences stay on the device; they do not automatically delete models.
-- DMV & Customs: register, repaint eligible vehicles, store or retrieve registered rides.
+## Controls
+- WASD / arrows: drive or walk. Shift: boost/sprint. Space: handbrake in car, jump on foot. Ctrl: crouch. V: camera. R: recovery.
+- E: exit/board, open doors and garage shutters, perform context actions, collect/deliver, talk or inspect. Follow objective prompts.
+- P / J: in-game phone, driving jobs and emergency calls. L: career, contracts, skills, equipment and property. Tab: interactive route map. G: garage. C: DMV. N: home directory.
+- Q: equip/holster; 1: stun; 2: sidearm; T: reload; F/X: quick stun/fire. Aim and click when equipped; the arcade combat system targets hostile incident actors.
+- B: inspect Asset Park. Filter by category or search name/code, rotate models, play available character animations, visit the physical exhibit, mark Keep/Improve/Remove and copy your feedback.
+- Settings: Low/Medium/High graphics, avatar, audio, time of day, diagnostics, three local save slots and JSON backup.
 
-## Version 4
-Two residential precincts replace the former grid blocks, preserving arterial roads and missions. The road graph links curved local streets, cul-de-sacs and arterials; routing, map, traffic and recovery use the same graph. A low-rise buffer transitions into downtown. 57 genuinely walkable furnished houses, four layout families with actual bedroom, bathroom, living room, kitchen/dining and guest room/study divisions, plus garage. Doors and walls have separate physics collision shapes. Photo-based diffuse and normal maps for siding, brick, roof, plaster, wood, tile and asphalt; eight newly sourced home models. Central lake, garden trees and street planting. Interior camera changes automatically to first-person, with a localized warm light.
-
-Every house has a named resident assigned a distinct appearance, vehicle, address and workplace. Residents follow room, doorway, driveway, road-lane and workplace waypoints, leave for work, visit shops and return home. The simulated routine proceeds regardless of player distance, while character meshes and vehicles stream according to proximity; vehicles have active colliders nearby. Neighborhood directory shows each household's current activity. Resident and street NPCs are separate systems. Residents use deterministic schedules and a connected road graph, not a general-purpose navmesh or machine-learning AI.
-
-The original 12 driving contracts, seven dynamic incident types, autonomous patrol dispatch, player roles, career progression, car storage, and 124 model exhibits are retained.
-
-## Assets and attribution
-See asset-manifest.json, assets/catalog.json and licenses/. Fourteen Microsoft Rocketbox / Avatar Studio rigged characters with eight skeletal clips each use compressed locally hosted texture maps. Photo-derived textures and authored furniture from Poly Haven, building kit parts from Quaternius, and selected Mint CC0 generated household fixture models. All downloads and licenses documented; no proprietary commercial game assets.
+## Version 5
+- 351 distinct locally hosted catalog models, including 20 rigged characters and 38 vehicle models; 18 drivable garage vehicles. Distinct exhibit entries exclude LOD variants and texture maps. New models include authored Poly Haven objects, Rocketbox characters, and Mint CC0 generated vehicle/building meshes. Not every vehicle is drivable.
+- Three physically visitable themed asset blocks; each model has a permanent location and is loaded on demand with nearby label, preview and feedback. Imported geometry was optimized with Meshopt and resized textures; complete attribution and file hashes in the manifest.
+- 1 km by 1 km playable city footprint, 13 neighborhoods/districts, new curved outer roads, airfield, regional transit, construction site, farm ridge, woods and logistics extension. Airport and outer service structures are exterior landmarks, not flyable or enterable.
+- 57 walk-in homes with four layouts, separate furnished rooms, garages/door physics; nine additional facility interiors and four bank branches; 417 operable doors/shutters. Residents use scheduled home-to-work/shop-to-home trips with vehicles and streamed animation.
+- 24 multi-stage career contracts (subject to available sites), 12 retained driving contracts, seven dynamic incident types. Collect, deliver, talk, inspect, report and choose a resolution, plus equipment purchases, six skills, career XP, unlocks, business/property investment income and fuel/service costs.
+- Map-selectable contracts/properties, waypoint navigation, phone calls, separate career and inventory UI, garage ownership, DMV registration and eligible repainting. 
+- Versioned IndexedDB save slots, autosave, export/import, legacy profile migration. Saves include profile, position, current career contract, inventory, ownership, doors and resident trip totals. Active legacy racing/incident simulation and the exact in-progress NPC routine do not serialize.
+- Spatially indexed scenery and static collider streaming, distance bands, selective shadows, instancing, lazy model queue, optional asset eviction and service-worker caching.
 
 ## Development
-Serve locally: `python -m http.server 8000`, then open http://localhost:8000/. File:// unsupported. WebGL2 required. Run `python tools/verify-assets.py`. No build step. Low/Medium/High adjust resolution, detail range, shadows, animation rate and world streaming. HTTPS service worker caches assets. Actual Chromebook FPS not benchmarked. This is a browser-scale original game, not AAA photorealism. Most city commercial-building shells remain exterior-only, water is decorative, NPC routines are rule-based, paint is available only on models with separable body paint materials.
+Serve over HTTP with `python -m http.server 8000` and open http://localhost:8000/. WebGL2 required. Run `python tools/verify-assets.py` to check every manifest file's bytes/hash. See `tests/SMOKE.md` and `DEVELOPMENT-CHECKLIST.md`. No build step or runtime third-party asset hotlinks. Actual 8GB ChromeOS FPS is not benchmarked.
+
+## Sources and limitations
+See asset-manifest.json, assets/catalog.json and licenses/ for per-asset source, author, license, local location, optimizations and verification. Poly Haven CC0 assets are photographic/authored where applicable; some Mint meshes are generated CC0 and not scans. Microsoft Rocketbox characters are rigged textured models under MIT. This is browser-scale art, not AAA photorealism. Most downtown exterior buildings and new outer landmarks cannot be entered; weather is time-of-day presets, water is decorative, NPC simulation is rule-based, and paint applies only to compatible models. The asset park is a review catalog, not 351 hand-placed production-world props.

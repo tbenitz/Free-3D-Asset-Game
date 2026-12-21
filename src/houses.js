@@ -1,7 +1,7 @@
 import {THREE} from '../assets/vendor/engine.js';
-import {streets,neighborhoods,nearestRoad} from './roads.js?v=4';
-import {dist,angle} from './config.js?v=4';
-import {prop,landscapeBlock} from './neighborhood.js?v=4';
+import {streets,neighborhoods,nearestRoad} from './roads.js?v=5';
+import {dist,angle} from './config.js?v=5';
+import {prop,landscapeBlock} from './neighborhood.js?v=5';
 const M=(color,roughness=.85,extra={})=>new THREE.MeshStandardMaterial({color,roughness,...extra});
 const point=(x,z)=>({x,z});
 const types=[
@@ -38,7 +38,7 @@ function modelDoor(city,house,x,z,yaw,width,height,kind,model){
  const p=house.local(x,z),group=new THREE.Group(),a=city.assets.models[model]?model:'Door_1',dim=city.assets.dimensions(a),root=city.assets.get(a);
  root.position.set(-dim.center.x,-dim.box.min.y,-dim.center.z);const wrapper=new THREE.Group();wrapper.add(root);wrapper.scale.set(width/Math.max(.04,dim.size.x),height/Math.max(.05,dim.size.y),Math.min(1,.13/Math.max(.03,dim.size.z)));wrapper.position.x=kind==='garage'?0:width*.5;group.add(wrapper);
  const d={x:p.x,z:p.z,yaw:house.yaw+yaw,width,height,kind,model:a,houseDoor:true,base:.065,group,open:false,fraction:0,site:house,collider:null};
- const h=width/2;d.hingeX=p.x-Math.cos(d.yaw)*h;d.hingeZ=p.z+Math.sin(d.yaw)*h;group.position.set(kind==='garage'?p.x:d.hingeX,.065,kind==='garage'?p.z:d.hingeZ);group.rotation.y=d.yaw;group.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true;}});city.scene.add(group);d.collider=city.staticCollider(p.x,p.z,width,.18,height,d.yaw,.035);city.doors.push(d);house.doors.push(d);return d;
+ const h=width/2;d.hingeX=p.x-Math.cos(d.yaw)*h;d.hingeZ=p.z+Math.sin(d.yaw)*h;group.position.set(kind==='garage'?p.x:d.hingeX,.065,kind==='garage'?p.z:d.hingeZ);group.rotation.y=d.yaw;group.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true;}});city.scene.add(group);d.collider=null;city.doors.push(d);house.doors.push(d);return d;
 }
 function buildHouse(city,lot,index,mats){
  const style=types[index%types.length],w=style.w,d=style.d,H=2.92,hw=w/2,hd=d/2,garageSide=index%2? -1:1,garageX=garageSide*(hw+1.85),garageW=3.5,garageD=6.45,yaw=lot.yaw,c=Math.cos(yaw),s=Math.sin(yaw);

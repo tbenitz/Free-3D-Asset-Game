@@ -32,3 +32,10 @@ Verified using a local headless Chromium/WebGL browser on the final source and a
 - Manifest verification: 223 file hashes and sizes, zero mismatches.
 
 The prior v3 records above document earlier tests; v4 does not claim exhaustive regression or photoreal AAA quality.
+
+## Version 5
+- Local verifier: 426 asset files, 0 errors; 351 distinct model catalog entries.
+- Headless Chromium initialized 194 core models; 308 building records, 13 districts, 66 enterable house/service interiors plus four banks; 417 doors; 351 exhibit positions. Initial view rendered ~525 calls / 1.26M triangles. 87/4995 static collider descriptors active at start. No page errors or HTTP errors in initial contract test.
+- Orientation contract acceptance, simulated travel, on-foot collection and delivery completed; cash $0 → $392, XP 0 → 130; IndexedDB write/read returned both.
+- This is automated headless WebGL verification, not a real device benchmark. Simulated teleports used to test contract transitions; the missions themselves use normal movement.
+- A second browser run restored the saved $392, 130 XP, completed contract and on-foot state after reload. Forward walking moved +4.5 m with every observed increment positive (minimum +0.0375 m per frame). The closed home door stopped walking within 0.44 m; opening it enabled passage. A parked-car impact stopped forward travel with 4.43 m remaining between centers and reduced condition to 96.93%. Routed from Airfield to downtown (84 route points); inspected the lazy-loaded Compact SUV in its separate WebGL preview. Zero page errors or failed HTTP requests in this run.
