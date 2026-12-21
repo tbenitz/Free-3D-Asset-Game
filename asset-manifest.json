@@ -1,0 +1,691 @@
+{
+  "project": "Southline: City Drivers",
+  "asset_count": 15,
+  "assets": [
+    {
+      "name": "Downtown City MegaKit \u2014 Free Standard version",
+      "author": "Quaternius",
+      "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+      "download_page": "https://quaternius.itch.io/downtown-city-megakit",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Quaternius-CC0.txt",
+      "modifications": "Selected the free standard assets, optimized with meshoptimizer, shared textures resized to 1024px. No paid Source version included. Three additional mesh-simplified building LOD variants share original texture maps.",
+      "files": [
+        {
+          "local": "assets/environment/Brick_Plain_3.bin",
+          "bytes": 480,
+          "sha256": "93adc2582cc88ee6276a718a75d6b3eb764985805545fc9edf139132e264ae65"
+        },
+        {
+          "local": "assets/environment/Brick_Plain_3.gltf",
+          "bytes": 7533,
+          "sha256": "7eaa48a6129187306bab92f585f67240758ab9ce7bd874bbea36389d905f1ac0"
+        },
+        {
+          "local": "assets/environment/Brick_Window_CurvedDouble.bin",
+          "bytes": 20364,
+          "sha256": "7121d367b8b55bce9f66ed95c8efe082f8a412969e62ac6a943010c09c47915e"
+        },
+        {
+          "local": "assets/environment/Brick_Window_CurvedDouble.gltf",
+          "bytes": 15941,
+          "sha256": "fa21879fd57f735c20038b8a031c27205d053bd15807833a26de3660a6a36ef1"
+        },
+        {
+          "local": "assets/environment/Building_Large_2.bin",
+          "bytes": 755664,
+          "sha256": "18acfdd1081b56319427a3696d7b0c91c5500723f61edfdde7449deeac21a883"
+        },
+        {
+          "local": "assets/environment/Building_Large_2.gltf",
+          "bytes": 38723,
+          "sha256": "a1747b2c913a6a0e438c86c5a85723e058e3b2ab802590b52300602acacda8ad"
+        },
+        {
+          "local": "assets/environment/Building_Medium_2_001.bin",
+          "bytes": 493792,
+          "sha256": "8fad1f85048634cc4c6b4b49ab78f9ef16da3cc8bde96a51b8d02f902ad37766"
+        },
+        {
+          "local": "assets/environment/Building_Medium_2_001.gltf",
+          "bytes": 37003,
+          "sha256": "fbfc8678fae60b3bd919d9764a192818d1ef8a04886257712ebae332dd11aa0d"
+        },
+        {
+          "local": "assets/environment/Building_Small_1.bin",
+          "bytes": 325632,
+          "sha256": "81a70271e27617327c7612c5add3b39eccf5048d628880fc7787568d67e153ed"
+        },
+        {
+          "local": "assets/environment/Building_Small_1.gltf",
+          "bytes": 37581,
+          "sha256": "b5134fbabe72c47aea1c82a0f1df00ab96cb403f9428b66605e7d37bcf0cdcd0"
+        },
+        {
+          "local": "assets/environment/Cornice_Brick_Center.bin",
+          "bytes": 304,
+          "sha256": "83e784f7b4dccf206e2cb19570af02c637525624278a1835599601b5ae41514f"
+        },
+        {
+          "local": "assets/environment/Cornice_Brick_Center.gltf",
+          "bytes": 4839,
+          "sha256": "548b786c08bbcb59b87296448cc3ae38f48e2a237974bb0fd901921abc403908"
+        },
+        {
+          "local": "assets/environment/Metal_FullWindow.bin",
+          "bytes": 4036,
+          "sha256": "2a363a6b2b6661055629d08ee55ec4d7c4b04cf22c1a1776bfeb963ce470187a"
+        },
+        {
+          "local": "assets/environment/Metal_FullWindow.gltf",
+          "bytes": 9762,
+          "sha256": "fe4c535498412dc7a146f4c9da1a806da67ea900a971f052dae013320b613908"
+        },
+        {
+          "local": "assets/environment/Prop_ACUnit.bin",
+          "bytes": 2128,
+          "sha256": "ff2a6f8ee10499191d4f9a933a04d30cdedce39cf9089085900973fe8b5e8d05"
+        },
+        {
+          "local": "assets/environment/Prop_ACUnit.gltf",
+          "bytes": 4450,
+          "sha256": "6c980e29c51cd6c59a9d371466f585545d3e7a357bb820172a5c119c7c785f42"
+        },
+        {
+          "local": "assets/environment/Prop_Bollard.bin",
+          "bytes": 3412,
+          "sha256": "d496f9d99a3d757f3a2ed1609eee55c8e39dff9d3c97ecfe083c452a5e546428"
+        },
+        {
+          "local": "assets/environment/Prop_Bollard.gltf",
+          "bytes": 4455,
+          "sha256": "44f80479d0239f6b7615bbf5a7cdcc19f048df27f227d881a43080fe6fc3ce56"
+        },
+        {
+          "local": "assets/environment/Prop_Drain.bin",
+          "bytes": 384,
+          "sha256": "ce1a568f9e8da2a7a6e80f268fdf56ad54ada3ea346a7638f5891e6499bd0110"
+        },
+        {
+          "local": "assets/environment/Prop_Drain.gltf",
+          "bytes": 4392,
+          "sha256": "2b1eae2fdbe2177b76247769d9fb681c669ee4405a9de0dce3628406262ede1a"
+        },
+        {
+          "local": "assets/environment/Prop_ManholeCover.bin",
+          "bytes": 1876,
+          "sha256": "60376ae415410f339135029ad556ac30d04252c269c44d629e792875976f73c0"
+        },
+        {
+          "local": "assets/environment/Prop_ManholeCover.gltf",
+          "bytes": 4430,
+          "sha256": "460a4e5fa513260da296c0033c53a1a1830bb4fd5a21589c21454f5dc4ce721a"
+        },
+        {
+          "local": "assets/environment/Prop_Planter_Single.bin",
+          "bytes": 3116,
+          "sha256": "c93056fdceacc37303f7ed9e3a6227ebbc79cd08107578f45ae39573d9c6db20"
+        },
+        {
+          "local": "assets/environment/Prop_Planter_Single.gltf",
+          "bytes": 7205,
+          "sha256": "afdeb835ebe077e5ac44d1f52ee58871905acf3c590763d682be9efdcbbec498"
+        },
+        {
+          "local": "assets/environment/Roof_4x4.bin",
+          "bytes": 204,
+          "sha256": "b3aa6311d448e1aa827a6858089ffdc9b4d80af94b9cdffe044d211bfc6efef0"
+        },
+        {
+          "local": "assets/environment/Roof_4x4.gltf",
+          "bytes": 4337,
+          "sha256": "0072019c6c9756f2f22fd7e3e1bfc8b60a033b23d2e30a9fa81d36c10910ce8e"
+        },
+        {
+          "local": "assets/environment/Sidewalk_Straight_3m.bin",
+          "bytes": 1368,
+          "sha256": "32e16649c34f435b54328c72bdf327dd638e586c133b522d1e01473fd9769df9"
+        },
+        {
+          "local": "assets/environment/Sidewalk_Straight_3m.gltf",
+          "bytes": 5025,
+          "sha256": "aafc8ef3774d6656f54adb5bf8070f5ed04d01f03fcf5e73916696c4cc33d00d"
+        },
+        {
+          "local": "assets/environment/Street_2Lane.bin",
+          "bytes": 4708,
+          "sha256": "b0b84b15489389855a1927d66302400319cce23404feb2684a7587cee7df5555"
+        },
+        {
+          "local": "assets/environment/Street_2Lane.gltf",
+          "bytes": 11544,
+          "sha256": "bedce85d7a5a1ffdc0f88e150a16931c9711a19a40465ad046677f626442f829"
+        },
+        {
+          "local": "assets/environment/Street_4Lane.bin",
+          "bytes": 5304,
+          "sha256": "5e43712f4d5ed6655474ab558dda7f73551b2825be72cdaf00e0eb9d0904c0d7"
+        },
+        {
+          "local": "assets/environment/Street_4Lane.gltf",
+          "bytes": 11466,
+          "sha256": "fb9bbe6adcb54f6b77347f6ffe0eff50f569b183be085a7a731c19ba048733d0"
+        },
+        {
+          "local": "assets/environment/Street_4WayIntersection.bin",
+          "bytes": 12860,
+          "sha256": "ad801a417da72b22a0a0ad8c7ee148ffb0b78309385f2060c442973f031d6b98"
+        },
+        {
+          "local": "assets/environment/Street_4WayIntersection.gltf",
+          "bytes": 11606,
+          "sha256": "7a61cd1ab05980703b3c534f4c1b813cea718c866be3d135971b04ea7cc9ba50"
+        },
+        {
+          "local": "assets/environment/Street_Asphalt_6x6.bin",
+          "bytes": 212,
+          "sha256": "383f90794c308e52cb52b4f2b0bffa36e3541de2908f6027a4742df56b5e0f41"
+        },
+        {
+          "local": "assets/environment/Street_Asphalt_6x6.gltf",
+          "bytes": 4418,
+          "sha256": "c7294aab4e39e002259d9feb9010bfc9c994da1d80d67c5c6c891ec4f16ab5b8"
+        },
+        {
+          "local": "assets/environment/Street_TIntersection.bin",
+          "bytes": 14312,
+          "sha256": "aee4345ddab0f5fed0067938d0c200f19de3f9e2093888f7cea3287a6a8ac31c"
+        },
+        {
+          "local": "assets/environment/Street_TIntersection.gltf",
+          "bytes": 11597,
+          "sha256": "dbc7c87010305762ca5dd068fe24e2dc8e3666e980cd81b1e266429084233213"
+        },
+        {
+          "local": "assets/environment/T_Concrete_Asphalt_BaseColor_small.jpg",
+          "bytes": 20018,
+          "sha256": "04c9e513a571c29da38cdfca6f3d044a504a9387a0baf306d22287b641e0a0a5"
+        },
+        {
+          "local": "assets/environment/T_Concrete_BaseColor_small.jpg",
+          "bytes": 35363,
+          "sha256": "0857539e71c509ec50a76a711a29aa4847dd82c9cac2b6ff8d21da3620256fcc"
+        },
+        {
+          "local": "assets/environment/T_Concrete_Normal_small.png",
+          "bytes": 1237367,
+          "sha256": "ab520d0e820a57b72c9338c48c1edfdfc9efb086730d6ad75d1693bd5df97b8c"
+        },
+        {
+          "local": "assets/environment/T_Concrete_ORM_small.jpg",
+          "bytes": 44067,
+          "sha256": "43a50bc04f3e95716971dffc0f871f77160b523b0358906565c5ad8d11fe4ab8"
+        },
+        {
+          "local": "assets/environment/T_Dirt_BaseColor_small.jpg",
+          "bytes": 24190,
+          "sha256": "be87495d5a4d956ff84a76afb32bd9691d2f5461861e84eddaafcf8c39d8bad3"
+        },
+        {
+          "local": "assets/environment/T_Dirt_Normal_small.png",
+          "bytes": 2922592,
+          "sha256": "11d7e2017bd82cba4877ef7ff6518fbf10e4775c253ee06aa58f162585729325"
+        },
+        {
+          "local": "assets/environment/T_Dirt_ORM_small.png",
+          "bytes": 439935,
+          "sha256": "b4d0f11a984b7398e92c88e7cce0d911005bacce10823dbad37e9c08668a6a48"
+        },
+        {
+          "local": "assets/environment/T_MarbleFloor_BaseColor_small.jpg",
+          "bytes": 67763,
+          "sha256": "c8b0e1b83025b0ee38e6b3692c15c09766bc6b2c92dc2f234975022d9f0dd55a"
+        },
+        {
+          "local": "assets/environment/T_MarbleFloor_Normal_small.png",
+          "bytes": 474624,
+          "sha256": "e771ebc90a0486e204803d9f7f48fac71f7d1392cc43592df09b7c4545e042e2"
+        },
+        {
+          "local": "assets/environment/T_MarbleFloor_ORM_small.png",
+          "bytes": 594654,
+          "sha256": "ab958fae73ceab45b660d8cefcf10b97dba9100bcbeacd6353fa549c31abd759"
+        },
+        {
+          "local": "assets/environment/T_MetalConcrete_BaseColor_small.jpg",
+          "bytes": 43421,
+          "sha256": "6f4d1563dad831ede4b666e3df2362473064faf76521789d0ea2426744f18150"
+        },
+        {
+          "local": "assets/environment/T_MetalConcrete_Normal_small.png",
+          "bytes": 1234476,
+          "sha256": "6a4bf565fc3c9740912caadc251e8b8c06d673954dc192519d2aea344e557c8b"
+        },
+        {
+          "local": "assets/environment/T_MetalConcrete_ORM_small.jpg",
+          "bytes": 79443,
+          "sha256": "5d624e1a8a95df6132bb03ec40f1c84151dc9bae38807b413ca69a7ae88a4383"
+        },
+        {
+          "local": "assets/environment/T_Ornaments_BaseColor_small.jpg",
+          "bytes": 90697,
+          "sha256": "94cda0a212ca9cfab2eff119272fed839fcf51ba3bf8d188727450f16a7591a7"
+        },
+        {
+          "local": "assets/environment/T_Ornaments_Normal_small.png",
+          "bytes": 2181153,
+          "sha256": "30774dae6d69820f36779ab3dd2cdc5eb26626d8eb4066de5c2c8a503180c7ee"
+        },
+        {
+          "local": "assets/environment/T_Ornaments_ORM_small.jpg",
+          "bytes": 179965,
+          "sha256": "47a3ff7fefdeee84243a0331077664196f65e9201cb53d01ae247fa02d75e67a"
+        },
+        {
+          "local": "assets/environment/T_RedBrick_BaseColor_small.jpg",
+          "bytes": 89566,
+          "sha256": "2d265735c58a7acd321af9ee47643bb76a4581ebc141f453c174094c7ab89f5b"
+        },
+        {
+          "local": "assets/environment/T_RedBrick_Normal_small.png",
+          "bytes": 2377154,
+          "sha256": "46acf85d8b20788da99a2d43c0d3477d7a3753335d8db627b8c7698a83db9c45"
+        },
+        {
+          "local": "assets/environment/T_RedBrick_ORM_small.jpg",
+          "bytes": 128279,
+          "sha256": "320e682c3f418bb4ca948a5e7d9ad3d9207db90b371f5d74a0b8ff36ac41a5a7"
+        },
+        {
+          "local": "assets/environment/T_Street_Decals_small.png",
+          "bytes": 873441,
+          "sha256": "bddb8f4f19bdb86ba2d616b39bf1cded83082f14327dc1f694310666425cb109"
+        },
+        {
+          "local": "assets/environment/T_Trim_BaseColor_small.jpg",
+          "bytes": 83204,
+          "sha256": "64e7dd03b4faf1850a8887d51d9246e61bd56f3692855ca1bba9ccd7bd157602"
+        },
+        {
+          "local": "assets/environment/T_Trim_Normal_small.png",
+          "bytes": 1087982,
+          "sha256": "721ef042e0ef7bc32aee496085f92ae39fc42285ded4470cc0d77b77d62e4d5e"
+        },
+        {
+          "local": "assets/environment/T_Trim_ORM_small.jpg",
+          "bytes": 72186,
+          "sha256": "2503d5943ce0bdfd8c2ed644f2e4e50d465ba1ee806764300d38808c3b7ce5c9"
+        },
+        {
+          "local": "assets/environment/T_dark_interior_small.png",
+          "bytes": 359530,
+          "sha256": "06fafffc5857b1010e94312cbb1c3ad6b7b22f01b7ac9a18df0369169d3308b9"
+        },
+        {
+          "local": "assets/environment/T_lit_interior_1_small.png",
+          "bytes": 541484,
+          "sha256": "0a0e478290c581b51659768f5eeb62830c15e84b2603f9450ec7ed8287464ceb"
+        },
+        {
+          "local": "assets/environment/T_lit_interior_2_small.png",
+          "bytes": 439820,
+          "sha256": "4b5a2496d5d4c7cdee49d440d91e945289342ac686e0b66591b3dc0542c48562"
+        },
+        {
+          "local": "assets/environment/Trim_FirstFloor_Window_001.bin",
+          "bytes": 3440,
+          "sha256": "ce22697a78468cf0290f52e445924a3e82df487ff4c734ed76120f083fc16767"
+        },
+        {
+          "local": "assets/environment/Trim_FirstFloor_Window_001.gltf",
+          "bytes": 12018,
+          "sha256": "41d8c144b92a3f40fc0b79a2c586200384bdc5105f457ea587e47186f22463a6"
+        },
+        {
+          "local": "assets/environment/Building_Large_2_lod.bin",
+          "bytes": 427624,
+          "sha256": "41dcbe135c4e185b9d1e716b9a877d8391e4bd90353f14b4187ed98a6fa00663"
+        },
+        {
+          "local": "assets/environment/Building_Large_2_lod.gltf",
+          "bytes": 22591,
+          "sha256": "3313d2af38c5b3ff814fdc85fcd41dc9d12c023562f5a99cb4a69377d7c9eca4"
+        },
+        {
+          "local": "assets/environment/Building_Medium_2_001_lod.bin",
+          "bytes": 399964,
+          "sha256": "21569fa50070537ce52296d389c0396158fa5c675b4d60bbc99ab1198b1f076b"
+        },
+        {
+          "local": "assets/environment/Building_Medium_2_001_lod.gltf",
+          "bytes": 20988,
+          "sha256": "1d026b34686305847469eaba972ce8893297f050e7cb4c9ca50b32999f9e3f32"
+        },
+        {
+          "local": "assets/environment/Building_Small_1_lod.bin",
+          "bytes": 188052,
+          "sha256": "643ca08101d2fcaf26a0078e3bc5effbdf4776887689787e6dcb3e2cd3093461"
+        },
+        {
+          "local": "assets/environment/Building_Small_1_lod.gltf",
+          "bytes": 21827,
+          "sha256": "a09ae0b863dcdc3bfdc31b8ac2a3a1cccfb4ccc12ca2ff366eba56ad75faa27d"
+        }
+      ]
+    },
+    {
+      "name": "marcus_formal",
+      "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+      "download": "https://raw.githubusercontent.com/memoriesrohit/avatar-studio/main/models/marcus_formal.glb",
+      "license": "MIT",
+      "license_file": "licenses/Rocketbox-MIT.md",
+      "sha256_source": "0c8f874406273ca34df4c246ffc609ebf35b4d424911316ecf0154f7f07135d5",
+      "modifications": "Kept original clothing, removed alternate wardrobe and facial morph targets; idle/walk/wave/phone animation clips, optimized textures and compressed GLB.",
+      "files": [
+        {
+          "local": "assets/characters/marcus_formal.glb",
+          "bytes": 1251312,
+          "sha256": "3431f365423ddc6a21cc70a2fcf462ecb052aaba83602addfb1e6554eef368cb"
+        }
+      ]
+    },
+    {
+      "name": "emma_casual",
+      "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+      "download": "https://raw.githubusercontent.com/memoriesrohit/avatar-studio/main/models/emma_casual.glb",
+      "license": "MIT",
+      "license_file": "licenses/Rocketbox-MIT.md",
+      "sha256_source": "dc825893bdb47fa25fe3017ab0c923018b57003a7d734a5206366fb95036769a",
+      "modifications": "Kept original clothing, removed alternate wardrobe and facial morph targets; idle/walk/wave/phone animation clips, optimized textures and compressed GLB.",
+      "files": [
+        {
+          "local": "assets/characters/emma_casual.glb",
+          "bytes": 1216732,
+          "sha256": "024e88bfd36fbdbd373a963d35bb4b9cedba0e4bd83a562bcc3dfeaa4da8123b"
+        }
+      ]
+    },
+    {
+      "name": "andre_casual",
+      "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+      "download": "https://raw.githubusercontent.com/memoriesrohit/avatar-studio/main/models/andre_casual.glb",
+      "license": "MIT",
+      "license_file": "licenses/Rocketbox-MIT.md",
+      "sha256_source": "65c2dd49191505efe01546ff73dd98a0eada760059628612f1aa5e07785b2953",
+      "modifications": "Kept original clothing, removed alternate wardrobe and facial morph targets; idle/walk/wave/phone animation clips, optimized textures and compressed GLB.",
+      "files": [
+        {
+          "local": "assets/characters/andre_casual.glb",
+          "bytes": 1288800,
+          "sha256": "148f42e36cf1c47e59d7f30562bda85051ddbd82fab9934b3bc4a2154764ae5a"
+        }
+      ]
+    },
+    {
+      "name": "ethan_casual",
+      "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+      "download": "https://raw.githubusercontent.com/memoriesrohit/avatar-studio/main/models/ethan_casual.glb",
+      "license": "MIT",
+      "license_file": "licenses/Rocketbox-MIT.md",
+      "sha256_source": "88b282a080bc1d35d17f9b428afdd14404abda84e0f651424db4fa7e1dbb6ce5",
+      "modifications": "Kept original clothing, removed alternate wardrobe and facial morph targets; idle/walk/wave/phone animation clips, optimized textures and compressed GLB.",
+      "files": [
+        {
+          "local": "assets/characters/ethan_casual.glb",
+          "bytes": 1245648,
+          "sha256": "e2bbdb962ff040e9a1f395edbedbcb5a2b89a372b272b618b1a8bf90bac7b083"
+        }
+      ]
+    },
+    {
+      "name": "Car Concept",
+      "author": "Eric Chadwick; Darmstadt Graphics Group GmbH; derived from Unity Fan public-domain model",
+      "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept",
+      "download": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CarConcept/glTF-Binary/CarConcept.glb",
+      "license": "CC-BY-4.0",
+      "license_file": "licenses/CarConcept-CC-BY.md",
+      "attribution": "Car Concept by Eric Chadwick / Darmstadt Graphics Group GmbH, CC BY 4.0. Modified. The original trademark and logo rights are excluded; removed license plate, steering emblem and paint textures. No affiliation with Khronos.",
+      "modifications": "Optimized geometry and textures, removed identifying logo surfaces and baked paint texture, preserved wheels and interior, adjusted glass transmission.",
+      "files": [
+        {
+          "local": "assets/vehicles/car-concept.glb",
+          "bytes": 2071928,
+          "sha256": "5cd8aa2e0924de8f6c8b781bce41c17b077595c4ac1ab8e7f3af413cbc35e410"
+        }
+      ]
+    },
+    {
+      "name": "black-city-taxi",
+      "source": "https://mint.gg/free-3d-models/black-city-taxi",
+      "download": "https://mint.gg/free-3d-models/download/black-city-taxi.glb?direct=1",
+      "author": "Mint library (AI-generated)",
+      "license": "CC0-1.0",
+      "sha256_source": "a1a2961b792a423e90b851d6f19f3ae57431cc8d0e048d2212f4bbfdce123088",
+      "files": [
+        {
+          "local": "assets/vehicles/black-city-taxi.glb",
+          "bytes": 319928,
+          "sha256": "4059e604dc8b8aef92bcfb1604d46d3b2d75864fdbb584178d1340eaf05608e9"
+        }
+      ],
+      "modifications": "Simplified and texture-compressed."
+    },
+    {
+      "name": "compact-cargo-van",
+      "source": "https://mint.gg/free-3d-models/compact-cargo-van",
+      "download": "https://mint.gg/free-3d-models/download/compact-cargo-van.glb?direct=1",
+      "author": "Mint library (AI-generated)",
+      "license": "CC0-1.0",
+      "sha256_source": "28e48e7df2bb5918cfff8d2aafd4024f975952b9313e075fec28ebbf682939f1",
+      "files": [
+        {
+          "local": "assets/vehicles/compact-cargo-van.glb",
+          "bytes": 244048,
+          "sha256": "a631d6f35d98e103902761140ee832bf2e88c6ca0d8e0632d95756b666deb650"
+        }
+      ],
+      "modifications": "Simplified and texture-compressed."
+    },
+    {
+      "name": "matte-black-coupe",
+      "source": "https://mint.gg/free-3d-models/matte-black-coupe",
+      "download": "https://mint.gg/free-3d-models/download/matte-black-coupe.glb?direct=1",
+      "author": "Mint library (AI-generated)",
+      "license": "CC0-1.0",
+      "sha256_source": "581aa5398df0ec21d8130d48fcbcd2973a3a90d8cfa88ce197e122b122f175fd",
+      "files": [
+        {
+          "local": "assets/vehicles/matte-black-coupe.glb",
+          "bytes": 248848,
+          "sha256": "473fc9654ed57286a817343c1b4fa3b58cd72a1f132a346fd600e844cfd76640"
+        }
+      ],
+      "modifications": "Simplified and texture-compressed."
+    },
+    {
+      "name": "jdm-tuner-sports-car",
+      "source": "https://mint.gg/free-3d-models/jdm-tuner-sports-car",
+      "download": "https://mint.gg/free-3d-models/download/jdm-tuner-sports-car.glb?direct=1",
+      "author": "Mint library (AI-generated)",
+      "license": "CC0-1.0",
+      "sha256_source": "9f7fe7981a684893f93d6cfdc191a2cb3af4e70b00c6478ad864ec19d314f8cb",
+      "files": [
+        {
+          "local": "assets/vehicles/jdm-tuner-sports-car.glb",
+          "bytes": 273392,
+          "sha256": "7a362e713b83719f8d5e04cbcdf5ad2ed2894ed1909b7fc9bf57fceb803e1559"
+        }
+      ],
+      "modifications": "Simplified and texture-compressed."
+    },
+    {
+      "name": "green-sports-car",
+      "source": "https://mint.gg/free-3d-models/green-sports-car",
+      "download": "https://mint.gg/free-3d-models/download/green-sports-car.glb?direct=1",
+      "author": "Mint library (AI-generated)",
+      "license": "CC0-1.0",
+      "sha256_source": "5e26471c4daf07b83b5f259868838521f965ddb74bf345b610f64441f684e33b",
+      "files": [
+        {
+          "local": "assets/vehicles/green-sports-car.glb",
+          "bytes": 276036,
+          "sha256": "7b1d1040e3be7756ce0f7bd4fb7fa993d05f590c47be8727e18ea45db5d1f5c2"
+        }
+      ],
+      "modifications": "Simplified and texture-compressed."
+    },
+    {
+      "name": "wide_street_01",
+      "source": "https://polyhaven.com/a/wide_street_01",
+      "author": {
+        "Sergej Majboroda": "All"
+      },
+      "download": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/wide_street_01_1k.hdr",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "local": "assets/textures/wide_street_01.hdr",
+          "bytes": 1474393,
+          "sha256": "7f1d096001e9d206a7ad03666049af5c5705ba800337eb2bd35c1a31e3625d36"
+        }
+      ]
+    },
+    {
+      "name": "modern_evening_street",
+      "source": "https://polyhaven.com/a/modern_evening_street",
+      "author": {
+        "Grzegorz Wronkowski": "All"
+      },
+      "download": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/modern_evening_street_1k.hdr",
+      "license": "CC0-1.0",
+      "files": [
+        {
+          "local": "assets/textures/modern_evening_street.hdr",
+          "bytes": 1651202,
+          "sha256": "60a94c41cb1488c7c33c6f65994b31609af95b3f58a857b766a46653fc346270"
+        }
+      ]
+    },
+    {
+      "name": "street_lamp_01",
+      "author": {
+        "Josh Dean": "All"
+      },
+      "source": "https://polyhaven.com/a/street_lamp_01",
+      "license": "CC0-1.0",
+      "original_files": [
+        {
+          "path": "assets/environments/street_lamp_01/street_lamp_01.gltf",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/street_lamp_01/street_lamp_01_1k.gltf",
+          "md5": "d29d1fc30bbdad99a58371754f144e65"
+        },
+        {
+          "path": "assets/environments/street_lamp_01/textures/street_lamp_01_arm_1k.jpg",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/street_lamp_01/street_lamp_01_arm_1k.jpg",
+          "md5": "63d980174db10cf22a1b175743c465c9"
+        },
+        {
+          "path": "assets/environments/street_lamp_01/textures/street_lamp_01_diff_1k.jpg",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/street_lamp_01/street_lamp_01_diff_1k.jpg",
+          "md5": "82efb7531a25cda3ef8af2aff8ecccf7"
+        },
+        {
+          "path": "assets/environments/street_lamp_01/textures/street_lamp_01_nor_gl_1k.jpg",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/street_lamp_01/street_lamp_01_nor_gl_1k.jpg",
+          "md5": "c27d8102c7e851a8f0f654bb959b9d67"
+        },
+        {
+          "path": "assets/environments/street_lamp_01/street_lamp_01.bin",
+          "source": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/street_lamp_01/street_lamp_01.bin",
+          "md5": "324bc6295e3962322514ddcfc7037b23"
+        }
+      ],
+      "modifications": "Game-optimized model. Tree branches/leaves reduced from the original asset using geometric sampling/simplification; WebP textures.",
+      "files": [
+        {
+          "local": "assets/environment/street_lamp_01.glb",
+          "bytes": 483568,
+          "sha256": "3ea9ee8eb3c535f7d221982efa777726f4c7699a5172bc6b4ee494ed2eff96c3"
+        }
+      ]
+    },
+    {
+      "name": "tree_small_02",
+      "author": {
+        "Rico Cilliers": "All"
+      },
+      "source": "https://polyhaven.com/a/tree_small_02",
+      "license": "CC0-1.0",
+      "original_files": [
+        {
+          "path": "assets/world/tree_small_02/tree_small_02.gltf",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/tree_small_02/tree_small_02_1k.gltf",
+          "md5": "63f42b19687332f7b3a5c8b531734d8e"
+        },
+        {
+          "path": "assets/world/tree_small_02/textures/tree_small_02_branch_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tree_small_02/tree_small_02_branch_nor_gl_1k.jpg",
+          "md5": "00a3eed0d4d28e7e890d9ec6ac0619af"
+        },
+        {
+          "path": "assets/world/tree_small_02/textures/tree_small_02_branch_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tree_small_02/tree_small_02_branch_diff_1k.jpg",
+          "md5": "88b531469f5dba2fc44ca85df3776e7c"
+        },
+        {
+          "path": "assets/world/tree_small_02/textures/tree_small_02_branch_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tree_small_02/tree_small_02_branch_arm_1k.jpg",
+          "md5": "9ec3d8428295d87ae363bf0d1e0a8288"
+        },
+        {
+          "path": "assets/world/tree_small_02/textures/tree_small_02_leaves_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tree_small_02/tree_small_02_leaves_nor_gl_1k.jpg",
+          "md5": "b06c87e73f54d9654f66d67e9de7aa85"
+        },
+        {
+          "path": "assets/world/tree_small_02/textures/tree_small_02_leaves_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tree_small_02/tree_small_02_leaves_diff_1k.jpg",
+          "md5": "315cbc2cebfb399e649ccd39112c109a"
+        },
+        {
+          "path": "assets/world/tree_small_02/textures/tree_small_02_leaves_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tree_small_02/tree_small_02_leaves_arm_1k.jpg",
+          "md5": "3dad5bafc732f7692db32a262530bbab"
+        },
+        {
+          "path": "assets/world/tree_small_02/textures/tree_small_02_nor_gl_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tree_small_02/tree_small_02_nor_gl_1k.jpg",
+          "md5": "115a20da8621cd3e034e9b1bbe574746"
+        },
+        {
+          "path": "assets/world/tree_small_02/textures/tree_small_02_diff_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tree_small_02/tree_small_02_diff_1k.jpg",
+          "md5": "a7287a3f4e7f0d4577cb949b245f5b14"
+        },
+        {
+          "path": "assets/world/tree_small_02/textures/tree_small_02_arm_1k.jpg",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tree_small_02/tree_small_02_arm_1k.jpg",
+          "md5": "44b6ed4bf32d7cd67cb3e9d5faeacc38"
+        },
+        {
+          "path": "assets/world/tree_small_02/tree_small_02.bin",
+          "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/tree_small_02/tree_small_02.bin",
+          "md5": "7a7019a87e6fe0d7475c0fa2e08d8962"
+        }
+      ],
+      "modifications": "Game-optimized model. Tree branches/leaves reduced from the original asset using geometric sampling/simplification; WebP textures.",
+      "files": [
+        {
+          "local": "assets/environment/tree_small_02.glb",
+          "bytes": 1551696,
+          "sha256": "2c1e13eb43944f66eb7de72d13eb72b3aebda968628c2957c0e3a7fe5275bc07"
+        }
+      ]
+    }
+  ],
+  "runtime": "Local relative paths only. Three.js MIT, Rapier Apache 2.0, meshoptimizer MIT bundled in engine.js. No asset hotlinks."
+}

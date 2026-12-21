@@ -1,0 +1,14 @@
+import {THREE,GLTFLoader,RGBELoader,MeshoptDecoder,cloneSkeleton} from '../assets/vendor/engine.js';
+export const scenery=['Building_Large_2','Building_Medium_2_001','Building_Small_1','Building_Large_2_lod','Building_Medium_2_001_lod','Building_Small_1_lod','Street_4Lane','Street_4WayIntersection','Street_2Lane','Street_TIntersection','Street_Asphalt_6x6','Sidewalk_Straight_3m','Prop_Bollard','Prop_Planter_Single','Prop_ManholeCover','Prop_Drain','Prop_ACUnit','Roof_4x4','Brick_Window_CurvedDouble','Trim_FirstFloor_Window_001','Brick_Plain_3','Metal_FullWindow','Cornice_Brick_Center'];
+export const people=['andre_casual','emma_casual','ethan_casual','marcus_formal'];
+export const vehicleIDs=['car-concept','black-city-taxi','compact-cargo-van','matte-black-coupe','jdm-tuner-sports-car','green-sports-car'];
+export class Assets{
+ constructor(renderer,onProgress){this.renderer=renderer;this.models={};this.hdri={};this.onProgress=onProgress;this.loader=new GLTFLoader(new THREE.LoadingManager()).setMeshoptDecoder(MeshoptDecoder);}
+ async load(){await MeshoptDecoder.ready;const entries=[...scenery.map(n=>[n,'environment/'+n+'.gltf']),...vehicleIDs.map(n=>[n,'vehicles/'+n+'.glb']),...people.map(n=>[n,'characters/'+n+'.glb']),['street_lamp_01','environment/street_lamp_01.glb'],['tree_small_02','environment/tree_small_02.glb']];let count=0;
+ for(let i=0;i<entries.length;i+=4){await Promise.all(entries.slice(i,i+4).map(async([name,path])=>{try{this.models[name]=await this.loader.loadAsync('./assets/'+path);}catch(e){throw new Error('Could not load '+path+': '+e.message)}this.onProgress(10+count++/entries.length*72,'Loading city assets · '+count+'/'+entries.length); }))}
+ this.hdri.day=await new RGBELoader().loadAsync('./assets/textures/wide_street_01.hdr');this.hdri.dusk=await new RGBELoader().loadAsync('./assets/textures/modern_evening_street.hdr');for(const h of Object.values(this.hdri))h.mapping=THREE.EquirectangularReflectionMapping;return this;
+ }
+ get(name,rigged=false){const a=this.models[name];if(!a)throw Error('Missing asset: '+name);return rigged?cloneSkeleton(a.scene):a.scene.clone(true);}
+ dimensions(name){const root=this.models[name].scene;root.updateMatrixWorld(true);const b=new THREE.Box3().setFromObject(root);return {box:b,center:b.getCenter(new THREE.Vector3()),size:b.getSize(new THREE.Vector3())};}
+ normalized(name,length,dimension='length',rig=false){const root=this.get(name,rig);root.updateMatrixWorld(true);const b=new THREE.Box3().setFromObject(root);const size=b.getSize(new THREE.Vector3()),c=b.getCenter(new THREE.Vector3()),scale=length/(dimension==='height'?size.y:Math.max(size.x,size.z));root.position.add(new THREE.Vector3(-c.x,-b.min.y,-c.z));const group=new THREE.Group();group.add(root);group.scale.setScalar(scale);group.userData.size=size.multiplyScalar(scale);group.userData.root=root;return group;}
+}

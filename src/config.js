@@ -1,0 +1,39 @@
+export const GRID=[-165,-99,-33,33,99,165],BOUND=182,ROAD=18,STEP=66,START={x:-33,z:130,yaw:Math.PI};
+export const point=(x,z)=>({x,z});
+export const cars=[
+{id:'car-concept',name:'CONCEPT GT',desc:'Precision concept coupe; detailed cabin and mechanical wheels.',top:43,accel:13,grip:1.04,armor:1,rep:0,price:0,color:0xb42e35},
+{id:'matte-black-coupe',name:'BLACKLINE COUPE',desc:'Balanced street coupe with forgiving handling.',top:39,accel:12,grip:1.20,armor:1,rep:15,price:550},
+{id:'jdm-tuner-sports-car',name:'AERO TUNER',desc:'A light track build, built for corners and drifting.',top:43,accel:14,grip:1.13,armor:.84,rep:35,price:1250},
+{id:'green-sports-car',name:'VERDANT RS',desc:'High-power grand tourer. Strong acceleration.',top:49,accel:16,grip:1.08,armor:.9,rep:60,price:2100},
+{id:'compact-cargo-van',name:'CITY HAULER',desc:'Tough and stable logistics vehicle.',top:31,accel:10,grip:1.06,armor:1.55,rep:20,price:800},
+{id:'black-city-taxi',name:'BLACK CAB',desc:'Classic cab with stout bodywork and passenger comfort.',top:33,accel:10.8,grip:1.05,armor:1.3,rep:15,price:700}];
+const p=point;
+export const jobs=[
+{id:'first',type:'RACE',name:'First Light Circuit',desc:'Race two rivals through the downtown grid. Slipstream, brake late and finish ahead.',reward:650,rep:10,time:82,unlock:0,weather:'day',start:p(-33,130),heading:Math.PI,route:[p(-33,99),p(-33,33),p(33,33),p(99,33),p(99,-33),p(33,-33),p(-33,-33),p(-33,33)]},
+{id:'express',type:'COURIER',name:'Express Dispatch',desc:'Deliver a priority parcel across town. Fast, clean driving earns a bonus.',reward:450,rep:8,time:65,unlock:0,weather:'day',start:p(-99,130),heading:Math.PI,route:[p(-99,99),p(-99,33),p(-33,33),p(33,33),p(33,-33),p(33,-99)]},
+{id:'taxi',type:'TAXI',name:'Cross-town Fare',desc:'Collect a passenger, then drive to their destination without damaging the car.',reward:550,rep:10,time:100,unlock:0,weather:'day',start:p(-33,130),heading:Math.PI,route:[p(-33,33),p(99,-99)]},
+{id:'drift',type:'DRIFT',name:'Corner Artist',desc:'Earn drift points through five street corners. Hold Space while steering at speed.',reward:800,rep:12,time:100,unlock:5,weather:'dusk',start:p(-99,130),heading:Math.PI,route:[p(-99,99),p(-33,99),p(-33,33),p(33,33),p(33,-33),p(99,-33)],goal:120},
+{id:'night',type:'RACE',name:'After Hours Grand Prix',desc:'A longer, faster night race against upgraded rivals.',reward:1200,rep:15,time:112,unlock:10,weather:'night',start:p(99,130),heading:Math.PI,route:[p(99,99),p(99,-33),p(33,-33),p(33,-99),p(-99,-99),p(-99,33),p(-33,33),p(-33,99),p(99,99)]},
+{id:'fragile',type:'CARGO',name:'Fragile Freight',desc:'Deliver delicate cargo. Collisions and hard drifting reduce its value.',reward:950,rep:12,time:115,unlock:10,weather:'dusk',start:p(-165,130),heading:Math.PI,route:[p(-165,99),p(-99,99),p(-99,-33),p(-33,-33),p(33,-33),p(33,-99),p(99,-99)]},
+{id:'shadow',type:'TAIL',name:'Follow the Lead',desc:'Keep up with the club pace car and stay within scanning distance until your run is verified.',reward:1100,rep:15,time:105,unlock:15,weather:'night',start:p(-33,130),heading:Math.PI,route:[p(-33,99),p(-33,33),p(33,33),p(33,-33),p(99,-33),p(99,-99),p(-33,-99),p(-33,33),p(-33,99)],goal:20},
+{id:'fare2',type:'TAXI',name:'Night Shift Double',desc:'Pick up two passengers at different intersections, then drop them at the club.',reward:1300,rep:16,time:140,unlock:20,weather:'night',start:p(33,130),heading:Math.PI,route:[p(33,33),p(-99,-33),p(99,-99)]},
+{id:'sprint',type:'TIME',name:'Avenue Sprint',desc:'A technical time trial with long straights and tight turns. Beat the clock.',reward:1550,rep:18,time:72,unlock:25,weather:'day',start:p(-165,130),heading:Math.PI,route:[p(-165,99),p(-165,-99),p(-99,-99),p(-33,-99),p(-33,33),p(33,33),p(33,-33),p(99,-33),p(165,-33)]},
+{id:'final',type:'RACE',name:'Southline Championship',desc:'The full city final. High-speed rivals, multiple districts and a long circuit.',reward:2500,rep:25,time:160,unlock:40,weather:'dusk',start:p(-99,130),heading:Math.PI,route:[p(-99,99),p(-165,99),p(-165,-99),p(-99,-99),p(-99,-165),p(99,-165),p(99,-99),p(165,-99),p(165,99),p(99,99),p(99,33),p(-99,33),p(-99,99)]}];
+export const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+export const lerp=(a,b,t)=>a+(b-a)*t;
+export const dist=(a,b)=>Math.hypot(a.x-b.x,a.z-b.z);
+export const angle=(a,b)=>Math.atan2(b.x-a.x,b.z-a.z);
+export const wrap=a=>Math.atan2(Math.sin(a),Math.cos(a));
+export const nearGrid=n=>GRID.reduce((best,x)=>Math.abs(n-x)<Math.abs(n-best)?x:best,GRID[0]);
+export const routeTo=(from,to)=>{
+ const x=nearGrid(from.x), z=nearGrid(from.z), tx=nearGrid(to.x), tz=nearGrid(to.z),p=point,origin=p(from.x,from.z),end=p(to.x,to.z);
+ const onX=Math.abs(from.x-x)<10,onZ=Math.abs(from.z-z)<10;
+ if((onX&&x===tx&&Math.abs(to.x-tx)<10)||(onZ&&z===tz&&Math.abs(to.z-tz)<10))return [origin,end];
+ const candidates=[];
+ // Choose the shortest Manhattan route from either nearby street. No detour to a junction behind us.
+ if(onX||!onZ)candidates.push([origin,p(x,from.z),p(x,tz),p(tx,tz),end]);
+ if(onZ||!onX)candidates.push([origin,p(from.x,z),p(tx,z),p(tx,tz),end]);
+ const len=a=>a.slice(1).reduce((n,v,i)=>n+dist(a[i],v),0);
+ return candidates.sort((a,b)=>len(a)-len(b))[0].filter((q,i,a)=>i===0||dist(q,a[i-1])>.3);
+};
+export const isRoad=p=>Math.min(...GRID.map(v=>Math.min(Math.abs(p.x-v),Math.abs(p.z-v))))<9.1;
