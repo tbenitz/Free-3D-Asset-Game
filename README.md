@@ -1,32 +1,26 @@
-# SOUTHLINE — City Stories
+# SOUTHLINE — Living City
 
-An original static Three.js / Rapier open-world city game. No account, API key, npm install, CDN or external asset URLs are required. [Play on GitHub Pages](https://tbenitz.github.io/Free-3D-Asset-Game/?v=2).
+Original open-world browser game built with Three.js r170 and Rapier 0.14, all assets locally hosted. [Play Southline](https://tbenitz.github.io/Free-3D-Asset-Game/?v=3). No installation, account or external asset requests required.
 
 ## Play
-- Enter the city. **P / J** opens the phone: read texts, choose a contact or contract, respond to live calls or choose a career. **Tab** opens the city map. **G** opens the garage.
-- **WASD / arrows**: drive or walk. **Shift**: boost / sprint. **Space**: handbrake. **V**: change camera. **R**: recover. **Esc**: pause/settings.
-- **E** while stopped: enter/exit a vehicle; interact with objectives. On foot, **F** subdues nearby hostile NPCs, and **X** eliminates them in non-graphic arcade combat.
-- Choose citizen, patrol officer or outlaw. Follow live incidents, intercept fleeing vehicles, secure suspects or help residents; alternatively take a score and evade pursuit. Rewards, loot, law/crew reputation, vehicle upgrades and settings persist locally.
-- Twelve driving contracts, seven types of emergent incidents, four walk-in banks, ten playable vehicles, eight rigged human models, 121 city blocks and nine neighborhoods.
+
+- **WASD / arrows** drive or walk; **Shift** boost / sprint; **Space** handbrake; **V** camera; **R** recover.
+- **E** enter/exit vehicle, operate doors and shutters, interact with people, recover property and use facilities.
+- **P / J** contacts, missions and live calls; **Tab** map; **C** route to DMV/customs; **G** career garage.
+- **Q** equip/holster; **1** stun tool, **2** sidearm; aim at hostile NPC and click; **T** reload; **F / X** quick stun/fire. Combat is a non-graphic fictional arcade system. Only hostile mission actors are valid targets.
+- **B** opens the model-review interface. Browse, search, visit the labeled in-world model displays, mark Keep/Remove and copy your feedback. Preferences are saved locally; they do not automatically delete models.
+- At DMV & Customs, park inside the opened garage or walk to the service counter. Register your current vehicle, optionally repaint an eligible model, save it, or retrieve a registered ride. Registration, body paint and stored parking location persist.
+
+## World and simulation
+121 blocks across nine districts. Four walk-in banks plus residential homes, cafes, clinic, library, markets, residential lobby, repair shop, warehouse and DMV/customs. Interactive front doors and garage shutters, room geometry, furniture and separate collision shapes. Five dedicated asset-review blocks display 116 labeled unique models. Additional models are placed throughout the city. Sculpted hillside parks and a landscaped lake use a deterministic height function with an animated reflective water surface.
+
+Ambient cars brake for traffic and have Rapier colliders; designated racing circuits temporarily exclude ambient moving traffic while parked cars and race rivals retain colliders. Pedestrians walk, converse and flee incidents. Each nearby crime can progress independently: witnesses call for help, a crew gathers cargo and attempts a getaway, patrol vehicles drive to the scene, officers get out and confront/arrest suspects, and unresolved calls can close without the player's participation. Roles, 12 driving contracts, seven incident types and rewards persist in browser storage.
+
+## Assets and attribution
+See `asset-manifest.json` and `assets/catalog.json`. 83 newly added display models include authored Poly Haven CC0 props, plants, furnishings, garage equipment, Quaternius door/roof modules and four Mint CC0 AI-generated suburban exterior shells. The eight Microsoft Rocketbox / Avatar Studio characters retain original hair where supplied, with improved textures and eight compatible skeletal clips. Detailed downtown architecture uses Poly Haven/Quaternius; the two repaintable vehicles use dedicated body materials. Other models have baked vehicle textures and are not fully repaintable. Third-party license notices are in `licenses/`. No commercial game assets are used.
 
 ## Development
-Serve with `python -m http.server 8000` from the project directory; visit `http://localhost:8000/`. File:// is not supported.
-- `src/main.js`: renderer, lifecycle, navigation, jobs, HUD, save data.
-- `src/config.js`: neighborhoods, world layout, vehicle profiles, contracts.
-- `src/world.js`: detailed authored modular buildings, walk-in banks, Rapier colliders, instanced scenery and distance-based chunk streaming.
-- `src/actors.js`: vehicle and pedestrian controllers, traffic and rival routes.
-- `src/incidents.js`: dynamic incident generation, factions, NPC crews, getaways, pursuit, rewards and outcomes.
-- `src/phone.js`: contact messages, live calls, career and mission selection.
-- `src/assets.js`: local asset loading and meshopt decoding.
-- `assets/`: optimized architecture, PBR textures, characters, vehicles, lighting and bundled engines.
-- `asset-manifest.json`: licenses, source and local paths, attribution and verified hashes.
-- `sw.js`: same-origin asset caching with network-first code updates.
-- `tools/verify-assets.py`: verify manifest files. `tests/SMOKE.md`: QA notes.
+Serve from this directory with `python -m http.server 8000`, visit `http://localhost:8000/`. File:// is unsupported. WebGL2 is required. Run `python tools/verify-assets.py`. No build step is necessary. Low, Medium, High graphics settings change pixel ratio, shadows, detail range, distance-based model LOD, animation updates and chunk visibility. HTTPS service worker caches local assets; code is versioned and network-first.
 
-Three.js r170 + Rapier 0.14. Low, Medium and High quality settings scale pixel ratio, detailed-scene range, pedestrians and shadows. Distant architecture uses reduced geometry, including baked texture impostors made from the authored models. WebGL2 required. GitHub Pages serves the root of main with no build step.
-
-## Assets and licenses
-Includes Quaternius Downtown City MegaKit, Microsoft Rocketbox/Avatar Studio rigged people and motion clips, detailed Poly Haven apartment and factory modules, street furniture, textures and photograph-based HDR environments, Khronos Car Concept (Eric Chadwick / Darmstadt Graphics Group GmbH, CC BY 4.0, modified), and the detailed Executive Sport sedan (SRT Performance, CC BY 4.0, modified). Secondary vehicle assets include CC0 Mint AI-generated models. Exact provenance, modifications, attribution, and third-party notices are in the asset manifest and licenses directory. No assets from commercial game franchises are used.
-
-## Scope
-This is a browser-scale original game, not a AAA commercial game's reproduction. The four banks have walk-in interiors; most other buildings have solid exterior colliders and illustrated/reflective windows, not full interiors. Combat and city incidents are arcade abstractions. Choose Low on integrated graphics. Actual Chromebook frame rate must be measured on that hardware.
+## Limitations
+Original browser-scale game, not an AAA reproduction. Only designated buildings have walkable rooms; the Mint exterior houses and most downtown buildings are exterior-only. Water is decorative (not a swimming simulation). Autonomous agents use grid routes and local waypoint logic, not a fully general navmesh. Vehicle registration is a fictional game mechanic. Body paint is available for Concept GT and Executive Sport, which have separately identifiable paint materials. Low is recommended on integrated graphics; actual Chromebook FPS has not been measured.

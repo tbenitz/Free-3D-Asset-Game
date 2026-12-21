@@ -1,6 +1,6 @@
 {
-  "project": "Southline: City Stories",
-  "asset_count": 35,
+  "project": "SOUTHLINE \u2014 Living City",
+  "asset_count": 114,
   "assets": [
     {
       "name": "Downtown City MegaKit \u2014 Free Standard version",
@@ -9,7 +9,7 @@
       "download_page": "https://quaternius.itch.io/downtown-city-megakit",
       "license": "CC0-1.0",
       "license_file": "licenses/Quaternius-CC0.txt",
-      "modifications": "Selected the free standard assets, optimized with meshoptimizer, shared textures resized to 1024px. No paid Source version included. Three additional mesh-simplified building LOD variants share original texture maps.",
+      "modifications": "Selected the free standard assets, optimized with meshoptimizer, shared textures resized to 1024px. No paid Source version included. Three additional mesh-simplified building LOD variants share original texture maps. Added authored doors, wooden frame and slate roof tile modules; doors moved at runtime with independent colliders.",
       "files": [
         {
           "local": "assets/environment/Brick_Plain_3.bin",
@@ -370,6 +370,31 @@
           "local": "assets/environment/Building_Small_1_lod.gltf",
           "bytes": 21827,
           "sha256": "a09ae0b863dcdc3bfdc31b8ac2a3a1cccfb4ccc12ca2ff366eba56ad75faa27d"
+        },
+        {
+          "local": "assets/environment/Door_1.glb",
+          "bytes": 119832,
+          "sha256": "45eef7008cdd9c7ecf45deaf26c75417cac99305e898cff04971f6a13ec1e8e7"
+        },
+        {
+          "local": "assets/environment/Door_2.glb",
+          "bytes": 111448,
+          "sha256": "7db52861a1b46e716b1de18d9933fa3fc7d33046dbe92c612904b4fea00efb4b"
+        },
+        {
+          "local": "assets/environment/Door_3.glb",
+          "bytes": 113024,
+          "sha256": "9f89eecd45f1d3bba08a3829a9a07fac4fc31eab1e2564741bb3ae05d08c3d4a"
+        },
+        {
+          "local": "assets/environment/DoorFrame_Wooden.glb",
+          "bytes": 84224,
+          "sha256": "a5c13f202ef7864ab9d13783b7197c6399823ac1dcf241f16325453b8a0da7ea"
+        },
+        {
+          "local": "assets/environment/Roof_Slate_Center.glb",
+          "bytes": 194216,
+          "sha256": "27b0d583223b7f39566490d6f4fe41dadcd315ee565bff9c6962d2b1e58217ca"
         }
       ]
     },
@@ -381,12 +406,12 @@
       "license": "MIT",
       "license_file": "licenses/Rocketbox-MIT.md",
       "sha256_source": "0c8f874406273ca34df4c246ffc609ebf35b4d424911316ecf0154f7f07135d5",
-      "modifications": "Kept original clothing, removed alternate wardrobe and facial morph targets; idle/walk/wave/phone animation clips, optimized textures and compressed GLB.",
+      "modifications": "Retained original clothing and hair when present; improved texture resolution (1536px hero / 1024px NPC), eight skeletal clips, motion root normalization at runtime; WebP and meshopt compression.",
       "files": [
         {
           "local": "assets/characters/marcus_formal.glb",
-          "bytes": 1251312,
-          "sha256": "3431f365423ddc6a21cc70a2fcf462ecb052aaba83602addfb1e6554eef368cb"
+          "bytes": 3974016,
+          "sha256": "64c0a930bf83b1e660221f5a18ce4aaaa92c811fbd347e34dbbc6e1cac5d350b"
         }
       ]
     },
@@ -398,12 +423,12 @@
       "license": "MIT",
       "license_file": "licenses/Rocketbox-MIT.md",
       "sha256_source": "dc825893bdb47fa25fe3017ab0c923018b57003a7d734a5206366fb95036769a",
-      "modifications": "Kept original clothing, removed alternate wardrobe and facial morph targets; idle/walk/wave/phone animation clips, optimized textures and compressed GLB.",
+      "modifications": "Retained original clothing and hair when present; improved texture resolution (1536px hero / 1024px NPC), eight skeletal clips, motion root normalization at runtime; WebP and meshopt compression.",
       "files": [
         {
           "local": "assets/characters/emma_casual.glb",
-          "bytes": 1216732,
-          "sha256": "024e88bfd36fbdbd373a963d35bb4b9cedba0e4bd83a562bcc3dfeaa4da8123b"
+          "bytes": 3478948,
+          "sha256": "8b2f1e3b086ae95f4ecd53cded0bb74c65c60ce2f34ef6f3db5a11f487f04896"
         }
       ]
     },
@@ -415,12 +440,12 @@
       "license": "MIT",
       "license_file": "licenses/Rocketbox-MIT.md",
       "sha256_source": "65c2dd49191505efe01546ff73dd98a0eada760059628612f1aa5e07785b2953",
-      "modifications": "Kept original clothing, removed alternate wardrobe and facial morph targets; idle/walk/wave/phone animation clips, optimized textures and compressed GLB.",
+      "modifications": "Retained original clothing and hair when present; improved texture resolution (1536px hero / 1024px NPC), eight skeletal clips, motion root normalization at runtime; WebP and meshopt compression.",
       "files": [
         {
           "local": "assets/characters/andre_casual.glb",
-          "bytes": 1288800,
-          "sha256": "148f42e36cf1c47e59d7f30562bda85051ddbd82fab9934b3bc4a2154764ae5a"
+          "bytes": 4710360,
+          "sha256": "42b1094a35bd37d656945057f71d5a6e4bcad8bb6d2dc51f83475a529bbed854"
         }
       ]
     },
@@ -432,12 +457,12 @@
       "license": "MIT",
       "license_file": "licenses/Rocketbox-MIT.md",
       "sha256_source": "88b282a080bc1d35d17f9b428afdd14404abda84e0f651424db4fa7e1dbb6ce5",
-      "modifications": "Kept original clothing, removed alternate wardrobe and facial morph targets; idle/walk/wave/phone animation clips, optimized textures and compressed GLB.",
+      "modifications": "Retained original clothing and hair when present; improved texture resolution (1536px hero / 1024px NPC), eight skeletal clips, motion root normalization at runtime; WebP and meshopt compression.",
       "files": [
         {
           "local": "assets/characters/ethan_casual.glb",
-          "bytes": 1245648,
-          "sha256": "e2bbdb962ff040e9a1f395edbedbcb5a2b89a372b272b618b1a8bf90bac7b083"
+          "bytes": 4228324,
+          "sha256": "d3023bd558d51d93d6284aed32e628a4a3943768401e663b5aa21fe375919908"
         }
       ]
     },
@@ -694,12 +719,12 @@
       "license": "MIT",
       "license_file": "licenses/Rocketbox-MIT.md",
       "sha256_source": "523b302d8278f41eec63931763cd7fee98ad566bce498761d4f2cdae041897a6",
-      "modifications": "Original outfit; removed alternative outfits and facial morphs; retained six skeletal clips; WebP and meshopt optimization.",
+      "modifications": "Retained original clothing and hair when present; improved texture resolution (1536px hero / 1024px NPC), eight skeletal clips, motion root normalization at runtime; WebP and meshopt compression.",
       "files": [
         {
           "local": "assets/characters/aisha_formal.glb",
-          "bytes": 2925076,
-          "sha256": "37d5bd22ad1bd0756724756eea4b145703c6ae5653c213d3ea8bf123763828b1"
+          "bytes": 3707600,
+          "sha256": "3799d0f689e4fc5f8a1bb29d1d396ae2ae80ad065c0ecad06ddde5efb30e1bfe"
         }
       ]
     },
@@ -711,12 +736,12 @@
       "license": "MIT",
       "license_file": "licenses/Rocketbox-MIT.md",
       "sha256_source": "bcead6bb0a809852d237194a561a4586de44eae186ba7f602ffda8b5c94dc99b",
-      "modifications": "Original outfit; removed alternative outfits and facial morphs; retained six skeletal clips; WebP and meshopt optimization.",
+      "modifications": "Retained original clothing and hair when present; improved texture resolution (1536px hero / 1024px NPC), eight skeletal clips, motion root normalization at runtime; WebP and meshopt compression.",
       "files": [
         {
           "local": "assets/characters/carlos_casual.glb",
-          "bytes": 3628296,
-          "sha256": "32ccc1df4ff5ed730cfb4b9db98544c50bfc5d25a170db5e88c60f8ba068fa02"
+          "bytes": 4492732,
+          "sha256": "0a709477d208e01afa43f8b1ab908a18c8e85a98946931992ab37692327c9c4c"
         }
       ]
     },
@@ -728,12 +753,12 @@
       "license": "MIT",
       "license_file": "licenses/Rocketbox-MIT.md",
       "sha256_source": "e3e12496b3f50a45d67e36e0e20e5f3c8891249381f2905f0b3e0582af39fa69",
-      "modifications": "Original outfit; removed alternative outfits and facial morphs; retained six skeletal clips; WebP and meshopt optimization.",
+      "modifications": "Retained original clothing and hair when present; improved texture resolution (1536px hero / 1024px NPC), eight skeletal clips, motion root normalization at runtime; WebP and meshopt compression.",
       "files": [
         {
           "local": "assets/characters/hannah_casual.glb",
-          "bytes": 2953140,
-          "sha256": "25846c5f7b5b969baea61e39a90c6ace4f973d40ab1f3c3dc02a71fbec678ce9"
+          "bytes": 3778908,
+          "sha256": "a5ecf819a2fcec1bd17270a3a0052524d204a6df097708ce4867e51c64fa04da"
         }
       ]
     },
@@ -745,12 +770,12 @@
       "license": "MIT",
       "license_file": "licenses/Rocketbox-MIT.md",
       "sha256_source": "7246b4e2c7d1579fce6b53f223d133109a98c0243fda619a983f069460ecfe53",
-      "modifications": "Original outfit; removed alternative outfits and facial morphs; retained six skeletal clips; WebP and meshopt optimization.",
+      "modifications": "Retained original clothing and hair when present; improved texture resolution (1536px hero / 1024px NPC), eight skeletal clips, motion root normalization at runtime; WebP and meshopt compression.",
       "files": [
         {
           "local": "assets/characters/kenji_formal.glb",
-          "bytes": 3579052,
-          "sha256": "54b91510ed14a9d8a34e3e925369cc6494873d5df9518ff24c6d0d26de3e58a8"
+          "bytes": 4076160,
+          "sha256": "d4b78ddc44815738281562118cf534e8f00c1c97bf49f34b54c7d9b23a8842cc"
         }
       ]
     },
@@ -1474,7 +1499,1435 @@
           "sha256": "e90f2130848de0364b76d2b3da7a72ce31bbb95d66bd86d5b4f85f0626421b8d"
         }
       ]
+    },
+    {
+      "name": "watering_can_metal_01",
+      "author": {
+        "Charles Nderitu": "All"
+      },
+      "source": "https://polyhaven.com/a/watering_can_metal_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/watering_can_metal_01/watering_can_metal_01_1k.gltf",
+      "source_md5": "38a69c7bdf66a2a9e3348b4c766c8d64",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/watering_can_metal_01.glb",
+          "bytes": 170972,
+          "sha256": "9e7daac2276e0287a2756b47b00ac5a8c1d4e1c5b65864257fd8509682213d09"
+        }
+      ]
+    },
+    {
+      "name": "wooden_ladder",
+      "author": {
+        "Miroslav Turura": "All"
+      },
+      "source": "https://polyhaven.com/a/wooden_ladder",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_ladder/wooden_ladder_1k.gltf",
+      "source_md5": "d50e132958f033f0600b286aafb72a8e",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/wooden_ladder.glb",
+          "bytes": 146300,
+          "sha256": "5eed56251fe9bc07c4d6a9102a92ef1e7addccebf3a901c6d3722d51b714fec9"
+        }
+      ]
+    },
+    {
+      "name": "planter_box_02",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "source": "https://polyhaven.com/a/planter_box_02",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/planter_box_02/planter_box_02_1k.gltf",
+      "source_md5": "8b5852d5b04c044895afd64cdcb30577",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/planter_box_02.glb",
+          "bytes": 149436,
+          "sha256": "3d8e06926c617624d6fcc20db7dce14b4cf761311a2502173d2155847df4d8f3"
+        }
+      ]
+    },
+    {
+      "name": "concrete_road_barrier",
+      "author": {
+        "Amal Kumar": "All"
+      },
+      "source": "https://polyhaven.com/a/concrete_road_barrier",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/concrete_road_barrier/concrete_road_barrier_1k.gltf",
+      "source_md5": "6d6feaf068f434e8dc163a1a9d983f4a",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/concrete_road_barrier.glb",
+          "bytes": 240608,
+          "sha256": "0de67b3f56a5c93d20793f6f755f6dd44c55e9903fec298db2d83c5032cffa11"
+        }
+      ]
+    },
+    {
+      "name": "drawer_cabinet",
+      "author": {
+        "Ulan Cabanilla": "All"
+      },
+      "source": "https://polyhaven.com/a/drawer_cabinet",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/drawer_cabinet/drawer_cabinet_1k.gltf",
+      "source_md5": "4ee75e02d0a2c383c61950c614d78cf8",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/drawer_cabinet.glb",
+          "bytes": 142744,
+          "sha256": "f9a22410a2e48cd28005b79828fe5904c549b2d2f0e0adbf509468e256603bd3"
+        }
+      ]
+    },
+    {
+      "name": "modern_ceiling_lamp_01",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "source": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modern_ceiling_lamp_01/modern_ceiling_lamp_01_1k.gltf",
+      "source_md5": "b85c212ffcc2cb9c74b9e68f314fec3b",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/modern_ceiling_lamp_01.glb",
+          "bytes": 65600,
+          "sha256": "4f60957e449219bdba3a9fcd49915ca6717ce46095ffacf9f9dcbf8b0373c978"
+        }
+      ]
+    },
+    {
+      "name": "korean_fire_extinguisher_01",
+      "author": {
+        "UM JOORIN": "All"
+      },
+      "source": "https://polyhaven.com/a/korean_fire_extinguisher_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_1k.gltf",
+      "source_md5": "842e3c682b1bd286ba90af70848a0fbf",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/korean_fire_extinguisher_01.glb",
+          "bytes": 218360,
+          "sha256": "13075e4f6a63c83400b8a6d5dc8f9b3e4adfbbcd4df01fb1941b32484a45f15f"
+        }
+      ]
+    },
+    {
+      "name": "street_lamp_02",
+      "author": {
+        "Josh Dean": "All"
+      },
+      "source": "https://polyhaven.com/a/street_lamp_02",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/street_lamp_02/street_lamp_02_1k.gltf",
+      "source_md5": "94023fbd7e6392d9276d91ca36c00144",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/street_lamp_02.glb",
+          "bytes": 88640,
+          "sha256": "f1f60be2b9cdc705c0e6cbc2d1d14b6985a7456392d721391067ee84700edb83"
+        }
+      ]
+    },
+    {
+      "name": "electric_stove",
+      "author": {
+        "Kuutti Siitonen": "All"
+      },
+      "source": "https://polyhaven.com/a/electric_stove",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/electric_stove/electric_stove_1k.gltf",
+      "source_md5": "1ec96abe416e022f792ace742d33947a",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/electric_stove.glb",
+          "bytes": 150456,
+          "sha256": "6779ba28862535f51d6afc4cf0fcd723fbff387123c0419cab516aa712ed9c67"
+        }
+      ]
+    },
+    {
+      "name": "trashbag",
+      "author": {
+        "Benny Weimer": "All"
+      },
+      "source": "https://polyhaven.com/a/trashbag",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/trashbag/trashbag_1k.gltf",
+      "source_md5": "c29158e170beeeb6bb518fe8d4407fe5",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/trashbag.glb",
+          "bytes": 109548,
+          "sha256": "62c18d87fd4361d5018f95500d8958f3c2d5c984a181709c13efab9f9c8d7897"
+        }
+      ]
+    },
+    {
+      "name": "power_box_01",
+      "author": {
+        "Rico Cilliers": "Modeling & Texturing",
+        "Yann Kervran": "Rigging"
+      },
+      "source": "https://polyhaven.com/a/power_box_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/power_box_01/power_box_01_1k.gltf",
+      "source_md5": "9fbd7f7049a13eb25213f5038c1ef42c",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/power_box_01.glb",
+          "bytes": 182644,
+          "sha256": "97aad78d0b0f7dd8333e17acf33ac787d26343ccffb18a4dffa1f9d3816242c2"
+        }
+      ]
+    },
+    {
+      "name": "pachira_aquatica_01",
+      "author": {
+        "Rob Tuytel": "scanning",
+        "Rico Cilliers": "modeling"
+      },
+      "source": "https://polyhaven.com/a/pachira_aquatica_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/pachira_aquatica_01/pachira_aquatica_01_1k.gltf",
+      "source_md5": "52839b556e333d0ec6460051e2723447",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/pachira_aquatica_01.glb",
+          "bytes": 156536,
+          "sha256": "398e083626d0ca47e0ace93be283223044bf741a18b4df826acbba086386c882"
+        }
+      ]
+    },
+    {
+      "name": "dining_chair_02",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "source": "https://polyhaven.com/a/dining_chair_02",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/dining_chair_02/dining_chair_02_1k.gltf",
+      "source_md5": "5aff75016e0943e84161de89dcc3ceb8",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/dining_chair_02.glb",
+          "bytes": 119344,
+          "sha256": "b29decd319a90a26bb2b8998034522805bbe036ff8e0a38f7bbd200c49c3a03f"
+        }
+      ]
+    },
+    {
+      "name": "tire_pump",
+      "author": {
+        "Garrison Gager": "All"
+      },
+      "source": "https://polyhaven.com/a/tire_pump",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/tire_pump/tire_pump_1k.gltf",
+      "source_md5": "2f9c8a311f28624f5d3cd432e1ef0bc9",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/tire_pump.glb",
+          "bytes": 93028,
+          "sha256": "362ef584f09c6628db3edb39b2250b57a9376d5455a0b378dceda66f8a74dcd6"
+        }
+      ]
+    },
+    {
+      "name": "portable_welding_cart",
+      "author": {
+        "Georgii Gorbunov": "All"
+      },
+      "source": "https://polyhaven.com/a/portable_welding_cart",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/portable_welding_cart/portable_welding_cart_1k.gltf",
+      "source_md5": "33d94dec3e6fd1e1b59015a07e581ce1",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/portable_welding_cart.glb",
+          "bytes": 187364,
+          "sha256": "0d12a09a662b2b019dad7c1405e2fb70ceb6f8da122e26c7749a09aebf87de28"
+        }
+      ]
+    },
+    {
+      "name": "planter_box_03",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "source": "https://polyhaven.com/a/planter_box_03",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/planter_box_03/planter_box_03_1k.gltf",
+      "source_md5": "c95c3eae7e3c3fb91c4261287571f384",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/planter_box_03.glb",
+          "bytes": 164188,
+          "sha256": "f04ae316f730f3629db43998d3c62356d32a9cd48e3142e562bb0a539279eea3"
+        }
+      ]
+    },
+    {
+      "name": "potted_plant_02",
+      "author": {
+        "Rico Cilliers": "All"
+      },
+      "source": "https://polyhaven.com/a/potted_plant_02",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/potted_plant_02/potted_plant_02_1k.gltf",
+      "source_md5": "9999d7e6c51018a85551840e1bdae656",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/potted_plant_02.glb",
+          "bytes": 365452,
+          "sha256": "861790c27a87a40c082c07f2c2bdf0a9c52213bd63589d50697576b1f3e86ef0"
+        }
+      ]
+    },
+    {
+      "name": "modular_electricity_poles",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "source": "https://polyhaven.com/a/modular_electricity_poles",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_electricity_poles/modular_electricity_poles_1k.gltf",
+      "source_md5": "5c596896d092dfe96b490910f4422743",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/modular_electricity_poles.glb",
+          "bytes": 1490524,
+          "sha256": "b1f54e3873642df9bd6d1ad9a74d3e29dda5f810b07d113adee701857b2d72ce"
+        }
+      ]
+    },
+    {
+      "name": "garden_hose_wall_mounted_01",
+      "author": {
+        "Kuutti Siitonen": "All"
+      },
+      "source": "https://polyhaven.com/a/garden_hose_wall_mounted_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/garden_hose_wall_mounted_01/garden_hose_wall_mounted_01_1k.gltf",
+      "source_md5": "0dc02c9d34e11ab0a00562894264d9e7",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/garden_hose_wall_mounted_01.glb",
+          "bytes": 145544,
+          "sha256": "90ca03b0941a90284abb70552ac8db0c6305f9c7baf88f62e7594ce5da6cfc74"
+        }
+      ]
+    },
+    {
+      "name": "wall_clock",
+      "author": {
+        "PierreB3D": "All"
+      },
+      "source": "https://polyhaven.com/a/wall_clock",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wall_clock/wall_clock_1k.gltf",
+      "source_md5": "86c50202813c717074d1bc72ddad9109",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/wall_clock.glb",
+          "bytes": 79524,
+          "sha256": "0e006a6811942230a8c21f9a60a788a026c4a7a3d47acf3c6594d4d30bc8e5db"
+        }
+      ]
+    },
+    {
+      "name": "korean_public_payphone_01",
+      "author": {
+        "UM JOORIN": "All"
+      },
+      "source": "https://polyhaven.com/a/korean_public_payphone_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/korean_public_payphone_01/korean_public_payphone_01_1k.gltf",
+      "source_md5": "5a7561a8727669c9421eab9693c4dec2",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/korean_public_payphone_01.glb",
+          "bytes": 1639820,
+          "sha256": "d6d5ad0bff9060497ed8cf53fa6b470fdcaeb37dacbf5c836281c71e4759bc8d"
+        }
+      ]
+    },
+    {
+      "name": "tree_stump_01",
+      "author": {
+        "Rob Tuytel": "All"
+      },
+      "source": "https://polyhaven.com/a/tree_stump_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/tree_stump_01/tree_stump_01_1k.gltf",
+      "source_md5": "fedfc620634a8dbaf6345413b13abe1a",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/tree_stump_01.glb",
+          "bytes": 254240,
+          "sha256": "101aa1621a5322b5b3ff85b01cf3d2a40d60ee63794ee7fb995d6562374073fc"
+        }
+      ]
+    },
+    {
+      "name": "flood_lights",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "source": "https://polyhaven.com/a/flood_lights",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/flood_lights/flood_lights_1k.gltf",
+      "source_md5": "376e53168b4b87c3e99e03148ee70b98",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/flood_lights.glb",
+          "bytes": 623600,
+          "sha256": "dd90f1b05aa945c7851356fe0ff271294b784ce660966a72662cff826fa0a941"
+        }
+      ]
+    },
+    {
+      "name": "potted_plant_01",
+      "author": {
+        "Rico Cilliers": "All"
+      },
+      "source": "https://polyhaven.com/a/potted_plant_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/potted_plant_01/potted_plant_01_1k.gltf",
+      "source_md5": "199e9e3d68f5447142db4066d60ae3f0",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/potted_plant_01.glb",
+          "bytes": 783640,
+          "sha256": "7064024f6e31eb78669553391a6cf34676a92e66264cb52b50f400a6092bb96d"
+        }
+      ]
+    },
+    {
+      "name": "hand_truck",
+      "author": {
+        "Mutanzom3D": "All"
+      },
+      "source": "https://polyhaven.com/a/hand_truck",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/hand_truck/hand_truck_1k.gltf",
+      "source_md5": "9f0d19a6fc0418571c9bb8ac6a9527ce",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/hand_truck.glb",
+          "bytes": 244348,
+          "sha256": "edbec1bbab0b4d8232041ab867f8a0ee4c59b07dac597e720d941724142ef45e"
+        }
+      ]
+    },
+    {
+      "name": "dining_table",
+      "author": {
+        "Aron \u0141yczek": "All"
+      },
+      "source": "https://polyhaven.com/a/dining_table",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/dining_table/dining_table_1k.gltf",
+      "source_md5": "556aed1f86536dba7cc5917c36ee7ab7",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/dining_table.glb",
+          "bytes": 108700,
+          "sha256": "917174c801b8247268be7f905c55c6f2980169580a2c723c52edbcc14a864633"
+        }
+      ]
+    },
+    {
+      "name": "utility_box_01",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "source": "https://polyhaven.com/a/utility_box_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/utility_box_01/utility_box_01_1k.gltf",
+      "source_md5": "a9154d210827ea508c59cb5917ca1d0f",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/utility_box_01.glb",
+          "bytes": 87132,
+          "sha256": "63c7b45a44b15f49c2cf156f893352f96b6d46ac504ff9f77242a27da52837c3"
+        }
+      ]
+    },
+    {
+      "name": "tool_cart",
+      "author": {
+        "Savva Zakharov": "All"
+      },
+      "source": "https://polyhaven.com/a/tool_cart",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/tool_cart/tool_cart_1k.gltf",
+      "source_md5": "ee595e0f3abd65a685266c11574cbc2f",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/tool_cart.glb",
+          "bytes": 205744,
+          "sha256": "e71f9ea92c4d713278882a9ada56a62d1f76ec1faf28b5d228fb5ad2df3adfb9"
+        }
+      ]
+    },
+    {
+      "name": "fern_02",
+      "author": {
+        "Rob Tuytel": "scanning",
+        "Rico Cilliers": "modeling"
+      },
+      "source": "https://polyhaven.com/a/fern_02",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/fern_02/fern_02_1k.gltf",
+      "source_md5": "cf276874d37bfb73c299504a6b355b77",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/fern_02.glb",
+          "bytes": 53120,
+          "sha256": "9093c26a6343f97b01e553cc6b928557207678c46abb43dd172c47a1f5ba4092"
+        }
+      ]
+    },
+    {
+      "name": "modern_arm_chair_01",
+      "author": {
+        "Vibrant Nordic": "All"
+      },
+      "source": "https://polyhaven.com/a/modern_arm_chair_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modern_arm_chair_01/modern_arm_chair_01_1k.gltf",
+      "source_md5": "a5ce303bc2962fe98b733fcdfa5a842b",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/modern_arm_chair_01.glb",
+          "bytes": 121436,
+          "sha256": "ed00050e7cbb31e59d2d56a9ce1925c87af44ee1ee70e113a7cc78a860f2dbe3"
+        }
+      ]
+    },
+    {
+      "name": "planter_box_01",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "source": "https://polyhaven.com/a/planter_box_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/planter_box_01/planter_box_01_1k.gltf",
+      "source_md5": "731d186af61b042dc4b4a2cd4744c35a",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/planter_box_01.glb",
+          "bytes": 130812,
+          "sha256": "b3d5939124cce5be40d932e2bac76913d7b97bf22eb7d8eb0d4a91fcd365328c"
+        }
+      ]
+    },
+    {
+      "name": "rollershutter_door",
+      "author": {
+        "MP": "All"
+      },
+      "source": "https://polyhaven.com/a/rollershutter_door",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rollershutter_door/rollershutter_door_1k.gltf",
+      "source_md5": "e8ad4c4ea26db990d32301cd1f7481cf",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/rollershutter_door.glb",
+          "bytes": 64480,
+          "sha256": "00aba9389178bfc0c372148f1087aadf1490f84f90073ee82130018080e2eb65"
+        }
+      ]
+    },
+    {
+      "name": "wooden_bookshelf_worn",
+      "author": {
+        "Ulan Cabanilla": "All"
+      },
+      "source": "https://polyhaven.com/a/wooden_bookshelf_worn",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_bookshelf_worn/wooden_bookshelf_worn_1k.gltf",
+      "source_md5": "f8bb25dfb3c646e5c4f420d800276928",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/wooden_bookshelf_worn.glb",
+          "bytes": 161504,
+          "sha256": "6b674c58d053423d07735de3bda2233a222eb3df7e9a35c7ee219f759e360134"
+        }
+      ]
+    },
+    {
+      "name": "old_bed_frame",
+      "author": {
+        "Luca B": "All"
+      },
+      "source": "https://polyhaven.com/a/old_bed_frame",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/old_bed_frame/old_bed_frame_1k.gltf",
+      "source_md5": "c89bd90f816adc4a0ef7af72d868be51",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/old_bed_frame.glb",
+          "bytes": 258708,
+          "sha256": "bd1cb5b8e465c0d51c23222cafee161f9f34355b7478ac806b50d96e67c48c1b"
+        }
+      ]
+    },
+    {
+      "name": "service_pistol",
+      "author": {
+        "Mateusz Sadek": "All"
+      },
+      "source": "https://polyhaven.com/a/service_pistol",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/service_pistol/service_pistol_1k.gltf",
+      "source_md5": "2c191ca39d102066b0e6b1021f38fc69",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/service_pistol.glb",
+          "bytes": 240704,
+          "sha256": "4d49154c1dc0cef10f25e0e7ea0accdc660bd978d758c5a6db0da1a1cd681813"
+        }
+      ]
+    },
+    {
+      "name": "vintage_microwave",
+      "author": {
+        "Adam Nekola": "All"
+      },
+      "source": "https://polyhaven.com/a/vintage_microwave",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_microwave/vintage_microwave_1k.gltf",
+      "source_md5": "2af73fa4765d4371b70c2de4674d7d4b",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/vintage_microwave.glb",
+          "bytes": 84360,
+          "sha256": "760638d30ed239e0f9beab00825a1f3c1f5c699cc0c2361eb71631c39b3c6896"
+        }
+      ]
+    },
+    {
+      "name": "utility_box_02",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "source": "https://polyhaven.com/a/utility_box_02",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/utility_box_02/utility_box_02_1k.gltf",
+      "source_md5": "e73af61886eedd147d66e7e295543142",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/utility_box_02.glb",
+          "bytes": 96160,
+          "sha256": "804dbe495711031fa463bc32b039a69b7891a8892814172dc814c96ba0cf73c0"
+        }
+      ]
+    },
+    {
+      "name": "fire_alarm",
+      "author": {
+        "Slinc": "All"
+      },
+      "source": "https://polyhaven.com/a/fire_alarm",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/fire_alarm/fire_alarm_1k.gltf",
+      "source_md5": "d4a586d6eaeb2f3aa74f4914a70153ee",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/fire_alarm.glb",
+          "bytes": 100540,
+          "sha256": "34cbb7b2eb3ec1b3d20bb1a2abbdc675ea0222116656b5ac7d6cdccab35ff0d0"
+        }
+      ]
+    },
+    {
+      "name": "metal_toolbox",
+      "author": {
+        "Mateusz Sadek": "All"
+      },
+      "source": "https://polyhaven.com/a/metal_toolbox",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_toolbox/metal_toolbox_1k.gltf",
+      "source_md5": "bffa3fc13c4599e731df432257f11e3a",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/metal_toolbox.glb",
+          "bytes": 164344,
+          "sha256": "18ccde4272d6d5702ec3409a9a27e53590d1783b70acbd02fcc6106f24f569a5"
+        }
+      ]
+    },
+    {
+      "name": "garden_sprinkler_01",
+      "author": {
+        "Amal Kumar": "All"
+      },
+      "source": "https://polyhaven.com/a/garden_sprinkler_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/garden_sprinkler_01/garden_sprinkler_01_1k.gltf",
+      "source_md5": "d5318fe37a6ab4ec19e551411f7bdc71",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/garden_sprinkler_01.glb",
+          "bytes": 214228,
+          "sha256": "1418b2f8f59e2c2920c3b7a48e28472ebb46695b8e0a2a8218d72c238f0d0019"
+        }
+      ]
+    },
+    {
+      "name": "industrial_storage_cart",
+      "author": {
+        "Jule Bielitz": "All"
+      },
+      "source": "https://polyhaven.com/a/industrial_storage_cart",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/industrial_storage_cart/industrial_storage_cart_1k.gltf",
+      "source_md5": "00a94d9dff97c2c18c7c37764f812d6c",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/industrial_storage_cart.glb",
+          "bytes": 157924,
+          "sha256": "944f1b8049bd6fa01a91aee7bc4c22800dd2e06123aad0a129132102d6e3e272"
+        }
+      ]
+    },
+    {
+      "name": "modern_coffee_table_01",
+      "author": {
+        "Amin": "All"
+      },
+      "source": "https://polyhaven.com/a/modern_coffee_table_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modern_coffee_table_01/modern_coffee_table_01_1k.gltf",
+      "source_md5": "f1c079ab5bc307630258cf3b40910511",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/modern_coffee_table_01.glb",
+          "bytes": 57652,
+          "sha256": "7da375a729b64db0750fa79112815f7675803a74d02a45f0bedd33912d7feee5"
+        }
+      ]
+    },
+    {
+      "name": "water_manhole_cover",
+      "author": {
+        "Raunox": "All"
+      },
+      "source": "https://polyhaven.com/a/water_manhole_cover",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/water_manhole_cover/water_manhole_cover_1k.gltf",
+      "source_md5": "a8efd69493f5919ca44b2e56df448500",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/water_manhole_cover.glb",
+          "bytes": 134120,
+          "sha256": "6572387630d8a978f5abd13191a5ce0e2cda72d6d3b4c9fe38b46db12dd0f6bc"
+        }
+      ]
+    },
+    {
+      "name": "wooden_picnic_table",
+      "author": {
+        "Ulan Cabanilla": "All"
+      },
+      "source": "https://polyhaven.com/a/wooden_picnic_table",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_picnic_table/wooden_picnic_table_1k.gltf",
+      "source_md5": "6da01f8a75e559f356b494059f7b0eda",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/wooden_picnic_table.glb",
+          "bytes": 155124,
+          "sha256": "3720953148084b377182854f79edb76813c5e2e3474f0119ac2273cb31b7eb68"
+        }
+      ]
+    },
+    {
+      "name": "shrub_03",
+      "author": {
+        "Rico Cilliers": "All"
+      },
+      "source": "https://polyhaven.com/a/shrub_03",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/shrub_03/shrub_03_1k.gltf",
+      "source_md5": "2c1ef10ff17e23f81d29c851d1409c9a",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/shrub_03.glb",
+          "bytes": 82572,
+          "sha256": "6c0d892ea5f1d6dc20088a433547bded44311417e135f6cf99387fc448b18f9c"
+        }
+      ]
+    },
+    {
+      "name": "concrete_road_barrier_02",
+      "author": {
+        "Amal Kumar": "All"
+      },
+      "source": "https://polyhaven.com/a/concrete_road_barrier_02",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/concrete_road_barrier_02/concrete_road_barrier_02_1k.gltf",
+      "source_md5": "4e6ba4903224a56a2dc3ce4126529c1e",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/concrete_road_barrier_02.glb",
+          "bytes": 183532,
+          "sha256": "9430a431a2a1e69ea59af754833aa85be743398c29af0fd9980cfd740aec8dc7"
+        }
+      ]
+    },
+    {
+      "name": "ceiling_fan",
+      "author": {
+        "Ulan Cabanilla": "All"
+      },
+      "source": "https://polyhaven.com/a/ceiling_fan",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/ceiling_fan/ceiling_fan_1k.gltf",
+      "source_md5": "c5ec36847eb915c1cc924a70edd88854",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/ceiling_fan.glb",
+          "bytes": 126748,
+          "sha256": "511a638e1080e733ecede4436146f21ef22d339412bb220b86307e81f7c74a14"
+        }
+      ]
+    },
+    {
+      "name": "stone_fire_pit",
+      "author": {
+        "Sebastian Platen": "All"
+      },
+      "source": "https://polyhaven.com/a/stone_fire_pit",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/stone_fire_pit/stone_fire_pit_1k.gltf",
+      "source_md5": "f3a23e45ee66802ccc7a5462a9371ae3",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/stone_fire_pit.glb",
+          "bytes": 150004,
+          "sha256": "fdfc875b337689751576cff6995149fb66544591112972072bf6599c41334de3"
+        }
+      ]
+    },
+    {
+      "name": "shrub_01",
+      "author": {
+        "Rico Cilliers": "All"
+      },
+      "source": "https://polyhaven.com/a/shrub_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/shrub_01/shrub_01_1k.gltf",
+      "source_md5": "4ac1312e5ea687b321b78382f5f209c8",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/shrub_01.glb",
+          "bytes": 303460,
+          "sha256": "2b3cfdbac5c08c19bcb230950bdbf7fd84a31fd67e4f7b031367b8e4312e40de"
+        }
+      ]
+    },
+    {
+      "name": "old_tyre",
+      "author": {
+        "MP": "All"
+      },
+      "source": "https://polyhaven.com/a/old_tyre",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/old_tyre/old_tyre_1k.gltf",
+      "source_md5": "e29d7aee130a850f2224ac0dd103617b",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/old_tyre.glb",
+          "bytes": 110228,
+          "sha256": "95add495bdf8312cc46bc7a925ba87c32ae3df0e4fac559e400aa2dd45458558"
+        }
+      ]
+    },
+    {
+      "name": "sofa_02",
+      "author": {
+        "Kirill Sannikov": "All"
+      },
+      "source": "https://polyhaven.com/a/sofa_02",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/sofa_02/sofa_02_1k.gltf",
+      "source_md5": "ec2590dc8433a523d0fe9e507766c16f",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/sofa_02.glb",
+          "bytes": 72392,
+          "sha256": "e76e77b62fd1036c2e79528e7d5650595b793d4a2d0a5178b3d5d922604d322c"
+        }
+      ]
+    },
+    {
+      "name": "portable_generator",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "source": "https://polyhaven.com/a/portable_generator",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/portable_generator/portable_generator_1k.gltf",
+      "source_md5": "13c2380487daae6726443b9f38dd7e53",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/portable_generator.glb",
+          "bytes": 285332,
+          "sha256": "614fc00d9a5eb3dfa9ee42dab12a261bc8132e13bc442911e890bb839c8a80fc"
+        }
+      ]
+    },
+    {
+      "name": "plastic_monobloc_chair_01",
+      "author": {
+        "Kuutti Siitonen": "All"
+      },
+      "source": "https://polyhaven.com/a/plastic_monobloc_chair_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/plastic_monobloc_chair_01/plastic_monobloc_chair_01_1k.gltf",
+      "source_md5": "b0ac94e52b406e1815af47d9d84eadb4",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/plastic_monobloc_chair_01.glb",
+          "bytes": 118504,
+          "sha256": "b74ef1ecc626933dce6e9b2954107af690ed5abffa9c94a040e37ab74901bb57"
+        }
+      ]
+    },
+    {
+      "name": "security_camera_01",
+      "author": {
+        "Alexander Otterbeck": "Modeling & Texturing",
+        "Yann Kervran": "Rigging"
+      },
+      "source": "https://polyhaven.com/a/security_camera_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/security_camera_01/security_camera_01_1k.gltf",
+      "source_md5": "e155ea9e3cd650c89904abd79b07a54c",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/security_camera_01.glb",
+          "bytes": 114772,
+          "sha256": "5bbd8852b7414ce0b173d9328430cec562c193d67c723a3aeca1684cd2bff859"
+        }
+      ]
+    },
+    {
+      "name": "boulder_01",
+      "author": {
+        "Rico Cilliers": "All"
+      },
+      "source": "https://polyhaven.com/a/boulder_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/boulder_01/boulder_01_1k.gltf",
+      "source_md5": "26e2eef4a1f68c9557c65cd375b21d6c",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/boulder_01.glb",
+          "bytes": 1078168,
+          "sha256": "91f0d41d221febbbf0835b329b6f24615dbefa7b6a1c081af9519dc03eda12e7"
+        }
+      ]
+    },
+    {
+      "name": "modular_fire_escape",
+      "author": {
+        "Juniix": "All"
+      },
+      "source": "https://polyhaven.com/a/modular_fire_escape",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_fire_escape/modular_fire_escape_1k.gltf",
+      "source_md5": "498464ece6337d8a5fad13b2c52b9a8f",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/modular_fire_escape.glb",
+          "bytes": 253192,
+          "sha256": "8646c2730c890a59707ccc0e6796f98bf115c9aa6505dfcd31c6ebc377727ef5"
+        }
+      ]
+    },
+    {
+      "name": "potted_plant_04",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "source": "https://polyhaven.com/a/potted_plant_04",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/potted_plant_04/potted_plant_04_1k.gltf",
+      "source_md5": "077d481764145f6e5e256593aab427bb",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/potted_plant_04.glb",
+          "bytes": 154384,
+          "sha256": "bb6a04fb42117430bfcd32aeeabadec596af5fa218d3264d06d827d15fc72bdb"
+        }
+      ]
+    },
+    {
+      "name": "security_light",
+      "author": {
+        "Maximilian Schuster": "All"
+      },
+      "source": "https://polyhaven.com/a/security_light",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/security_light/security_light_1k.gltf",
+      "source_md5": "727025a49f3ccbbf14905b577190932b",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/security_light.glb",
+          "bytes": 140756,
+          "sha256": "9266260c9aafdb19896c87b6226e5906e66064002e17e06992a60d16d8410e52"
+        }
+      ]
+    },
+    {
+      "name": "shrub_02",
+      "author": {
+        "Rico Cilliers": "All"
+      },
+      "source": "https://polyhaven.com/a/shrub_02",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/shrub_02/shrub_02_1k.gltf",
+      "source_md5": "8f7254d279c0c49c0b3edfe260aa5c86",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/shrub_02.glb",
+          "bytes": 68184,
+          "sha256": "f435f5a9b558afbba1283f53d97a534956d101adbe3b2dacda5bfa1ac7d539f0"
+        }
+      ]
+    },
+    {
+      "name": "metal_tool_chest",
+      "author": {
+        "Yann Kervran": "Rigging",
+        "John Hutcheson": "Modeling & Texturing"
+      },
+      "source": "https://polyhaven.com/a/metal_tool_chest",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_tool_chest/metal_tool_chest_1k.gltf",
+      "source_md5": "21cb18a2e84ed49f23a98578c543e5ad",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/metal_tool_chest.glb",
+          "bytes": 148348,
+          "sha256": "4375cacee699ea1b7a0ef215a9877529f061058e69da8a8bdd35b576b6f9133c"
+        }
+      ]
+    },
+    {
+      "name": "steel_frame_shelves_01",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "source": "https://polyhaven.com/a/steel_frame_shelves_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/steel_frame_shelves_01/steel_frame_shelves_01_1k.gltf",
+      "source_md5": "36c93aa3e2757523e3f6336d628033ff",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/steel_frame_shelves_01.glb",
+          "bytes": 69104,
+          "sha256": "e1d3e5ec77ca16f40afb81f3e472574d206c144e4ff237c63b196c0b6f8b6426"
+        }
+      ]
+    },
+    {
+      "name": "exterior_aircon_unit",
+      "author": {
+        "Monsta3D": "All"
+      },
+      "source": "https://polyhaven.com/a/exterior_aircon_unit",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/exterior_aircon_unit/exterior_aircon_unit_1k.gltf",
+      "source_md5": "10beccfb1bf0c973a0729be8970532a9",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/exterior_aircon_unit.glb",
+          "bytes": 433212,
+          "sha256": "129a4ef1ea39128ed832e4fc8ff5589a6e8f578e4c31766b18d2b50dc07aff69"
+        }
+      ]
+    },
+    {
+      "name": "medical_box",
+      "author": {
+        "Ulan Cabanilla": "All"
+      },
+      "source": "https://polyhaven.com/a/medical_box",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/medical_box/medical_box_1k.gltf",
+      "source_md5": "8ffb8e133bdddb8d7647f3349ffe296f",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/medical_box.glb",
+          "bytes": 112472,
+          "sha256": "4e5aca358dacfd25be6dd7ac7c72adaf5f12dadb8804d0356937dfb4bad64276"
+        }
+      ]
+    },
+    {
+      "name": "compost_bags",
+      "author": {
+        "James Ray Cock": "All"
+      },
+      "source": "https://polyhaven.com/a/compost_bags",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/compost_bags/compost_bags_1k.gltf",
+      "source_md5": "32b3b0381bc8165d4480034dcdbf96c4",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/compost_bags.glb",
+          "bytes": 135400,
+          "sha256": "3d1447cd10329c7f7662a850f91a9f060f54ba38b7a53e694102328ec0d102d8"
+        }
+      ]
+    },
+    {
+      "name": "metal_jerrycan",
+      "author": {
+        "Sean Buckley": "All"
+      },
+      "source": "https://polyhaven.com/a/metal_jerrycan",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/metal_jerrycan/metal_jerrycan_1k.gltf",
+      "source_md5": "bd328cec77ebf1c6889abba620abc4b6",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/metal_jerrycan.glb",
+          "bytes": 180764,
+          "sha256": "656f1315e83562ea4e6f56e809789b57bf9cb11fed6a00e55532870e76e314ea"
+        }
+      ]
+    },
+    {
+      "name": "modular_wooden_pier",
+      "author": {
+        "Rico Cilliers": "All"
+      },
+      "source": "https://polyhaven.com/a/modular_wooden_pier",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_wooden_pier/modular_wooden_pier_1k.gltf",
+      "source_md5": "5a5c75c7711b8804c680970a60bd382f",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/modular_wooden_pier.glb",
+          "bytes": 555112,
+          "sha256": "9b07713a164272269a1ef21f1c78eb157e105a9416a954ece1b9cd5715b9ae84"
+        }
+      ]
+    },
+    {
+      "name": "garden_gnome",
+      "author": {
+        "Bhargav Kubal": "All"
+      },
+      "source": "https://polyhaven.com/a/garden_gnome",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/garden_gnome/garden_gnome_1k.gltf",
+      "source_md5": "b8eaf51c5f3d218be0c096d2759b0d2f",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/garden_gnome.glb",
+          "bytes": 183480,
+          "sha256": "28f05e546cfd5275633c61138c28e3be4d2f16cd58f4e396cc0e99b1c7ed7d09"
+        }
+      ]
+    },
+    {
+      "name": "television_02",
+      "author": {
+        "Benny Weimer": "All"
+      },
+      "source": "https://polyhaven.com/a/television_02",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/television_02/television_02_1k.gltf",
+      "source_md5": "7fac593c38eda87404e5fd77a0da6979",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/television_02.glb",
+          "bytes": 64140,
+          "sha256": "0d775c05830b403a424e2e41b8ca2544a5e4a46315b322fa4d5f87bd1d464ecd"
+        }
+      ]
+    },
+    {
+      "name": "modular_street_seating",
+      "author": {
+        "Stuart Attenborrow": "All"
+      },
+      "source": "https://polyhaven.com/a/modular_street_seating",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modular_street_seating/modular_street_seating_1k.gltf",
+      "source_md5": "350ccab60ac6ed46009c6bd578cf212f",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/modular_street_seating.glb",
+          "bytes": 431572,
+          "sha256": "5c38b8cdb3fcaac3b05fda4ef62eb8539078dfd4d81d27d22fc893cac8df5656"
+        }
+      ]
+    },
+    {
+      "name": "planter_pot_clay",
+      "author": {
+        "Amal Kumar": "All"
+      },
+      "source": "https://polyhaven.com/a/planter_pot_clay",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/planter_pot_clay/planter_pot_clay_1k.gltf",
+      "source_md5": "1c78fcfd6144747c97e2b822a6229c0d",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/planter_pot_clay.glb",
+          "bytes": 69764,
+          "sha256": "13ecbcd0055ceab15ac946684188d5ee97f0c3be4aa4a21b5850269d293954fe"
+        }
+      ]
+    },
+    {
+      "name": "shrub_04",
+      "author": {
+        "Rico Cilliers": "All"
+      },
+      "source": "https://polyhaven.com/a/shrub_04",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/shrub_04/shrub_04_1k.gltf",
+      "source_md5": "eba22f7e018dd3d9ed951150c2092f17",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/shrub_04.glb",
+          "bytes": 107392,
+          "sha256": "82e6e5cf6feff723f3c661ee19666d81ac97ddd6fbc860f4c61f7b2bc03cdf39"
+        }
+      ]
+    },
+    {
+      "name": "modern_wooden_cabinet",
+      "author": {
+        "Patrik Pangerl": "All"
+      },
+      "source": "https://polyhaven.com/a/modern_wooden_cabinet",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/modern_wooden_cabinet/modern_wooden_cabinet_1k.gltf",
+      "source_md5": "623406579e948eb75ff52ec1498085c8",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/modern_wooden_cabinet.glb",
+          "bytes": 284492,
+          "sha256": "228893dbc5814bddb832292e3933277852c1f04f90888801d91b95f5ada9b69f"
+        }
+      ]
+    },
+    {
+      "name": "rock_moss_set_01",
+      "author": {
+        "Kless Gyzen": "All"
+      },
+      "source": "https://polyhaven.com/a/rock_moss_set_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/rock_moss_set_01/rock_moss_set_01_1k.gltf",
+      "source_md5": "75113cc1c21806cca5d8badad4737af7",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/rock_moss_set_01.glb",
+          "bytes": 94712,
+          "sha256": "0c45ae3ba8b43922a099b9ae3bc80214978abbaf92192f55594e47e05ea77658"
+        }
+      ]
+    },
+    {
+      "name": "wheelchair_01",
+      "author": {
+        "Garreth Dean": "All"
+      },
+      "source": "https://polyhaven.com/a/wheelchair_01",
+      "download": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wheelchair_01/wheelchair_01_1k.gltf",
+      "source_md5": "53901a369849ad929d030279a3d1f719",
+      "license": "CC0-1.0",
+      "modifications": "Verified Poly Haven glTF and included source file MD5s; selected relevant variant(s), optimized geometry and 512px WebP textures, converted to local meshopt GLB.",
+      "files": [
+        {
+          "local": "assets/environment/wheelchair_01.glb",
+          "bytes": 243012,
+          "sha256": "e7a2da40fb9cb8c770fbea31cb96d4ad22798d7182ff4e76abf3146832b67a7e"
+        }
+      ]
+    },
+    {
+      "name": "house-with-garage",
+      "author": "Mint library (AI-generated)",
+      "source": "https://mint.gg/free-3d-models/house-with-garage",
+      "download": "https://mint.gg/free-3d-models/download/house-with-garage.glb",
+      "license": "CC0-1.0",
+      "sha256_source": "d2e82092a2c4db0d73c634e96f29ad767361d4b2dc3494a20a795a9e47f90041",
+      "modifications": "Optimized textured exterior shell; background-only, not an accessible interior.",
+      "files": [
+        {
+          "local": "assets/environment/house-with-garage.glb",
+          "bytes": 299244,
+          "sha256": "0dc084d5a700e3a1c7e76a1e3dfc96359ada774810d1f0426f78279f78c4e499"
+        }
+      ]
+    },
+    {
+      "name": "blue-suburban-house",
+      "author": "Mint library (AI-generated)",
+      "source": "https://mint.gg/free-3d-models/blue-suburban-house",
+      "download": "https://mint.gg/free-3d-models/download/blue-suburban-house.glb",
+      "license": "CC0-1.0",
+      "sha256_source": "158b575f6618e33a39ce89783b8d7b0079c070f709c45bfae5c8fe918a0aec11",
+      "modifications": "Optimized textured exterior shell; background-only, not an accessible interior.",
+      "files": [
+        {
+          "local": "assets/environment/blue-suburban-house.glb",
+          "bytes": 376440,
+          "sha256": "d57a9f2935ab47e7d15faddfe2362c5d40e194818165232b8f51e35851d0a539"
+        }
+      ]
+    },
+    {
+      "name": "craftsman-bungalow-house",
+      "author": "Mint library (AI-generated)",
+      "source": "https://mint.gg/free-3d-models/craftsman-bungalow-house",
+      "download": "https://mint.gg/free-3d-models/download/craftsman-bungalow-house.glb",
+      "license": "CC0-1.0",
+      "sha256_source": "f3b142938c8bf9f088772a1a3e0a11215d5b2ffc98b63270aa445ac75697c94c",
+      "modifications": "Optimized textured exterior shell; background-only, not an accessible interior.",
+      "files": [
+        {
+          "local": "assets/environment/craftsman-bungalow-house.glb",
+          "bytes": 340636,
+          "sha256": "e931cf5e184cc737818a122ac039a56973215ce37da7aff0b8f85d6e1d403d5f"
+        }
+      ]
+    },
+    {
+      "name": "ranch-style-house",
+      "author": "Mint library (AI-generated)",
+      "source": "https://mint.gg/free-3d-models/ranch-style-house",
+      "download": "https://mint.gg/free-3d-models/download/ranch-style-house.glb",
+      "license": "CC0-1.0",
+      "sha256_source": "6e7c80924a8f39846b20424bc7a465f8573c9ab098d6dc7bde6b5db80bf55746",
+      "modifications": "Optimized textured exterior shell; background-only, not an accessible interior.",
+      "files": [
+        {
+          "local": "assets/environment/ranch-style-house.glb",
+          "bytes": 253308,
+          "sha256": "044f855ec752046f88b6a03e73242277a0e8780a5f5f1d7bbe3527d0c9add227"
+        }
+      ]
+    },
+    {
+      "name": "Leafy Grass PBR textures",
+      "source": "https://polyhaven.com/a/leafy_grass",
+      "author": "Charlotte Baglioni",
+      "license": "CC0-1.0",
+      "download": [
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_diff_1k.jpg",
+        "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leafy_grass/leafy_grass_nor_gl_1k.jpg"
+      ],
+      "source_md5": [
+        "0dbc071e91d6905edfcfbe8eb785a1ab",
+        "8279e096e204ea326d57a318869f99df"
+      ],
+      "files": [
+        {
+          "local": "assets/textures/leafy_grass_diff_1k.jpg",
+          "bytes": 1195394,
+          "sha256": "cfa40bc9d9417d1852db8753a8d5917f110c40101179f63543c382e39bc05e4a"
+        },
+        {
+          "local": "assets/textures/leafy_grass_nor_gl_1k.jpg",
+          "bytes": 1466049,
+          "sha256": "832328216adc0a7e1f70a31d5ee48c9ab7f2152d83816122736cf42ac4b2ebd6"
+        }
+      ]
     }
   ],
-  "runtime": "Local relative paths only. Three.js MIT, Rapier Apache 2.0, meshoptimizer MIT bundled in engine.js. No asset hotlinks."
+  "runtime": "All models, engine, textures and animations use local relative paths. None depend on asset-provider hotlinks. Reviewed scene assets, player rig and collision shapes are separate.",
+  "review_catalog": "assets/catalog.json \u2014 116 unique environment/display models"
 }

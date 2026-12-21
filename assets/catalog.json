@@ -1,0 +1,847 @@
+[
+  {
+    "id": "Brick_Plain_3",
+    "category": "Buildings",
+    "label": "Brick Plain 3",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "existing": true,
+    "code": "A001"
+  },
+  {
+    "id": "Brick_Window_CurvedDouble",
+    "category": "Buildings",
+    "label": "Brick Window Curveddouble",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "existing": true,
+    "code": "A002"
+  },
+  {
+    "id": "Building_Brownstone",
+    "category": "Buildings",
+    "label": "Building Brownstone",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "existing": true,
+    "code": "A003"
+  },
+  {
+    "id": "Building_Large_2",
+    "category": "Buildings",
+    "label": "Building Large 2",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "existing": true,
+    "code": "A004"
+  },
+  {
+    "id": "Building_Medium_2_001",
+    "category": "Buildings",
+    "label": "Building Medium 2 001",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "existing": true,
+    "code": "A005"
+  },
+  {
+    "id": "Building_Midrise",
+    "category": "Buildings",
+    "label": "Building Midrise",
+    "source": "https://polyhaven.com/a/modular_urban_apartments_facade",
+    "existing": true,
+    "code": "A006"
+  },
+  {
+    "id": "Building_Small_1",
+    "category": "Buildings",
+    "label": "Building Small 1",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "existing": true,
+    "code": "A007"
+  },
+  {
+    "id": "Building_Works",
+    "category": "Buildings",
+    "label": "Building Works",
+    "source": "https://polyhaven.com/a/modular_factory_facade",
+    "existing": true,
+    "code": "A008"
+  },
+  {
+    "id": "Cornice_Brick_Center",
+    "category": "Buildings",
+    "label": "Cornice Brick Center",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "existing": true,
+    "code": "A009"
+  },
+  {
+    "id": "Door_1",
+    "category": "Buildings",
+    "label": "Door 1",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "code": "A010"
+  },
+  {
+    "id": "Door_2",
+    "category": "Buildings",
+    "label": "Door 2",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "code": "A011"
+  },
+  {
+    "id": "Door_3",
+    "category": "Buildings",
+    "label": "Door 3",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "code": "A012"
+  },
+  {
+    "id": "DoorFrame_Wooden",
+    "category": "Buildings",
+    "label": "DoorFrame Wooden",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "code": "A013"
+  },
+  {
+    "id": "Metal_FullWindow",
+    "category": "Buildings",
+    "label": "Metal Fullwindow",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "existing": true,
+    "code": "A014"
+  },
+  {
+    "id": "Roof_4x4",
+    "category": "Buildings",
+    "label": "Roof 4X4",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "existing": true,
+    "code": "A015"
+  },
+  {
+    "id": "Roof_Slate_Center",
+    "category": "Buildings",
+    "label": "Roof Slate Center",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "code": "A016"
+  },
+  {
+    "id": "Trim_FirstFloor_Window_001",
+    "category": "Buildings",
+    "label": "Trim Firstfloor Window 001",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "existing": true,
+    "code": "A017"
+  },
+  {
+    "id": "medical_box",
+    "category": "Gameplay",
+    "label": "Medical Box",
+    "source": "https://polyhaven.com/a/medical_box",
+    "code": "A018"
+  },
+  {
+    "id": "service_pistol",
+    "category": "Gameplay",
+    "label": "Service Pistol",
+    "source": "https://polyhaven.com/a/service_pistol",
+    "code": "A019"
+  },
+  {
+    "id": "wheelchair_01",
+    "category": "Gameplay",
+    "label": "Wheelchair 01",
+    "source": "https://polyhaven.com/a/wheelchair_01",
+    "code": "A020"
+  },
+  {
+    "id": "fire_alarm",
+    "category": "Garage",
+    "label": "Fire Alarm",
+    "source": "https://polyhaven.com/a/fire_alarm",
+    "code": "A021"
+  },
+  {
+    "id": "industrial_storage_cart",
+    "category": "Garage",
+    "label": "Industrial Storage Cart",
+    "source": "https://polyhaven.com/a/industrial_storage_cart",
+    "code": "A022"
+  },
+  {
+    "id": "korean_fire_extinguisher_01",
+    "category": "Garage",
+    "label": "Korean Fire Extinguisher 01",
+    "source": "https://polyhaven.com/a/korean_fire_extinguisher_01",
+    "code": "A023"
+  },
+  {
+    "id": "metal_jerrycan",
+    "category": "Garage",
+    "label": "Metal Jerrycan",
+    "source": "https://polyhaven.com/a/metal_jerrycan",
+    "code": "A024"
+  },
+  {
+    "id": "metal_tool_chest",
+    "category": "Garage",
+    "label": "Metal Tool Chest",
+    "source": "https://polyhaven.com/a/metal_tool_chest",
+    "code": "A025"
+  },
+  {
+    "id": "metal_toolbox",
+    "category": "Garage",
+    "label": "Metal Toolbox",
+    "source": "https://polyhaven.com/a/metal_toolbox",
+    "code": "A026"
+  },
+  {
+    "id": "old_tyre",
+    "category": "Garage",
+    "label": "Old Tyre",
+    "source": "https://polyhaven.com/a/old_tyre",
+    "code": "A027"
+  },
+  {
+    "id": "portable_generator",
+    "category": "Garage",
+    "label": "Portable Generator",
+    "source": "https://polyhaven.com/a/portable_generator",
+    "code": "A028"
+  },
+  {
+    "id": "portable_welding_cart",
+    "category": "Garage",
+    "label": "Portable Welding Cart",
+    "source": "https://polyhaven.com/a/portable_welding_cart",
+    "code": "A029"
+  },
+  {
+    "id": "rollershutter_door",
+    "category": "Garage",
+    "label": "Rollershutter Door",
+    "source": "https://polyhaven.com/a/rollershutter_door",
+    "code": "A030"
+  },
+  {
+    "id": "steel_frame_shelves_01",
+    "category": "Garage",
+    "label": "Steel Frame Shelves 01",
+    "source": "https://polyhaven.com/a/steel_frame_shelves_01",
+    "code": "A031"
+  },
+  {
+    "id": "tire_pump",
+    "category": "Garage",
+    "label": "Tire Pump",
+    "source": "https://polyhaven.com/a/tire_pump",
+    "code": "A032"
+  },
+  {
+    "id": "tool_cart",
+    "category": "Garage",
+    "label": "Tool Cart",
+    "source": "https://polyhaven.com/a/tool_cart",
+    "code": "A033"
+  },
+  {
+    "id": "wooden_crate_01",
+    "category": "Garage",
+    "label": "Wooden Crate 01",
+    "source": "https://polyhaven.com/a/wooden_crate_01",
+    "existing": true,
+    "code": "A034"
+  },
+  {
+    "id": "wooden_ladder",
+    "category": "Garage",
+    "label": "Wooden Ladder",
+    "source": "https://polyhaven.com/a/wooden_ladder",
+    "code": "A035"
+  },
+  {
+    "id": "boulder_01",
+    "category": "Garden",
+    "label": "Boulder 01",
+    "source": "https://polyhaven.com/a/boulder_01",
+    "code": "A036"
+  },
+  {
+    "id": "compost_bags",
+    "category": "Garden",
+    "label": "Compost Bags",
+    "source": "https://polyhaven.com/a/compost_bags",
+    "code": "A037"
+  },
+  {
+    "id": "fern_02",
+    "category": "Garden",
+    "label": "Fern 02",
+    "source": "https://polyhaven.com/a/fern_02",
+    "code": "A038"
+  },
+  {
+    "id": "garden_gnome",
+    "category": "Garden",
+    "label": "Garden Gnome",
+    "source": "https://polyhaven.com/a/garden_gnome",
+    "code": "A039"
+  },
+  {
+    "id": "garden_hose_wall_mounted_01",
+    "category": "Garden",
+    "label": "Garden Hose Wall Mounted 01",
+    "source": "https://polyhaven.com/a/garden_hose_wall_mounted_01",
+    "code": "A040"
+  },
+  {
+    "id": "garden_sprinkler_01",
+    "category": "Garden",
+    "label": "Garden Sprinkler 01",
+    "source": "https://polyhaven.com/a/garden_sprinkler_01",
+    "code": "A041"
+  },
+  {
+    "id": "outdoor_table_chair_set_01",
+    "category": "Garden",
+    "label": "Outdoor Table Chair Set 01",
+    "source": "https://polyhaven.com/a/outdoor_table_chair_set_01",
+    "existing": true,
+    "code": "A042"
+  },
+  {
+    "id": "pachira_aquatica_01",
+    "category": "Garden",
+    "label": "Pachira Aquatica 01",
+    "source": "https://polyhaven.com/a/pachira_aquatica_01",
+    "code": "A043"
+  },
+  {
+    "id": "painted_wooden_bench",
+    "category": "Garden",
+    "label": "Painted Wooden Bench",
+    "source": "https://polyhaven.com/a/painted_wooden_bench",
+    "existing": true,
+    "code": "A044"
+  },
+  {
+    "id": "planter_box_01",
+    "category": "Garden",
+    "label": "Planter Box 01",
+    "source": "https://polyhaven.com/a/planter_box_01",
+    "code": "A045"
+  },
+  {
+    "id": "planter_box_02",
+    "category": "Garden",
+    "label": "Planter Box 02",
+    "source": "https://polyhaven.com/a/planter_box_02",
+    "code": "A046"
+  },
+  {
+    "id": "planter_box_03",
+    "category": "Garden",
+    "label": "Planter Box 03",
+    "source": "https://polyhaven.com/a/planter_box_03",
+    "code": "A047"
+  },
+  {
+    "id": "planter_pot_clay",
+    "category": "Garden",
+    "label": "Planter Pot Clay",
+    "source": "https://polyhaven.com/a/planter_pot_clay",
+    "code": "A048"
+  },
+  {
+    "id": "plastic_monobloc_chair_01",
+    "category": "Garden",
+    "label": "Plastic Monobloc Chair 01",
+    "source": "https://polyhaven.com/a/plastic_monobloc_chair_01",
+    "code": "A049"
+  },
+  {
+    "id": "potted_plant_01",
+    "category": "Garden",
+    "label": "Potted Plant 01",
+    "source": "https://polyhaven.com/a/potted_plant_01",
+    "code": "A050"
+  },
+  {
+    "id": "potted_plant_02",
+    "category": "Garden",
+    "label": "Potted Plant 02",
+    "source": "https://polyhaven.com/a/potted_plant_02",
+    "code": "A051"
+  },
+  {
+    "id": "potted_plant_04",
+    "category": "Garden",
+    "label": "Potted Plant 04",
+    "source": "https://polyhaven.com/a/potted_plant_04",
+    "code": "A052"
+  },
+  {
+    "id": "rock_moss_set_01",
+    "category": "Garden",
+    "label": "Rock Moss Set 01",
+    "source": "https://polyhaven.com/a/rock_moss_set_01",
+    "code": "A053"
+  },
+  {
+    "id": "shrub_01",
+    "category": "Garden",
+    "label": "Shrub 01",
+    "source": "https://polyhaven.com/a/shrub_01",
+    "code": "A054"
+  },
+  {
+    "id": "shrub_02",
+    "category": "Garden",
+    "label": "Shrub 02",
+    "source": "https://polyhaven.com/a/shrub_02",
+    "code": "A055"
+  },
+  {
+    "id": "shrub_03",
+    "category": "Garden",
+    "label": "Shrub 03",
+    "source": "https://polyhaven.com/a/shrub_03",
+    "code": "A056"
+  },
+  {
+    "id": "shrub_04",
+    "category": "Garden",
+    "label": "Shrub 04",
+    "source": "https://polyhaven.com/a/shrub_04",
+    "code": "A057"
+  },
+  {
+    "id": "stone_fire_pit",
+    "category": "Garden",
+    "label": "Stone Fire Pit",
+    "source": "https://polyhaven.com/a/stone_fire_pit",
+    "code": "A058"
+  },
+  {
+    "id": "tree_small_02",
+    "category": "Garden",
+    "label": "Tree Small 02",
+    "source": "https://polyhaven.com/a/tree_small_02",
+    "existing": true,
+    "code": "A059"
+  },
+  {
+    "id": "tree_stump_01",
+    "category": "Garden",
+    "label": "Tree Stump 01",
+    "source": "https://polyhaven.com/a/tree_stump_01",
+    "code": "A060"
+  },
+  {
+    "id": "watering_can_metal_01",
+    "category": "Garden",
+    "label": "Watering Can Metal 01",
+    "source": "https://polyhaven.com/a/watering_can_metal_01",
+    "code": "A061"
+  },
+  {
+    "id": "wooden_picnic_table",
+    "category": "Garden",
+    "label": "Wooden Picnic Table",
+    "source": "https://polyhaven.com/a/wooden_picnic_table",
+    "code": "A062"
+  },
+  {
+    "id": "ceiling_fan",
+    "category": "Home",
+    "label": "Ceiling Fan",
+    "source": "https://polyhaven.com/a/ceiling_fan",
+    "code": "A063"
+  },
+  {
+    "id": "dining_chair_02",
+    "category": "Home",
+    "label": "Dining Chair 02",
+    "source": "https://polyhaven.com/a/dining_chair_02",
+    "code": "A064"
+  },
+  {
+    "id": "dining_table",
+    "category": "Home",
+    "label": "Dining Table",
+    "source": "https://polyhaven.com/a/dining_table",
+    "code": "A065"
+  },
+  {
+    "id": "drawer_cabinet",
+    "category": "Home",
+    "label": "Drawer Cabinet",
+    "source": "https://polyhaven.com/a/drawer_cabinet",
+    "code": "A066"
+  },
+  {
+    "id": "electric_stove",
+    "category": "Home",
+    "label": "Electric Stove",
+    "source": "https://polyhaven.com/a/electric_stove",
+    "code": "A067"
+  },
+  {
+    "id": "metal_office_desk",
+    "category": "Home",
+    "label": "Metal Office Desk",
+    "source": "https://polyhaven.com/a/metal_office_desk",
+    "existing": true,
+    "code": "A068"
+  },
+  {
+    "id": "modern_arm_chair_01",
+    "category": "Home",
+    "label": "Modern Arm Chair 01",
+    "source": "https://polyhaven.com/a/modern_arm_chair_01",
+    "code": "A069"
+  },
+  {
+    "id": "modern_ceiling_lamp_01",
+    "category": "Home",
+    "label": "Modern Ceiling Lamp 01",
+    "source": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+    "code": "A070"
+  },
+  {
+    "id": "modern_coffee_table_01",
+    "category": "Home",
+    "label": "Modern Coffee Table 01",
+    "source": "https://polyhaven.com/a/modern_coffee_table_01",
+    "code": "A071"
+  },
+  {
+    "id": "modern_wooden_cabinet",
+    "category": "Home",
+    "label": "Modern Wooden Cabinet",
+    "source": "https://polyhaven.com/a/modern_wooden_cabinet",
+    "code": "A072"
+  },
+  {
+    "id": "old_bed_frame",
+    "category": "Home",
+    "label": "Old Bed Frame",
+    "source": "https://polyhaven.com/a/old_bed_frame",
+    "code": "A073"
+  },
+  {
+    "id": "sofa_02",
+    "category": "Home",
+    "label": "Sofa 02",
+    "source": "https://polyhaven.com/a/sofa_02",
+    "code": "A074"
+  },
+  {
+    "id": "television_02",
+    "category": "Home",
+    "label": "Television 02",
+    "source": "https://polyhaven.com/a/television_02",
+    "code": "A075"
+  },
+  {
+    "id": "vintage_microwave",
+    "category": "Home",
+    "label": "Vintage Microwave",
+    "source": "https://polyhaven.com/a/vintage_microwave",
+    "code": "A076"
+  },
+  {
+    "id": "wall_clock",
+    "category": "Home",
+    "label": "Wall Clock",
+    "source": "https://polyhaven.com/a/wall_clock",
+    "code": "A077"
+  },
+  {
+    "id": "wooden_bookshelf_worn",
+    "category": "Home",
+    "label": "Wooden Bookshelf Worn",
+    "source": "https://polyhaven.com/a/wooden_bookshelf_worn",
+    "code": "A078"
+  },
+  {
+    "id": "blue-suburban-house",
+    "category": "Houses",
+    "label": "Blue Suburban House",
+    "source": "https://mint.gg/free-3d-models/blue-suburban-house",
+    "code": "A079"
+  },
+  {
+    "id": "craftsman-bungalow-house",
+    "category": "Houses",
+    "label": "Craftsman Bungalow House",
+    "source": "https://mint.gg/free-3d-models/craftsman-bungalow-house",
+    "code": "A080"
+  },
+  {
+    "id": "house-with-garage",
+    "category": "Houses",
+    "label": "House With Garage",
+    "source": "https://mint.gg/free-3d-models/house-with-garage",
+    "code": "A081"
+  },
+  {
+    "id": "ranch-style-house",
+    "category": "Houses",
+    "label": "Ranch Style House",
+    "source": "https://mint.gg/free-3d-models/ranch-style-house",
+    "code": "A082"
+  },
+  {
+    "id": "concrete_road_barrier",
+    "category": "Street",
+    "label": "Concrete Road Barrier",
+    "source": "https://polyhaven.com/a/concrete_road_barrier",
+    "code": "A083"
+  },
+  {
+    "id": "concrete_road_barrier_02",
+    "category": "Street",
+    "label": "Concrete Road Barrier 02",
+    "source": "https://polyhaven.com/a/concrete_road_barrier_02",
+    "code": "A084"
+  },
+  {
+    "id": "covered_car",
+    "category": "Street",
+    "label": "Covered Car",
+    "source": "https://polyhaven.com/a/covered_car",
+    "existing": true,
+    "code": "A085"
+  },
+  {
+    "id": "exterior_aircon_unit",
+    "category": "Street",
+    "label": "Exterior Aircon Unit",
+    "source": "https://polyhaven.com/a/exterior_aircon_unit",
+    "code": "A086"
+  },
+  {
+    "id": "fire_hydrant",
+    "category": "Street",
+    "label": "Fire Hydrant",
+    "source": "https://polyhaven.com/a/fire_hydrant",
+    "existing": true,
+    "code": "A087"
+  },
+  {
+    "id": "flood_lights",
+    "category": "Street",
+    "label": "Flood Lights",
+    "source": "https://polyhaven.com/a/flood_lights",
+    "code": "A088"
+  },
+  {
+    "id": "hand_truck",
+    "category": "Street",
+    "label": "Hand Truck",
+    "source": "https://polyhaven.com/a/hand_truck",
+    "code": "A089"
+  },
+  {
+    "id": "korean_public_payphone_01",
+    "category": "Street",
+    "label": "Korean Public Payphone 01",
+    "source": "https://polyhaven.com/a/korean_public_payphone_01",
+    "code": "A090"
+  },
+  {
+    "id": "metal_trash_can",
+    "category": "Street",
+    "label": "Metal Trash Can",
+    "source": "https://polyhaven.com/a/metal_trash_can",
+    "existing": true,
+    "code": "A091"
+  },
+  {
+    "id": "modular_chainlink_fence",
+    "category": "Street",
+    "label": "Modular Chainlink Fence",
+    "source": "https://polyhaven.com/a/modular_chainlink_fence",
+    "existing": true,
+    "code": "A092"
+  },
+  {
+    "id": "modular_electricity_poles",
+    "category": "Street",
+    "label": "Modular Electricity Poles",
+    "source": "https://polyhaven.com/a/modular_electricity_poles",
+    "code": "A093"
+  },
+  {
+    "id": "modular_fire_escape",
+    "category": "Street",
+    "label": "Modular Fire Escape",
+    "source": "https://polyhaven.com/a/modular_fire_escape",
+    "code": "A094"
+  },
+  {
+    "id": "modular_street_seating",
+    "category": "Street",
+    "label": "Modular Street Seating",
+    "source": "https://polyhaven.com/a/modular_street_seating",
+    "code": "A095"
+  },
+  {
+    "id": "modular_wooden_pier",
+    "category": "Street",
+    "label": "Modular Wooden Pier",
+    "source": "https://polyhaven.com/a/modular_wooden_pier",
+    "code": "A096"
+  },
+  {
+    "id": "power_box_01",
+    "category": "Street",
+    "label": "Power Box 01",
+    "source": "https://polyhaven.com/a/power_box_01",
+    "code": "A097"
+  },
+  {
+    "id": "Prop_ACUnit",
+    "category": "Street",
+    "label": "Prop Acunit",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "existing": true,
+    "code": "A098"
+  },
+  {
+    "id": "Prop_Bollard",
+    "category": "Street",
+    "label": "Prop Bollard",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "existing": true,
+    "code": "A099"
+  },
+  {
+    "id": "Prop_Drain",
+    "category": "Street",
+    "label": "Prop Drain",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "existing": true,
+    "code": "A100"
+  },
+  {
+    "id": "Prop_ManholeCover",
+    "category": "Street",
+    "label": "Prop Manholecover",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "existing": true,
+    "code": "A101"
+  },
+  {
+    "id": "Prop_Planter_Single",
+    "category": "Street",
+    "label": "Prop Planter Single",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "existing": true,
+    "code": "A102"
+  },
+  {
+    "id": "security_camera_01",
+    "category": "Street",
+    "label": "Security Camera 01",
+    "source": "https://polyhaven.com/a/security_camera_01",
+    "code": "A103"
+  },
+  {
+    "id": "security_light",
+    "category": "Street",
+    "label": "Security Light",
+    "source": "https://polyhaven.com/a/security_light",
+    "code": "A104"
+  },
+  {
+    "id": "Sidewalk_Straight_3m",
+    "category": "Street",
+    "label": "Sidewalk Straight 3M",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "existing": true,
+    "code": "A105"
+  },
+  {
+    "id": "Street_2Lane",
+    "category": "Street",
+    "label": "Street 2Lane",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "existing": true,
+    "code": "A106"
+  },
+  {
+    "id": "Street_4Lane",
+    "category": "Street",
+    "label": "Street 4Lane",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "existing": true,
+    "code": "A107"
+  },
+  {
+    "id": "Street_4WayIntersection",
+    "category": "Street",
+    "label": "Street 4Wayintersection",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "existing": true,
+    "code": "A108"
+  },
+  {
+    "id": "Street_Asphalt_6x6",
+    "category": "Street",
+    "label": "Street Asphalt 6X6",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "existing": true,
+    "code": "A109"
+  },
+  {
+    "id": "street_lamp_01",
+    "category": "Street",
+    "label": "Street Lamp 01",
+    "source": "https://polyhaven.com/a/street_lamp_01",
+    "existing": true,
+    "code": "A110"
+  },
+  {
+    "id": "street_lamp_02",
+    "category": "Street",
+    "label": "Street Lamp 02",
+    "source": "https://polyhaven.com/a/street_lamp_02",
+    "code": "A111"
+  },
+  {
+    "id": "Street_TIntersection",
+    "category": "Street",
+    "label": "Street Tintersection",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+    "existing": true,
+    "code": "A112"
+  },
+  {
+    "id": "trashbag",
+    "category": "Street",
+    "label": "Trashbag",
+    "source": "https://polyhaven.com/a/trashbag",
+    "code": "A113"
+  },
+  {
+    "id": "utility_box_01",
+    "category": "Street",
+    "label": "Utility Box 01",
+    "source": "https://polyhaven.com/a/utility_box_01",
+    "code": "A114"
+  },
+  {
+    "id": "utility_box_02",
+    "category": "Street",
+    "label": "Utility Box 02",
+    "source": "https://polyhaven.com/a/utility_box_02",
+    "code": "A115"
+  },
+  {
+    "id": "water_manhole_cover",
+    "category": "Street",
+    "label": "Water Manhole Cover",
+    "source": "https://polyhaven.com/a/water_manhole_cover",
+    "code": "A116"
+  }
+]
