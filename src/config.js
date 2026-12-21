@@ -1,3 +1,4 @@
+import {roadRoute,onRoad,regionAt} from './roads.js?v=4';
 export const GRID=Array.from({length:12},(_,i)=>-363+i*66),BOUND=380,ROAD=18,STEP=66,START={x:-33,z:130,yaw:Math.PI};
 export const point=(x,z)=>({x,z});
 export const cars=[
@@ -31,20 +32,11 @@ export const dist=(a,b)=>Math.hypot(a.x-b.x,a.z-b.z);
 export const angle=(a,b)=>Math.atan2(b.x-a.x,b.z-a.z);
 export const wrap=a=>Math.atan2(Math.sin(a),Math.cos(a));
 export const nearGrid=n=>GRID.reduce((best,x)=>Math.abs(n-x)<Math.abs(n-best)?x:best,GRID[0]);
-export const routeTo=(from,to)=>{
- const x=nearGrid(from.x), z=nearGrid(from.z), tx=nearGrid(to.x), tz=nearGrid(to.z),p=point,origin=p(from.x,from.z),end=p(to.x,to.z);
- const onX=Math.abs(from.x-x)<10,onZ=Math.abs(from.z-z)<10;
- if((onX&&x===tx&&Math.abs(to.x-tx)<10)||(onZ&&z===tz&&Math.abs(to.z-tz)<10))return [origin,end];
- const candidates=[];
- // Choose the shortest Manhattan route from either nearby street. No detour to a junction behind us.
- if(onX||!onZ)candidates.push([origin,p(x,from.z),p(x,tz),p(tx,tz),end]);
- if(onZ||!onX)candidates.push([origin,p(from.x,z),p(tx,z),p(tx,tz),end]);
- const len=a=>a.slice(1).reduce((n,v,i)=>n+dist(a[i],v),0);
- return candidates.sort((a,b)=>len(a)-len(b))[0].filter((q,i,a)=>i===0||dist(q,a[i-1])>.3);
-};
-export const isRoad=p=>Math.min(...GRID.map(v=>Math.min(Math.abs(p.x-v),Math.abs(p.z-v))))<9.1;
+export const routeTo=roadRoute;
+export const isRoad=onRoad;
 
 export function districtAt(p){const {x,z}=p;
+ const region=regionAt(p);if(region)return region.name;
  if(z>190&&x>65)return 'HARBOR WORKS';
  if(z>190&&x<=65)return 'RIVERSIDE';
  if(x<-190&&z<65)return 'OLD QUARTER';
@@ -58,5 +50,5 @@ export function districtAt(p){const {x,z}=p;
 export const DISTRICTS=[{name:'OLD QUARTER',x:-265,z:-30,color:'#896756'},{name:'WESTFIELD',x:-275,z:195,color:'#727d65'},{name:'NORTH HEIGHTS',x:-75,z:-285,color:'#537582'},{name:'GARDEN DISTRICT',x:230,z:-295,color:'#658366'},{name:'EAST MARKET',x:285,z:10,color:'#957d55'},{name:'MIDTOWN',x:125,z:15,color:'#647680'},{name:'CIVIC CENTER',x:-35,z:60,color:'#627c86'},{name:'RIVERSIDE',x:-60,z:280,color:'#617877'},{name:'HARBOR WORKS',x:275,z:260,color:'#8d7572'}];
 
 // Sculpted park terrain; road grid and building foundations stay level.
-export const LANDSCAPES=[{x:198,z:-264,kind:'lake'},{x:264,z:-264,kind:'hill'},{x:-264,z:264,kind:'hill'}];
+export const LANDSCAPES=[{x:198,z:-264,kind:'lake'},{x:0,z:264,kind:'hill'},{x:-132,z:264,kind:'hill'}];
 export function terrainHeight(x,z){let h=0;for(const q of LANDSCAPES){const dx=x-q.x,dz=z-q.z;if(Math.abs(dx)>=23.9||Math.abs(dz)>=23.9)continue;let edge=Math.max(0,1-Math.max(Math.abs(dx),Math.abs(dz))/23.8);edge=edge*edge*(3-2*edge);if(q.kind==='lake'){const r=Math.hypot(dx/15,dz/12);h+=edge*3.1*Math.exp(-Math.pow((r-1.18)*2.6,2));}else h+=edge*(4.6+2.3*Math.sin(dx*.13)*Math.cos(dz*.12));}return h;}

@@ -1,6 +1,6 @@
 {
   "project": "SOUTHLINE \u2014 Living City",
-  "asset_count": 114,
+  "asset_count": 135,
   "assets": [
     {
       "name": "Downtown City MegaKit \u2014 Free Standard version",
@@ -2926,8 +2926,420 @@
           "sha256": "832328216adc0a7e1f70a31d5ee48c9ab7f2152d83816122736cf42ac4b2ebd6"
         }
       ]
+    },
+    {
+      "name": "brick_wall_02",
+      "author": {
+        "Dimitrios Savva": "All"
+      },
+      "source": "https://polyhaven.com/a/brick_wall_02",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Downloaded 1k diffuse and tangent-space normal maps, optimized JPEGs; meter-scale UVs on walkable houses and roads.",
+      "files": [
+        {
+          "local": "assets/textures/v4_brick_wall_02_diff.jpg",
+          "bytes": 394130,
+          "sha256": "a1b38cfe5f970435ab7ffadffe224c5c5f0a0ff97c3141dca80fcb9d10ce8bd8",
+          "source_md5": "d4c28c3edba875937e01d635a470b5c1",
+          "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_wall_02/brick_wall_02_diff_1k.jpg"
+        },
+        {
+          "local": "assets/textures/v4_brick_wall_02_normal.jpg",
+          "bytes": 385358,
+          "sha256": "76cd94dcb2e2dfd5519be8c1921541047a1036f1107bd14721aa07b853b4a323",
+          "source_md5": "9fbe3b878365729ddd54c3510f8e6ec6",
+          "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_wall_02/brick_wall_02_nor_gl_1k.jpg"
+        }
+      ]
+    },
+    {
+      "name": "clean_asphalt",
+      "author": {
+        "Dimitrios Savva": "All"
+      },
+      "source": "https://polyhaven.com/a/clean_asphalt",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Downloaded 1k diffuse and tangent-space normal maps, optimized JPEGs; meter-scale UVs on walkable houses and roads.",
+      "files": [
+        {
+          "local": "assets/textures/v4_clean_asphalt_diff.jpg",
+          "bytes": 232168,
+          "sha256": "73e515946c27da4503af9c27c5e25fd5b4addb0adf0176cf575bfde952ba567d",
+          "source_md5": "7edccb95cbf72e63889baade8455f9e5",
+          "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clean_asphalt/clean_asphalt_diff_1k.jpg"
+        },
+        {
+          "local": "assets/textures/v4_clean_asphalt_normal.jpg",
+          "bytes": 188100,
+          "sha256": "da24125f9a90d60da80e4729a4ffdeb20788f3674f58d28e3f34c065871ca85f",
+          "source_md5": "24dadd366637a722b59c19a672cbbcf6",
+          "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clean_asphalt/clean_asphalt_nor_gl_1k.jpg"
+        }
+      ]
+    },
+    {
+      "name": "grey_roof_tiles",
+      "author": {
+        "Rob Tuytel": "All"
+      },
+      "source": "https://polyhaven.com/a/grey_roof_tiles",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Downloaded 1k diffuse and tangent-space normal maps, optimized JPEGs; meter-scale UVs on walkable houses and roads.",
+      "files": [
+        {
+          "local": "assets/textures/v4_grey_roof_tiles_diff.jpg",
+          "bytes": 306617,
+          "sha256": "d7d042996e09e7fad24c79055997f6de7f51a5e4ce82350f3b96c4dd653643ae",
+          "source_md5": "9a0d2c1ca66e79972c7c35cefa238cf7",
+          "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_tiles/grey_roof_tiles_diff_1k.jpg"
+        },
+        {
+          "local": "assets/textures/v4_grey_roof_tiles_normal.jpg",
+          "bytes": 207458,
+          "sha256": "2ae12bf695757f0fcbbcb72d392a1ffa5c39562d8bfbea38b1ee5e4944c86061",
+          "source_md5": "95003919cdb2fcb2f499594bdf0ee827",
+          "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grey_roof_tiles/grey_roof_tiles_nor_gl_1k.jpg"
+        }
+      ]
+    },
+    {
+      "name": "interior_tiles",
+      "author": {
+        "Charlotte Baglioni": "All"
+      },
+      "source": "https://polyhaven.com/a/interior_tiles",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Downloaded 1k diffuse and tangent-space normal maps, optimized JPEGs; meter-scale UVs on walkable houses and roads.",
+      "files": [
+        {
+          "local": "assets/textures/v4_interior_tiles_diff.jpg",
+          "bytes": 218960,
+          "sha256": "974627d7eb70dccfc45b64d19750aa65f18ed6c0cf61fc54416787c7364dd66c",
+          "source_md5": "94ba3714450bb6bbe6a57c9a26e8dac5",
+          "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/interior_tiles/interior_tiles_diff_1k.jpg"
+        },
+        {
+          "local": "assets/textures/v4_interior_tiles_normal.jpg",
+          "bytes": 64426,
+          "sha256": "c3cb5d8d797c58b430c1efb3cff26886a5f88b99b2a93c8639b394c573efaefa",
+          "source_md5": "5c3a384bef2bbe4222803e7b40641609",
+          "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/interior_tiles/interior_tiles_nor_gl_1k.jpg"
+        }
+      ]
+    },
+    {
+      "name": "oak_wood_planks",
+      "author": {
+        "Dimitrios Savva": "All"
+      },
+      "source": "https://polyhaven.com/a/oak_wood_planks",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Downloaded 1k diffuse and tangent-space normal maps, optimized JPEGs; meter-scale UVs on walkable houses and roads.",
+      "files": [
+        {
+          "local": "assets/textures/v4_oak_wood_planks_diff.jpg",
+          "bytes": 214670,
+          "sha256": "fb493ace5e57f7e5130e4c793eef5c1ec8e9ee241ed13bc5c0c2641ef23016c4",
+          "source_md5": "e9e25ac7abcc482f73214fda23e2de25",
+          "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_wood_planks/oak_wood_planks_diff_1k.jpg"
+        },
+        {
+          "local": "assets/textures/v4_oak_wood_planks_normal.jpg",
+          "bytes": 49901,
+          "sha256": "893fbb92f92e6fca8a8841f91f94ac3cd1b5d97404c660f102b1de24e3f11243",
+          "source_md5": "6a71c23551887b77b29623bb871aefbf",
+          "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/oak_wood_planks/oak_wood_planks_nor_gl_1k.jpg"
+        }
+      ]
+    },
+    {
+      "name": "weathered_plank_siding",
+      "author": {
+        "Dimitrios Savva": "All"
+      },
+      "source": "https://polyhaven.com/a/weathered_plank_siding",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Downloaded 1k diffuse and tangent-space normal maps, optimized JPEGs; meter-scale UVs on walkable houses and roads.",
+      "files": [
+        {
+          "local": "assets/textures/v4_weathered_plank_siding_diff.jpg",
+          "bytes": 165628,
+          "sha256": "024a4a4dce0b76dbd28e5abbdd15c8fd52a4538c24eb129a8b44a1ef29800761",
+          "source_md5": "90f818fd61602ac7268ee89857e77396",
+          "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_plank_siding/weathered_plank_siding_diff_1k.jpg"
+        },
+        {
+          "local": "assets/textures/v4_weathered_plank_siding_normal.jpg",
+          "bytes": 155373,
+          "sha256": "881b7dfd2e9aa6606cf0f7880012227dbe45924cd70a718b2f3077765f688aa4",
+          "source_md5": "e2db9c3a055a85707eb453ee09624cfb",
+          "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_plank_siding/weathered_plank_siding_nor_gl_1k.jpg"
+        }
+      ]
+    },
+    {
+      "name": "white_plaster_02",
+      "author": {
+        "Rob Tuytel": "All"
+      },
+      "source": "https://polyhaven.com/a/white_plaster_02",
+      "license": "CC0-1.0",
+      "license_file": "licenses/Residential-CC0.md",
+      "modifications": "Downloaded 1k diffuse and tangent-space normal maps, optimized JPEGs; meter-scale UVs on walkable houses and roads.",
+      "files": [
+        {
+          "local": "assets/textures/v4_white_plaster_02_diff.jpg",
+          "bytes": 285355,
+          "sha256": "7f35a77e61fbcc46a056df0cc25839e459f3354665ba0eb69c05292472d4aff9",
+          "source_md5": "7b10c2686bcfd76d1f309a20fd06b57e",
+          "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_diff_1k.jpg"
+        },
+        {
+          "local": "assets/textures/v4_white_plaster_02_normal.jpg",
+          "bytes": 201246,
+          "sha256": "e85f1a104ec49bdf659c1cf808a0381ecf2bf00acdfa667636d1de7ffec74661",
+          "source_md5": "55fc03203ebf1dc703a380fde93ff502",
+          "download": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_nor_gl_1k.jpg"
+        }
+      ]
+    },
+    {
+      "name": "area-rug",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/area-rug",
+      "download": "https://mint.gg/free-3d-models/download/area-rug.glb",
+      "license": "CC0-1.0",
+      "modifications": "Mint-generated fixture with embedded materials; optimized for real-time rendering.",
+      "license_file": "licenses/Residential-CC0.md",
+      "files": [
+        {
+          "local": "assets/environment/area-rug.glb",
+          "bytes": 3232,
+          "sha256": "c44f65b5bbde36ccf78887e9e8fdfae01d0faf80ecc5691c4f9f328d773e25fa"
+        }
+      ]
+    },
+    {
+      "name": "bedroom-wardrobe",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/bedroom-wardrobe",
+      "download": "https://mint.gg/free-3d-models/download/bedroom-wardrobe.glb",
+      "license": "CC0-1.0",
+      "modifications": "Mint-generated fixture with embedded materials; optimized for real-time rendering.",
+      "license_file": "licenses/Residential-CC0.md",
+      "files": [
+        {
+          "local": "assets/environment/bedroom-wardrobe.glb",
+          "bytes": 244364,
+          "sha256": "849a8eaad6e1f1d4343a9652d696831cfabe44d259ebd1697936e3fe88290c6c"
+        }
+      ]
+    },
+    {
+      "name": "double-bed-with-headboard",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/double-bed-with-headboard",
+      "download": "https://mint.gg/free-3d-models/download/double-bed-with-headboard.glb",
+      "license": "CC0-1.0",
+      "modifications": "Mint-generated fixture with embedded materials; optimized for real-time rendering.",
+      "license_file": "licenses/Residential-CC0.md",
+      "files": [
+        {
+          "local": "assets/environment/double-bed-with-headboard.glb",
+          "bytes": 285972,
+          "sha256": "89f46ad57392a95fcaff6178b88383862b1ed79eeb17afb588c14d3734cae024"
+        }
+      ]
+    },
+    {
+      "name": "modern-freestanding-bathtub",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/modern-freestanding-bathtub",
+      "download": "https://mint.gg/free-3d-models/download/modern-freestanding-bathtub.glb",
+      "license": "CC0-1.0",
+      "modifications": "Mint-generated fixture with embedded materials; optimized for real-time rendering.",
+      "license_file": "licenses/Residential-CC0.md",
+      "files": [
+        {
+          "local": "assets/environment/modern-freestanding-bathtub.glb",
+          "bytes": 186704,
+          "sha256": "389a6c6bab808c1bf184b896585dba0b4cae0f5d641594a56e16343b98b796f2"
+        }
+      ]
+    },
+    {
+      "name": "stainless-steel-kitchen-sink",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/stainless-steel-kitchen-sink",
+      "download": "https://mint.gg/free-3d-models/download/stainless-steel-kitchen-sink.glb",
+      "license": "CC0-1.0",
+      "modifications": "Mint-generated fixture with embedded materials; optimized for real-time rendering.",
+      "license_file": "licenses/Residential-CC0.md",
+      "files": [
+        {
+          "local": "assets/environment/stainless-steel-kitchen-sink.glb",
+          "bytes": 248580,
+          "sha256": "62c77ac4b2a019dcc5656e73b8888388867d63df6ab7ef77b3f4d56c0077d672"
+        }
+      ]
+    },
+    {
+      "name": "white-porcelain-toilet",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/white-porcelain-toilet",
+      "download": "https://mint.gg/free-3d-models/download/white-porcelain-toilet.glb",
+      "license": "CC0-1.0",
+      "modifications": "Mint-generated fixture with embedded materials; optimized for real-time rendering.",
+      "license_file": "licenses/Residential-CC0.md",
+      "files": [
+        {
+          "local": "assets/environment/white-porcelain-toilet.glb",
+          "bytes": 211048,
+          "sha256": "70a1a5019713c77dec7bc60134b3d3af45925e0a3c772b6d2c7f3831555536b8"
+        }
+      ]
+    },
+    {
+      "name": "white-top-freezer-refrigerator",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/white-top-freezer-refrigerator",
+      "download": "https://mint.gg/free-3d-models/download/white-top-freezer-refrigerator.glb",
+      "license": "CC0-1.0",
+      "modifications": "Mint-generated fixture with embedded materials; optimized for real-time rendering.",
+      "license_file": "licenses/Residential-CC0.md",
+      "files": [
+        {
+          "local": "assets/environment/white-top-freezer-refrigerator.glb",
+          "bytes": 222608,
+          "sha256": "105ea125eb95348ff19ebefe2590cc68ed8d5bf094c1037069b034b5bf23b511"
+        }
+      ]
+    },
+    {
+      "name": "wooden-bathroom-vanity",
+      "author": "Mint",
+      "source": "https://mint.gg/free-3d-models/wooden-bathroom-vanity",
+      "download": "https://mint.gg/free-3d-models/download/wooden-bathroom-vanity.glb",
+      "license": "CC0-1.0",
+      "modifications": "Mint-generated fixture with embedded materials; optimized for real-time rendering.",
+      "license_file": "licenses/Residential-CC0.md",
+      "files": [
+        {
+          "local": "assets/environment/wooden-bathroom-vanity.glb",
+          "bytes": 266400,
+          "sha256": "43d95856d872d827906af42f0f218c69c2b0dc8cfa8a714edcb59d7d6dbf8b58"
+        }
+      ]
+    },
+    {
+      "name": "priya_casual",
+      "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+      "download": "https://raw.githubusercontent.com/memoriesrohit/avatar-studio/main/models/priya_casual.glb",
+      "license": "MIT",
+      "license_file": "licenses/Rocketbox-MIT.md",
+      "sha256_source": "c56dc61a98d803e9cd30885f77fc05a2285494c0634642084d00b232e99fdb51",
+      "modifications": "Kept distinct original hair, outfit and skin, eight skeletal animations; compressed 1024px WebP texture maps and mesh with meshopt.",
+      "files": [
+        {
+          "local": "assets/characters/priya_casual.glb",
+          "bytes": 3783780,
+          "sha256": "af01cebc2de31c17d979b81beacca4ed0da68fad9005df6b35ccbd72ce92f241"
+        }
+      ]
+    },
+    {
+      "name": "mei_casual",
+      "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+      "download": "https://raw.githubusercontent.com/memoriesrohit/avatar-studio/main/models/mei_casual.glb",
+      "license": "MIT",
+      "license_file": "licenses/Rocketbox-MIT.md",
+      "sha256_source": "8f4a07abd526c5bbd06ecedeea939ef493d513deeb49861d26b59a6ab5ae4e36",
+      "modifications": "Kept distinct original hair, outfit and skin, eight skeletal animations; compressed 1024px WebP texture maps and mesh with meshopt.",
+      "files": [
+        {
+          "local": "assets/characters/mei_casual.glb",
+          "bytes": 3838144,
+          "sha256": "2aea359fb9feea8941646afe4ff3bbbd2c53c235e2770dd5bf3d9a8d758709f2"
+        }
+      ]
+    },
+    {
+      "name": "olivia_smart",
+      "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+      "download": "https://raw.githubusercontent.com/memoriesrohit/avatar-studio/main/models/olivia_smart.glb",
+      "license": "MIT",
+      "license_file": "licenses/Rocketbox-MIT.md",
+      "sha256_source": "fbb6e8319d4a6eb04f152b6d51fc10870222490ed78ceb67d63ab2e2425097f5",
+      "modifications": "Kept distinct original hair, outfit and skin, eight skeletal animations; compressed 1024px WebP texture maps and mesh with meshopt.",
+      "files": [
+        {
+          "local": "assets/characters/olivia_smart.glb",
+          "bytes": 3742928,
+          "sha256": "f74f75d47256115070c6acf156ce9f3dc1c531c791920b1964271155ca3b09c3"
+        }
+      ]
+    },
+    {
+      "name": "arjun_smart",
+      "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+      "download": "https://raw.githubusercontent.com/memoriesrohit/avatar-studio/main/models/arjun_smart.glb",
+      "license": "MIT",
+      "license_file": "licenses/Rocketbox-MIT.md",
+      "sha256_source": "1112221255e1da4da05b5200f314694c98e37988f00937048a5cea1327debd32",
+      "modifications": "Kept distinct original hair, outfit and skin, eight skeletal animations; compressed 1024px WebP texture maps and mesh with meshopt.",
+      "files": [
+        {
+          "local": "assets/characters/arjun_smart.glb",
+          "bytes": 3722368,
+          "sha256": "c940874243005013110dd7ec2df2c7a2ea785b2bd96ac35ae749236fca6c8dd8"
+        }
+      ]
+    },
+    {
+      "name": "noah_smart",
+      "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+      "download": "https://raw.githubusercontent.com/memoriesrohit/avatar-studio/main/models/noah_smart.glb",
+      "license": "MIT",
+      "license_file": "licenses/Rocketbox-MIT.md",
+      "sha256_source": "e4e5770de6fea962cfc5929d6c13e9f403e9ff5f5868fff6868c3693128af696",
+      "modifications": "Kept distinct original hair, outfit and skin, eight skeletal animations; compressed 1024px WebP texture maps and mesh with meshopt.",
+      "files": [
+        {
+          "local": "assets/characters/noah_smart.glb",
+          "bytes": 4182600,
+          "sha256": "dfe4f6119c31368da862221973bdc8d43ff865c00cc78e5947f1bdb838b64432"
+        }
+      ]
+    },
+    {
+      "name": "sophia_formal",
+      "author": "Microsoft Rocketbox / Avatar Studio (memoriesrohit)",
+      "source": "https://github.com/microsoft/Microsoft-Rocketbox",
+      "download": "https://raw.githubusercontent.com/memoriesrohit/avatar-studio/main/models/sophia_formal.glb",
+      "license": "MIT",
+      "license_file": "licenses/Rocketbox-MIT.md",
+      "sha256_source": "329af2fbc680355ac09488a4eedae15650ad0a6b48e71aef304129aed2e170a3",
+      "modifications": "Kept distinct original hair, outfit and skin, eight skeletal animations; compressed 1024px WebP texture maps and mesh with meshopt.",
+      "files": [
+        {
+          "local": "assets/characters/sophia_formal.glb",
+          "bytes": 3431488,
+          "sha256": "7ef8f4b3fa204297b50d36c813972e7ea48067a9feb1805a6083b7ee2099618c"
+        }
+      ]
     }
   ],
   "runtime": "All models, engine, textures and animations use local relative paths. None depend on asset-provider hotlinks. Reviewed scene assets, player rig and collision shapes are separate.",
-  "review_catalog": "assets/catalog.json \u2014 116 unique environment/display models"
+  "review_catalog": "assets/catalog.json \u2014 124 unique environment/display models"
 }

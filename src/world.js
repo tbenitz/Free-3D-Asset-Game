@@ -1,6 +1,8 @@
 import {THREE,RAPIER} from '../assets/vendor/engine.js';
-import {GRID,BOUND,STEP,dist,nearGrid,clamp,districtAt,DISTRICTS,terrainHeight,LANDSCAPES} from './config.js?v=3';
-import {setupNeighborhood,galleryBlock,landscapeBlock,interiorBlock,visualSuburb,prop,closestDoor,toggleDoor,updateNeighborhood} from './neighborhood.js?v=3';
+import {GRID,BOUND,STEP,dist,nearGrid,clamp,districtAt,DISTRICTS,terrainHeight,LANDSCAPES} from './config.js?v=4';
+import {setupNeighborhood,galleryBlock,landscapeBlock,interiorBlock,visualSuburb,prop,closestDoor,toggleDoor,updateNeighborhood} from './neighborhood.js?v=4';
+import {gridIntersectionAllowed,gridLinkAllowed,regionAt,neighborhoodBuffer} from './roads.js?v=4';
+import {buildResidential,updateHouses} from './houses.js?v=4';
 const v=(x,y,z)=>new THREE.Vector3(x,y,z);const rng=(()=>{let s=24681;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296;}})();
 const districtStyle={
  'CIVIC CENTER':{types:['Building_Midrise','Building_Large_2','Building_Medium_2_001'],density:4,ground:0xa7aca9},
@@ -22,25 +24,24 @@ export class City{
  build(){
   const stone=new THREE.MeshStandardMaterial({color:0x777a78,roughness:.94,metalness:0});this.assets.models.Street_4Lane.scene.traverse(o=>{if(o.isMesh&&o.material.name?.includes('Trim_MetalConcrete')&&o.material.map){stone.map=o.material.map.clone();stone.map.wrapS=stone.map.wrapT=THREE.RepeatWrapping;stone.map.repeat.set(150,150);stone.map.needsUpdate=true;stone.color.set(0xb4b3ab);}});
   this.floor(BOUND*2+100,BOUND*2+100,0,0,stone,-.18);
-  for(const x of GRID)for(const z of GRID)this.queue('Street_4WayIntersection',x,z,0,0,1,1,1,false,'road'+Math.floor(x/110)+','+Math.floor(z/110));
+  for(const x of GRID)for(const z of GRID)if(gridIntersectionAllowed(x,z))this.queue('Street_4WayIntersection',x,z,0,0,1,1,1,false,'road'+Math.floor(x/110)+','+Math.floor(z/110));
   const gap=STEP-24.66,n=Math.ceil(gap/6),seg=gap/n;
-  for(const x of GRID)for(let i=0;i<GRID.length-1;i++)for(let k=0;k<n;k++){const z=GRID[i]+12.33+seg*(k+.5);this.queue('Street_4Lane',x,z,0,Math.PI/2,seg/6,1,1,false,'road'+Math.floor(x/110)+','+Math.floor(z/110));}
-  for(const z of GRID)for(let i=0;i<GRID.length-1;i++)for(let k=0;k<n;k++){const x=GRID[i]+12.33+seg*(k+.5);this.queue('Street_4Lane',x,z,0,0,seg/6,1,1,false,'road'+Math.floor(x/110)+','+Math.floor(z/110));}
+  for(const x of GRID)for(let i=0;i<GRID.length-1;i++)for(let k=0;k<n;k++){if(!gridLinkAllowed({x,z:GRID[i]},{x,z:GRID[i+1]}))continue;const z=GRID[i]+12.33+seg*(k+.5);this.queue('Street_4Lane',x,z,0,Math.PI/2,seg/6,1,1,false,'road'+Math.floor(x/110)+','+Math.floor(z/110));}
+  for(const z of GRID)for(let i=0;i<GRID.length-1;i++)for(let k=0;k<n;k++){if(!gridLinkAllowed({x:GRID[i],z},{x:GRID[i+1],z}))continue;const x=GRID[i]+12.33+seg*(k+.5);this.queue('Street_4Lane',x,z,0,0,seg/6,1,1,false,'road'+Math.floor(x/110)+','+Math.floor(z/110));}
   this.roadMarkings();
   for(let i=0;i<GRID.length-1;i++)for(let j=0;j<GRID.length-1;j++){
-   const cx=(GRID[i]+GRID[i+1])/2,cz=(GRID[j]+GRID[j+1])/2,sector=i+','+j,style=districtStyle[districtAt({x:cx,z:cz})];const facility=([7,8,2,4].includes(i)&&j===({7:6,8:8,2:3,4:1})[i]);const park=(i*5+j*7)%13===0||style.green&&(i+j)%4===0;
+   const cx=(GRID[i]+GRID[i+1])/2,cz=(GRID[j]+GRID[j+1])/2,sector=i+','+j;if(regionAt({x:cx,z:cz}))continue;const buffer=neighborhoodBuffer({x:cx,z:cz});const style=buffer<85?{types:['Building_Small_1','Building_Brownstone'],density:2,ground:0x8a9581,green:true}:districtStyle[districtAt({x:cx,z:cz})];const facility=([7,8,2,4].includes(i)&&j===({7:6,8:8,2:3,4:1})[i]);const park=(i*5+j*7)%13===0||style.green&&(i+j)%4===0;
    this.floor(47.8,47.8,cx,cz,this.groundMat(style.ground,stone,style.green),.012);
    const land=LANDSCAPES.find(q=>q.x===cx&&q.z===cz),review=j===10&&i>=1&&i<=5,facilityKind=({'6,7':'dmv','6,6':'market','5,5':'clinic','4,6':'cafe','5,8':'library','9,8':'repair','7,5':'lobby','3,6':'market','9,9':'warehouse'})[i+','+j]||null,suburban=['GARDEN DISTRICT','WESTFIELD'].includes(districtAt({x:cx,z:cz}));
    if(review){galleryBlock(this,cx,cz,sector,i-1,stone);}
    else if(land){landscapeBlock(this,cx,cz,sector,stone,land.kind);}
    else if(facilityKind){interiorBlock(this,cx,cz,i,j,sector,stone,facilityKind);}
    else if(facility){this.bank(cx,cz,sector,GRID[i]);}
-   else if(suburban&&!park){interiorBlock(this,cx,cz,i,j,sector,stone,'house');}
    else if(!park){
     const sides=style.density===2?[0,2]:style.density===3?[0,1,2]:[0,1,2,3];
     for(const side of sides){
      const a=side*Math.PI/2,dx=Math.sin(a),dz=Math.cos(a),tx=dz,tz=-dx,off=(side%2===0?-1:1)*(style.density===4?7.4:3.5);
-     const name=style.types[(i*5+j*3+side)%style.types.length],dim=this.assets.dimensions(name).size;let sy=1,s= Math.min(1.1,19.5/dim.x,17/dim.z);if(name==='Building_Midrise'&&(i+j)%3===0)sy=1.23;
+     const name=style.types[(i*5+j*3+side)%style.types.length],dim=this.assets.dimensions(name).size;let sy=1,s= Math.min(1.1,19.5/dim.x,17/dim.z);if(name==='Building_Midrise'&&(i+j)%3===0)sy=1.23;if(buffer<85)sy=Math.min(sy,(buffer<48?8.5:13)/(dim.y*s));
      let depth=dim.z*s,width=dim.x*s;const x=cx+dx*(23-depth/2)+tx*off,z=cz+dz*(23-depth/2)+tz*off;
      this.queue(name,x,z,.034,a,s,s*sy,s,true,sector);this.staticCollider(x,z,width*.91,depth*.91,dim.y*s*sy,a);
      const rw=Math.abs(Math.cos(a))>.5?width:depth,rd=Math.abs(Math.cos(a))>.5?depth:width;this.buildings.push({x,z,w:rw,d:rd,name});
@@ -65,8 +66,9 @@ export class City{
    }
    if((i+j)%2===0)this.parked.push({x:GRID[i]+6.1,z:cz,yaw:0,id:['black-city-taxi','compact-cargo-van','matte-black-coupe','purple-sedan-car','executive-sedan'][(i+j*2)%5]});
   }
+  buildResidential(this,stone);
   // Actual district signs create visual landmarks at neighborhood entrances.
-  for(const d of DISTRICTS){const p={x:nearGrid(d.x)+10.8,z:nearGrid(d.z)+12};this.sign(d.name,p.x,p.z,d.color);}
+  for(const d of DISTRICTS){if(['WESTFIELD','GARDEN DISTRICT'].includes(d.name))continue;const p={x:nearGrid(d.x)+10.8,z:nearGrid(d.z)+12};this.sign(d.name,p.x,p.z,d.color);}
   for(const [x,z,w,d] of [[-BOUND,0,6,2*BOUND+24],[BOUND,0,6,2*BOUND+24],[0,-BOUND,2*BOUND+24,6],[0,BOUND,2*BOUND+24,6]])this.staticCollider(x,z,w,d,15);
   this.flush();return this;
  }
@@ -88,7 +90,7 @@ export class City{
  this.placeSized('tree_small_02',cx+12,cz-12,6,0,sector);this.placeSized('tree_small_02',cx+12,cz+12,6,0,sector);
  }
  sign(name,x,z,color,rotation=0,height=3.4){const canvas=document.createElement('canvas');canvas.width=512;canvas.height=128;let c=canvas.getContext('2d');c.fillStyle='#142b32';c.fillRect(0,0,512,128);c.strokeStyle=color;c.lineWidth=12;c.strokeRect(6,6,500,116);c.font='bold 42px system-ui';c.textAlign='center';c.fillStyle='#edf4ef';c.fillText(name,256,80);let tex=new THREE.CanvasTexture(canvas);tex.colorSpace=THREE.SRGBColorSpace;let m=new THREE.Mesh(new THREE.PlaneGeometry(4.6,1.15),new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide}));m.position.set(x,height,z);m.rotation.y=rotation;this.scene.add(m);let post=new THREE.Mesh(new THREE.CylinderGeometry(.065,.08,3.5,6),new THREE.MeshStandardMaterial({color:0x475555,roughness:.5}));post.position.set(x,1.75,z);this.scene.add(post);}
- roadMarkings(){const g=new THREE.PlaneGeometry(.14,3.6);g.rotateX(-Math.PI/2);const mat=new THREE.MeshStandardMaterial({color:0xe7ce8a,roughness:.88,metalness:0,polygonOffset:true,polygonOffsetFactor:-2});const mesh=new THREE.InstancedMesh(g,mat,GRID.length*(GRID.length-1)*6*2);let k=0;const m=new THREE.Object3D();for(const a of GRID)for(let j=0;j<GRID.length-1;j++)for(let l=0;l<6;l++){const b=GRID[j]+16+l*6.5;m.position.set(a,.036,b);m.rotation.y=0;m.updateMatrix();mesh.setMatrixAt(k++,m.matrix);m.position.set(b,.036,a);m.rotation.y=Math.PI/2;m.updateMatrix();mesh.setMatrixAt(k++,m.matrix);}mesh.count=k;mesh.computeBoundingSphere();this.scene.add(mesh);}
+ roadMarkings(){const g=new THREE.PlaneGeometry(.14,3.6);g.rotateX(-Math.PI/2);const mat=new THREE.MeshStandardMaterial({color:0xe7ce8a,roughness:.88,metalness:0,polygonOffset:true,polygonOffsetFactor:-2});const mesh=new THREE.InstancedMesh(g,mat,GRID.length*(GRID.length-1)*6*2);let k=0;const m=new THREE.Object3D();for(const a of GRID)for(let j=0;j<GRID.length-1;j++)for(let l=0;l<6;l++){const b=GRID[j]+16+l*6.5;if(gridLinkAllowed({x:a,z:GRID[j]},{x:a,z:GRID[j+1]})){m.position.set(a,.036,b);m.rotation.y=0;m.updateMatrix();mesh.setMatrixAt(k++,m.matrix);}if(gridLinkAllowed({x:GRID[j],z:a},{x:GRID[j+1],z:a})){m.position.set(b,.036,a);m.rotation.y=Math.PI/2;m.updateMatrix();mesh.setMatrixAt(k++,m.matrix);}}mesh.count=k;mesh.computeBoundingSphere();this.scene.add(mesh);}
  placeSized(name,x,z,height,a,sector){if(!this.assets.models[name])return;const d=this.assets.dimensions(name).size;const s=height/Math.max(.1,d.y);this.queue(name,x,z,.025,a,s,s,s,true,sector);}
  template(name,center){const key=name+'|'+center;if(this.templates.has(key))return this.templates.get(key);const model=this.assets.get(name),b=this.assets.dimensions(name.replace(/_lod$/,'')).box,mid=b.getCenter(v(0,0,0)),off=new THREE.Matrix4();if(center)off.makeTranslation(-mid.x,-b.min.y,-mid.z);model.updateMatrixWorld(true);const parts=[];
  model.traverse(o=>{if(!o.isMesh)return;const mat=o.material;let material=mat;
@@ -100,5 +102,5 @@ export class City{
  materialize(c,lod){if(c.group){this.scene.remove(c.group);for(const m of c.group.children)m.dispose?.();}const group=new THREE.Group(),n=c.name+(lod?'_lod':'');for(const p of this.template(n,c.center)){const m=new THREE.InstancedMesh(p.geometry,p.material,c.transforms.length);for(let i=0;i<c.transforms.length;i++)m.setMatrixAt(i,c.transforms[i].clone().multiply(p.local));m.computeBoundingSphere();m.receiveShadow=true;group.add(m);}this.scene.add(group);c.group=group;c.lod=lod;this.activeChunks.add(c);}
  closestDoor(p,r=3.5){return closestDoor(this,p,r);}
  toggleDoor(d,player){return toggleDoor(this,d,player);}
- update(pos,quality,dt=.09){updateNeighborhood(this,pos,dt);for(const f of this.facilityRoofs)f.roof.visible=dist(pos,f)<(quality==='low'?102:quality==='medium'?155:245)&&!(Math.abs(pos.x-f.x)<f.w/2+.15&&Math.abs(pos.z-f.z)<f.d/2+.15);const range=quality==='low'?88:quality==='medium'?135:225,p=v(pos.x,0,pos.z);for(const c of this.chunks){const d=dist(c.mid,pos),rangeD=c.bounds.distanceToPoint(p),low=quality==='low',med=quality==='medium';let draw;if(c.interior)draw=d<(low?24:med?38:55);else if(c.gallery)draw=d<(low?40:med?58:76);else if(c.building||c.road)draw=rangeD<(c.road?range+25:range);else draw=d<(low?49:med?85:145);if(!draw){if(c.group){this.scene.remove(c.group);for(const m of c.group.children)m.dispose?.();c.group=null;this.activeChunks.delete(c);}continue;}const lod=c.building&&!!this.assets.models[c.name+'_lod']&&d>(quality==='low'?30:quality==='medium'?60:103);if(!c.group||c.lod!==lod)this.materialize(c,lod);for(const m of c.group.children)m.castShadow=quality!=='low'&&d<(quality==='high'?65:40)&&(c.building||c.name==='street_lamp_01');}}
+ update(pos,quality,dt=.09){updateNeighborhood(this,pos,dt);updateHouses(this,pos,quality);for(const f of this.facilityRoofs)f.roof.visible=dist(pos,f)<(quality==='low'?102:quality==='medium'?155:245)&&!(Math.abs(pos.x-f.x)<f.w/2+.15&&Math.abs(pos.z-f.z)<f.d/2+.15);const range=quality==='low'?88:quality==='medium'?135:225,p=v(pos.x,0,pos.z);for(const c of this.chunks){const d=dist(c.mid,pos),rangeD=c.bounds.distanceToPoint(p),low=quality==='low',med=quality==='medium';let draw;if(c.interior)draw=d<(low?24:med?38:55);else if(c.gallery)draw=d<(low?40:med?58:76);else if(c.building||c.road)draw=rangeD<(c.road?range+25:range);else draw=d<(low?49:med?85:145);if(!draw){if(c.group){this.scene.remove(c.group);for(const m of c.group.children)m.dispose?.();c.group=null;this.activeChunks.delete(c);}continue;}const lod=c.building&&!!this.assets.models[c.name+'_lod']&&d>(quality==='low'?30:quality==='medium'?60:103);if(!c.group||c.lod!==lod)this.materialize(c,lod);for(const m of c.group.children)m.castShadow=quality!=='low'&&d<(quality==='high'?65:40)&&(c.building||c.name==='street_lamp_01');}}
 }

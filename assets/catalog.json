@@ -843,5 +843,69 @@
     "label": "Water Manhole Cover",
     "source": "https://polyhaven.com/a/water_manhole_cover",
     "code": "A116"
+  },
+  {
+    "id": "area-rug",
+    "category": "Home",
+    "label": "Area Rug",
+    "source": "https://mint.gg/free-3d-models/area-rug",
+    "existing": false,
+    "code": "A117"
+  },
+  {
+    "id": "bedroom-wardrobe",
+    "category": "Home",
+    "label": "Bedroom Wardrobe",
+    "source": "https://mint.gg/free-3d-models/bedroom-wardrobe",
+    "existing": false,
+    "code": "A118"
+  },
+  {
+    "id": "double-bed-with-headboard",
+    "category": "Home",
+    "label": "Double Bed With Headboard",
+    "source": "https://mint.gg/free-3d-models/double-bed-with-headboard",
+    "existing": false,
+    "code": "A119"
+  },
+  {
+    "id": "modern-freestanding-bathtub",
+    "category": "Home",
+    "label": "Modern Freestanding Bathtub",
+    "source": "https://mint.gg/free-3d-models/modern-freestanding-bathtub",
+    "existing": false,
+    "code": "A120"
+  },
+  {
+    "id": "stainless-steel-kitchen-sink",
+    "category": "Home",
+    "label": "Stainless Steel Kitchen Sink",
+    "source": "https://mint.gg/free-3d-models/stainless-steel-kitchen-sink",
+    "existing": false,
+    "code": "A121"
+  },
+  {
+    "id": "white-porcelain-toilet",
+    "category": "Home",
+    "label": "White Porcelain Toilet",
+    "source": "https://mint.gg/free-3d-models/white-porcelain-toilet",
+    "existing": false,
+    "code": "A122"
+  },
+  {
+    "id": "white-top-freezer-refrigerator",
+    "category": "Home",
+    "label": "White Top Freezer Refrigerator",
+    "source": "https://mint.gg/free-3d-models/white-top-freezer-refrigerator",
+    "existing": false,
+    "code": "A123"
+  },
+  {
+    "id": "wooden-bathroom-vanity",
+    "category": "Home",
+    "label": "Wooden Bathroom Vanity",
+    "source": "https://mint.gg/free-3d-models/wooden-bathroom-vanity",
+    "existing": false,
+    "code": "A124"
   }
 ]
