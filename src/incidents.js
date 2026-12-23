@@ -1,6 +1,6 @@
 import {THREE} from '../assets/vendor/engine.js';
-import {Person,Vehicle} from './actors.js?v=6';
-import {GRID,BOUND,dist,angle,wrap,clamp,nearGrid,routeTo,districtAt} from './config.js?v=6';
+import {Person,Vehicle} from './actors.js?v=7';
+import {GRID,BOUND,dist,angle,wrap,clamp,nearGrid,routeTo,districtAt} from './config.js?v=7';
 const V=(x=0,y=0,z=0)=>new THREE.Vector3(x,y,z);
 const types=[
  {id:'bank',title:'Vault alarm',contact:'dispatch',crime:true,desc:'A crew has triggered an alarm at a fictional bank. Intercept the crew, or seize the marked loot and take over the run.',reward:1250,loot:2400,suspects:3},

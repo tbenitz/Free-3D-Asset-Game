@@ -1,5 +1,5 @@
-import {contactList} from './incidents.js?v=6';
-import {jobs,dist,districtAt} from './config.js?v=6';
+import {contactList} from './incidents.js?v=7';
+import {jobs,dist,districtAt} from './config.js?v=7';
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export class Phone{

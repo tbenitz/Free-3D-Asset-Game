@@ -1,11 +1,12 @@
-import {buildOutskirts} from './outskirts.js?v=6';
-import {SpatialIndex,PhysicsStream} from './streaming.js?v=6';
-import {Showcase} from './showcase.js?v=6';
+import {buildPlace,PLACE_BLOCKS} from './places.js?v=7';
+import {buildOutskirts} from './outskirts.js?v=7';
+import {SpatialIndex,PhysicsStream} from './streaming.js?v=7';
+import {Showcase} from './showcase.js?v=7';
 import {THREE,RAPIER} from '../assets/vendor/engine.js';
-import {GRID,BOUND,STEP,dist,nearGrid,clamp,districtAt,DISTRICTS,terrainHeight,LANDSCAPES} from './config.js?v=6';
-import {setupNeighborhood,galleryBlock,landscapeBlock,interiorBlock,visualSuburb,prop,closestDoor,toggleDoor,updateNeighborhood} from './neighborhood.js?v=6';
-import {gridIntersectionAllowed,gridLinkAllowed,regionAt,neighborhoodBuffer} from './roads.js?v=6';
-import {buildResidential,updateHouses} from './houses.js?v=6';
+import {GRID,BOUND,STEP,dist,nearGrid,clamp,districtAt,DISTRICTS,terrainHeight,LANDSCAPES} from './config.js?v=7';
+import {setupNeighborhood,galleryBlock,landscapeBlock,interiorBlock,visualSuburb,prop,closestDoor,toggleDoor,updateNeighborhood} from './neighborhood.js?v=7';
+import {gridIntersectionAllowed,gridLinkAllowed,regionAt,neighborhoodBuffer} from './roads.js?v=7';
+import {buildResidential,updateHouses} from './houses.js?v=7';
 const v=(x,y,z)=>new THREE.Vector3(x,y,z);const rng=(()=>{let s=24681;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296;}})();
 const districtStyle={
  'CIVIC CENTER':{types:['Building_Midrise','Building_Large_2','Building_Medium_2_001'],density:4,ground:0xa7aca9},
@@ -41,6 +42,7 @@ export class City{
    else if(land){landscapeBlock(this,cx,cz,sector,stone,land.kind);}
    else if(facilityKind){interiorBlock(this,cx,cz,i,j,sector,stone,facilityKind);}
    else if(facility){this.bank(cx,cz,sector,GRID[i]);}
+   else if(PLACE_BLOCKS[sector]&&!suburban){buildPlace(this,cx,cz,sector,GRID[i],PLACE_BLOCKS[sector]);}
    else if(!park){
     const sides=style.density===2?[0,2]:style.density===3?[0,1,2]:[0,1,2,3];
     for(const side of sides){
@@ -76,23 +78,7 @@ export class City{
   for(const [x,z,w,d] of [[-BOUND,0,6,2*BOUND+24],[BOUND,0,6,2*BOUND+24],[0,-BOUND,2*BOUND+24,6],[0,BOUND,2*BOUND+24,6]])this.staticCollider(x,z,w,d,15);
   this.flush();return this;
  }
- bank(cx,cz,sector,roadX){
- const x=cx-7,z=cz,w=18,d=22,h=4.25;const facility={id:'bank-'+this.facilities.length,name:'CIVIC EXCHANGE',site:{x:roadX,z},entry:{x:x-w/2-.6,z},inside:{x:x+2.4,z},x,z,w,d};this.facilities.push(facility);
- // An actual walk-in branch built from the downloaded downtown kit, with an open entry, marble floor and separate collision walls.
- const floormat=new THREE.MeshStandardMaterial({color:0xd1cfc8,roughness:.45,metalness:0});const marble=this.assets.models.Building_Small_1.scene;marble.traverse(o=>{if(o.isMesh&&o.material.name?.includes('InteriorFloor')&&o.material.map){floormat.map=o.material.map.clone();floormat.map.wrapS=floormat.map.wrapT=THREE.RepeatWrapping;floormat.map.repeat.set(5,6);floormat.map.needsUpdate=true;floormat.color.set(0xe4e0d9);}});
- this.floor(w,d,x,z,floormat,.045);
- const wall=(a,b,length,rot,model='Brick_Plain_3')=>{let size=this.assets.dimensions(model).size,sx=length/Math.max(.2,size.x),sy=h/Math.max(.2,size.y),sz=Math.min(1,.38/Math.max(.05,size.z));this.queue(model,a,b,.045,rot,sx,sy,sz,true,sector);this.staticCollider(a,b,length,.35,h,rot);};
- wall(x+w/2,z,d,Math.PI/2);wall(x,z-d/2,w,0);wall(x,z+d/2,w,0);
- // Split the street-facing façade into glass bays and leave a continuous 4.6 m opening.
- wall(x-w/2,z-7.2,7.2,Math.PI/2,'Trim_FirstFloor_Window_001');wall(x-w/2,z+7.2,7.2,Math.PI/2,'Trim_FirstFloor_Window_001');
- // A reception line, customer seating and side office use real Poly Haven furniture.
- for(let k of [-5.8,0,5.8]){this.placeSized('metal_office_desk',x+5.65,z+k,1.05,-Math.PI/2,sector);this.staticCollider(x+5.65,z+k,1.3,2.4,1);}
- for(let k of [-7,7]){this.placeSized('painted_wooden_bench',x-3,z+k,1,0,sector);this.placeSized('metal_trash_can',x+7.6,z+k,.9,0,sector);}
- const roof=new THREE.Group(),roofMat=new THREE.MeshStandardMaterial({color:0x465052,roughness:.9});const g=new THREE.Mesh(new THREE.BoxGeometry(w+.55,.48,d+.55),roofMat);g.position.set(x,h+.25,z);roof.add(g);this.scene.add(roof);this.facilityRoofs.push({roof,x,z,w,d});
- // Real 4x4 roof units on the branch roof; simple cutaway permits third-person interior play.
- this.sign('CIVIC EXCHANGE',x-w/2-.36,z+4.8,'#b9ae8c',Math.PI/2,4.0);
- this.placeSized('tree_small_02',cx+12,cz-12,6,0,sector);this.placeSized('tree_small_02',cx+12,cz+12,6,0,sector);
- }
+ bank(cx,cz,sector,roadX){return buildPlace(this,cx,cz,sector,roadX,['bank','Civic Exchange Bank',1,this.facilities.length]);}
  sign(name,x,z,color,rotation=0,height=3.4){const canvas=document.createElement('canvas');canvas.width=512;canvas.height=128;let c=canvas.getContext('2d');c.fillStyle='#142b32';c.fillRect(0,0,512,128);c.strokeStyle=color;c.lineWidth=12;c.strokeRect(6,6,500,116);c.font='bold 42px system-ui';c.textAlign='center';c.fillStyle='#edf4ef';c.fillText(name,256,80);let tex=new THREE.CanvasTexture(canvas);tex.colorSpace=THREE.SRGBColorSpace;let m=new THREE.Mesh(new THREE.PlaneGeometry(4.6,1.15),new THREE.MeshBasicMaterial({map:tex,side:THREE.DoubleSide}));m.position.set(x,height,z);m.rotation.y=rotation;this.scene.add(m);let post=new THREE.Mesh(new THREE.CylinderGeometry(.065,.08,3.5,6),new THREE.MeshStandardMaterial({color:0x475555,roughness:.5}));post.position.set(x,1.75,z);this.scene.add(post);}
  roadMarkings(){const g=new THREE.PlaneGeometry(.14,3.6);g.rotateX(-Math.PI/2);const mat=new THREE.MeshStandardMaterial({color:0xe7ce8a,roughness:.88,metalness:0,polygonOffset:true,polygonOffsetFactor:-2});const mesh=new THREE.InstancedMesh(g,mat,GRID.length*(GRID.length-1)*6*2);let k=0;const m=new THREE.Object3D();for(const a of GRID)for(let j=0;j<GRID.length-1;j++)for(let l=0;l<6;l++){const b=GRID[j]+16+l*6.5;if(gridLinkAllowed({x:a,z:GRID[j]},{x:a,z:GRID[j+1]})){m.position.set(a,.036,b);m.rotation.y=0;m.updateMatrix();mesh.setMatrixAt(k++,m.matrix);}if(gridLinkAllowed({x:GRID[j],z:a},{x:GRID[j+1],z:a})){m.position.set(b,.036,a);m.rotation.y=Math.PI/2;m.updateMatrix();mesh.setMatrixAt(k++,m.matrix);}}mesh.count=k;mesh.computeBoundingSphere();this.scene.add(mesh);}
  placeSized(name,x,z,height,a,sector){if(!this.assets.models[name])return;const d=this.assets.dimensions(name).size;const s=height/Math.max(.1,d.y);this.queue(name,x,z,.025,a,s,s,s,true,sector);}

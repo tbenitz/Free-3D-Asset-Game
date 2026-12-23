@@ -1,6 +1,6 @@
 import {THREE} from '../assets/vendor/engine.js';
-import {outerStreets,nearestRoad} from './roads.js?v=6';
-import {terrainHeight} from './config.js?v=6';
+import {outerStreets,nearestRoad} from './roads.js?v=7';
+import {terrainHeight} from './config.js?v=7';
 export function buildOutskirts(city,stone){
  const grass=city.groundMat(0x879a72,stone,true).clone(),asphalt=new THREE.MeshStandardMaterial({color:0x44494c,roughness:.93,map:city.assets.houseTextures.clean_asphalt?.diff,normalMap:city.assets.houseTextures.clean_asphalt?.normal,roughnessMap:city.assets.houseTextures.clean_asphalt?.rough,aoMap:city.assets.houseTextures.clean_asphalt?.ao,aoMapIntensity:.55});
  for(const [x,z,w,d] of [[-435,0,150,1010],[435,0,150,1010],[0,-435,720,150],[0,435,720,150]]){

@@ -1,6 +1,6 @@
-import {prepareSurfaces} from './surface.js?v=6';
+import {prepareSurfaces} from './surface.js?v=7';
 import {THREE} from '../assets/vendor/engine.js';
-import {cars,dist,START} from './config.js?v=6';
+import {cars,dist,START} from './config.js?v=7';
 const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const palette=[['Crimson','#c74745'],['Midnight','#253246'],['Pearl','#e0e5e4'],['Forest','#416e59'],['Gold','#b38e52'],['Ice blue','#7297bc'],['Graphite','#4c5058'],['Plum','#794d82']];
 export class Services{

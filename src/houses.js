@@ -1,7 +1,8 @@
+import {homeChoices} from './places.js?v=7';
 import {THREE} from '../assets/vendor/engine.js';
-import {streets,neighborhoods,nearestRoad} from './roads.js?v=6';
-import {dist,angle} from './config.js?v=6';
-import {prop,landscapeBlock} from './neighborhood.js?v=6';
+import {streets,neighborhoods,nearestRoad} from './roads.js?v=7';
+import {dist,angle} from './config.js?v=7';
+import {prop,landscapeBlock} from './neighborhood.js?v=7';
 const M=(color,roughness=.85,extra={})=>new THREE.MeshStandardMaterial({color,roughness,...extra});
 const point=(x,z)=>({x,z});
 const types=[
@@ -122,7 +123,7 @@ function buildHouse(city,lot,index,mats){
  for(const side of [-1,1])out.box(3.05,.055,1.05,mats.soil,side*3.13,.043,-hd-.7);
  yardProp('garden_gnome',-garageSide*(hw*.75),-hd-2.2,.39);
  const furniture=(n,x,z,ww,hh,dd,a=0,solid=true,y=.08)=>{
-  if(!city.assets.models[n])return;const q=xy(x,z),size=city.assets.dimensions(n).size;city.queue(n,q.x,q.z,y,yaw+a,ww/Math.max(.03,size.x),hh/Math.max(.03,size.y),dd/Math.max(.03,size.z),true,sector);
+  if(!city.assets.models[n])return;const q=xy(x,z),size=city.assets.dimensions(n).size;const choices=homeChoices(n);if(choices){(house.customSlots??=[]).push({id:n,label:n.replaceAll('_',' '),x:q.x,z:q.z,w:ww,h:hh,d:dd,a:yaw+a,solid,y,choices});return;}city.queue(n,q.x,q.z,y,yaw+a,ww/Math.max(.03,size.x),hh/Math.max(.03,size.y),dd/Math.max(.03,size.z),true,sector);
   if(solid)city.staticCollider(q.x,q.z,ww*.89,dd*.88,Math.max(.4,hh*.92),yaw+a,y);
  };
  const furnishing=(rm)=>{

@@ -1,7 +1,7 @@
 import {THREE} from '../assets/vendor/engine.js';
-import {Person,Vehicle} from './actors.js?v=6';
-import {dist,clamp,districtAt,START,angle} from './config.js?v=6';
-import {nearestRoad} from './roads.js?v=6';
+import {Person,Vehicle} from './actors.js?v=7';
+import {dist,clamp,districtAt,START,angle} from './config.js?v=7';
+import {nearestRoad} from './roads.js?v=7';
 const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const dollars=n=>'$'+Math.floor(n).toLocaleString(),p=(x,z)=>({x,z});
 const SKILLS=['Driving','Mechanical','Business','Communication','Investigation','Fitness'];

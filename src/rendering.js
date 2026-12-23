@@ -2,7 +2,7 @@
 // World is rendered once to linear HDR + hardware depth. AO/contact, reprojection,
 // motion vectors, bloom and output are separate, bounded-resolution GPU passes.
 import {THREE as T} from '../assets/vendor/engine.js';
-import {prepareSurfaces} from './surface.js?v=6';
+import {prepareSurfaces} from './surface.js?v=7';
 export const FX_DEFAULTS={taa:true,ao:true,bloom:true,motion:true,reflections:true,adaptive:true};
 const PRESETS={
  low:{scale:.72,min:.48,max:.9,shadow:768,span:25,shadowHz:12,aoScale:.36,aoSamples:6,bloomScale:.23,motionScale:0,probe:0,target:30},

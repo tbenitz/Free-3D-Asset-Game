@@ -1,13 +1,21 @@
-# SOUTHLINE — Living City 6.0
-An original open-world browser life/action game using locally hosted Three.js r170, Rapier, and licensed 3D assets. [Play Southline](https://tbenitz.github.io/Free-3D-Asset-Game/?v=6).
+# SOUTHLINE — Living City 7.0
+An original open-world browser life/action game using locally hosted Three.js r170, Rapier, and licensed 3D assets. [Play Southline](https://tbenitz.github.io/Free-3D-Asset-Game/?v=7).
 
 ## Controls
 - WASD / arrows: drive or walk. Shift: boost/sprint. Space: handbrake in car, jump on foot. Ctrl: crouch. V: camera. R: recovery.
 - E: exit/board, open doors and garage shutters, perform context actions, collect/deliver, talk or inspect. Follow objective prompts.
-- P / J: in-game phone, driving jobs and emergency calls. L: career, contracts, skills, equipment and property. Tab: interactive route map. G: garage. C: DMV. N: home directory.
+- P / J: in-game phone, driving jobs and emergency calls. L: career, contracts, skills, equipment and property. Tab: interactive route map. G: garage. C: DMV. N: neighborhood tours. H: property and business directory. I: purchase or furnish the home/condo you are inside.
 - Q: equip/holster; 1: stun; 2: sidearm; T: reload; F/X: quick stun/fire. Aim and click when equipped; the arcade combat system targets hostile incident actors.
 - B: inspect Asset Park. Filter by category or search name/code, rotate models, play available character animations, visit the physical exhibit, mark Keep/Improve/Remove and copy your feedback.
 - Settings: Low/Medium/High graphics, avatar, audio, time of day, diagnostics, three local save slots and JSON backup.
+
+## Version 7 — Property & Places
+- 16 new or rebuilt walk-in destinations: four residential towers, four Civic Exchange bank branches, two equipment shops, and a café, furniture showroom, office, market, hotel lobby and reading room.
+- 80 purchasable personal properties: 57 existing suburban homes and 23 condos on distinct physical upper floors. Walk in from the street, use the elevator (E), tour a fully furnished unit before purchase, and manage it with I. Living, kitchen/dining, bedroom, bathroom and study furnishings use locally hosted licensed assets.
+- H opens the property/business directory; choose a listing or route to a building. Tab → Enterable places shows the 16 sites. I inside a unit opens its purchase or room-slot furnishing menu. Personal property is separate from the existing career investment shares. Existing NPC residents are not evicted.
+- Purchase, replace, rotate, remove and restore eligible furniture in predefined slots. Collision shapes update with furnishings. Property ownership, furniture choices, current condo floor, equipment ammunition and completed arcade challenges persist in local saves.
+- Bank arcade missions offer vault and protection roles, an abstract three-symbol console challenge, a camera meter, alarm sound/light, prize room gate, timed collection and exit, rewards and reputation. No real security system is modeled. Existing incident encounters remain separate. Challenge progress itself is not saved.
+- Enterable shops offer in-game equipment, reserve ammunition and healing; staffed lobbies, real licensed furniture, PBR façade/interior materials, local interior lighting, streamlined first-person room HUD, and streamed furniture/colliders. Upper floors load one furnished unit at a time. Other downtown landmarks are still exterior-only; this is an expansion, not universal access.
 
 ## Version 6 — HDR rendering
 The entire main city view now passes through the same HDR pipeline: prefiltered
@@ -30,7 +38,7 @@ See [RENDERING.md](RENDERING.md) for exact implementation and limitations.
 - Spatially indexed scenery and static collider streaming, distance bands, selective shadows, instancing, lazy model queue, optional asset eviction and service-worker caching.
 
 ## Development
-Serve over HTTP with `python -m http.server 8000` and open http://localhost:8000/. WebGL2 required. Run `python tools/verify-assets.py` to check every manifest file's bytes/hash. See `tests/SMOKE.md` and `DEVELOPMENT-CHECKLIST.md`. No build step or runtime third-party asset hotlinks. Actual 8GB ChromeOS FPS is not benchmarked.
+Serve over HTTP with `python -m http.server 8000` and open http://localhost:8000/. WebGL2 required. Run `python tools/verify-assets.py` to check every manifest file's bytes/hash. See `tests/SMOKE.md`, `tests/PLACES.md` and `DEVELOPMENT-CHECKLIST.md`. No build step or runtime third-party asset hotlinks. Actual 8GB ChromeOS FPS is not benchmarked.
 
 ## Sources and limitations
 See asset-manifest.json, assets/catalog.json and licenses/ for per-asset source, author, license, local location, optimizations and verification. Poly Haven CC0 assets are photographic/authored where applicable; some Mint meshes are generated CC0 and not scans. Microsoft Rocketbox characters are rigged textured models under MIT. This is browser-scale art, not AAA photorealism. Most downtown exterior buildings and new outer landmarks cannot be entered; weather is time-of-day presets, water is decorative, NPC simulation is rule-based, and paint applies only to compatible models. The asset park is a review catalog, not 351 hand-placed production-world props.
