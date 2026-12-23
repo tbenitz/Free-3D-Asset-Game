@@ -45,7 +45,7 @@ as expected with these WebGL real-time methods.
 | --- | --- | --- | --- | --- | --- |
 | Performance | 72% (48–90% adaptive) | 768² | reduced sample AO | camera velocity | HDRI |
 | Balanced | 90% (62–100%) | 1536² | AO + short rays | camera + rigid actors | HDRI + planar lake |
-| Cinematic | 100% (70–100%) | 2048² | enhanced AO + short rays | camera + rigid actors | HDRI + planar lake + local vehicle cubemap |
+| Cinematic | 100% (70–100%) | 2048² | enhanced AO + short rays | camera + rigid actors | HDRI + planar lake + local vehicle/interior cubemaps |
 
 Each effect has an independent control in Settings → Advanced rendering. Adaptive
 resolution adjusts the internal rendering target, not the UI or physics. Timed
@@ -58,3 +58,21 @@ testing checks correctness, not hardware frame rate.
 
 Source/license attribution, hashes and original asset paths are in
 `asset-manifest.json` and `licenses/`. All game and rendering resources are local.
+
+## Version 8 — Architectural interiors
+Generated floor surfaces reuse the locally licensed PBR textures and HDR lighting.
+Room-local light positions follow the fixture, with a shared corridor fill; the
+stable shadow anchor now snaps to the player's elevation as well as street
+coordinates. Cinematic reflections can capture a 128-pixel HDR cubemap over
+six frames in the visited interior. Reflective materials in that layout receive
+private environment maps; exterior shared materials are unchanged, and probes
+are released when the player leaves or changes floors. Lower settings use the
+existing prefiltered HDRI. This is local image-based lighting, not ray-traced
+per-object or per-pixel reflection accuracy. A six-face capture is a static
+approximation of the visited room, not a continuous full-building mirror.
+
+Generated exteriors are batched by sector and reduced in detail at distance.
+The nearby ground layout is streamed only when on foot; an upper-floor layout
+is built on demand, with current-floor colliders and furniture. This limits
+both geometry and dynamic light work. Actual integrated-GPU Chromebook performance
+still requires testing on that hardware.

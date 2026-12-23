@@ -1,8 +1,8 @@
-import {homeChoices} from './places.js?v=7';
+import {homeChoices} from './places.js?v=8';
 import {THREE} from '../assets/vendor/engine.js';
-import {streets,neighborhoods,nearestRoad} from './roads.js?v=7';
-import {dist,angle} from './config.js?v=7';
-import {prop,landscapeBlock} from './neighborhood.js?v=7';
+import {streets,neighborhoods,nearestRoad} from './roads.js?v=8';
+import {dist,angle} from './config.js?v=8';
+import {prop,landscapeBlock} from './neighborhood.js?v=8';
 const M=(color,roughness=.85,extra={})=>new THREE.MeshStandardMaterial({color,roughness,...extra});
 const point=(x,z)=>({x,z});
 const types=[

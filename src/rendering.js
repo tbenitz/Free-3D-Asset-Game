@@ -2,7 +2,7 @@
 // World is rendered once to linear HDR + hardware depth. AO/contact, reprojection,
 // motion vectors, bloom and output are separate, bounded-resolution GPU passes.
 import {THREE as T} from '../assets/vendor/engine.js';
-import {prepareSurfaces} from './surface.js?v=7';
+import {prepareSurfaces} from './surface.js?v=8';
 export const FX_DEFAULTS={taa:true,ao:true,bloom:true,motion:true,reflections:true,adaptive:true};
 const PRESETS={
  low:{scale:.72,min:.48,max:.9,shadow:768,span:25,shadowHz:12,aoScale:.36,aoSamples:6,bloomScale:.23,motionScale:0,probe:0,target:30},
@@ -272,7 +272,7 @@ export class RenderPipeline{
   this.resolve.uniforms.uHaze.value.set(night?0x293e55:dusk?0xbfa49b:0xa8c2d2);
   this.resolve.uniforms.uAtmosphere.value=night?.0018:dusk?.00135:.0011;
   this.extract.uniforms.uThreshold.value=night?.85:1.25;this.final.uniforms.uBloomStrength.value=night?.18:.12;
-  this.invalidate();this.forceProbe=true;this.lastShadow=-Infinity;
+  this.invalidate();this.forceProbe=true;this.clearInteriorProbe();this.lastShadow=-Infinity;
  }
  configure(preset,options,force=false){
   const changed=this.preset!==preset||force;
@@ -284,7 +284,7 @@ export class RenderPipeline{
   this.sun.shadow.normalBias=this.preset==='low'?.045:.022;this.sun.shadow.bias=-.00012;
   this.sun.shadow.radius=2.2;
   this.resize(true);this.invalidate();
-  if(!this.options.reflections||!this.cfg.probe)this.disableProbe();
+  if(!this.options.reflections||!this.cfg.probe){this.disableProbe();this.clearInteriorProbe();}
  }
  disposeTargets(){for(const rt of [this.color,this.aoRT,this.historyA,this.historyB,this.bloomA,this.bloomB,this.velocity])rt?.dispose();this.color=this.aoRT=this.historyA=this.historyB=this.bloomA=this.bloomB=this.velocity=null;}
  resize(force=false){
@@ -314,8 +314,8 @@ export class RenderPipeline{
  shadows(anchor,now){
   if(!anchor)return;
   const px=this.cfg.span*2/this.cfg.shadow,dx=Math.round(anchor.x/px)*px,dz=Math.round(anchor.z/px)*px;
-  // A snapped, car-centered light frustum avoids sub-texel shadow swimming.
-  this.sun.target.position.set(dx,0,dz);this.sun.position.set(dx-48,77,dz+32);
+  // Snap all three coordinates, so upper-floor rooms get the same stable shadow quality as the street.
+  const dy=Math.round(Math.max(0,anchor.y||0)/px)*px;this.sun.target.position.set(dx,dy,dz);this.sun.position.set(dx-48,dy+77,dz+32);
   if(now-this.lastShadow>=1000/this.cfg.shadowHz||this.shadowAnchor.distanceToSquared(anchor)>36){
    this.renderer.shadowMap.needsUpdate=true;this.sun.shadow.needsUpdate=true;this.lastShadow=now;this.shadowAnchor.copy(anchor);
   }
@@ -352,6 +352,32 @@ export class RenderPipeline{
    });
   }
  }
+ // Interior reflection probes are separate from the outdoor vehicle probe. Only the
+ // visited layout is affected; shared glTF materials in every other building stay untouched.
+ setInterior(group){if(this.interiorGroup===group)return;this.clearInteriorProbe();this.interiorGroup=group||null;}
+ clearInteriorProbe(){
+  for(const item of this.interiorMaterials||[]){if(item.mesh.material===item.clone)item.mesh.material=item.original;item.clone.dispose();}
+  this.interiorMaterials=[];this.interiorReady=false;this.interiorFace=0;this.interiorRT?.dispose();this.interiorRT=null;this.interiorCam=null;this.interiorGroup=null;
+ }
+ captureInterior(player){
+  const group=this.interiorGroup;if(!group||!player?.onFoot||!this.options.reflections||!this.cfg.probe||!this.hdr||this.interiorReady)return;
+  if(this.options.adaptive&&this.scale<=this.cfg.min+.015&&!this.interiorFace)return;
+  if(!this.interiorRT){
+   this.interiorRT=new T.WebGLCubeRenderTarget(128,{type:T.HalfFloatType,format:T.RGBAFormat,generateMipmaps:false,minFilter:T.LinearFilter,magFilter:T.LinearFilter});
+   this.interiorCam=new T.CubeCamera(.12,32,this.interiorRT);this.interiorCam.coordinateSystem=this.renderer.coordinateSystem;this.interiorCam.updateCoordinateSystem();this.interiorCam.position.copy(player.pos).add(new T.Vector3(0,1.5,0));this.interiorCam.updateMatrixWorld(true);this.interiorFace=0;
+  }
+  const r=this.renderer,shadow=r.shadowMap.needsUpdate,light=this.sun.shadow.needsUpdate;
+  r.shadowMap.needsUpdate=false;this.sun.shadow.needsUpdate=false;
+  try{r.setRenderTarget(this.interiorRT,this.interiorFace);r.render(this.scene,this.interiorCam.children[this.interiorFace]);this.counts.passes++;}
+  finally{r.shadowMap.needsUpdate=shadow;this.sun.shadow.needsUpdate=light;r.setRenderTarget(null);}
+  if(++this.interiorFace===6){
+   this.interiorReady=true;this.interiorRT.texture.needsPMREMUpdate=true;
+   group.traverse(o=>{if(!o.isMesh||Array.isArray(o.material)||!o.material?.isMeshStandardMaterial)return;const m=o.material;
+    if(m.metalness<.28&&m.roughness>.34&&!/mirror|chrome|glass|elevator|steel|laptop|television/i.test(m.name+' '+o.name))return;
+    const clone=m.clone();clone.envMap=this.interiorRT.texture;clone.envMapIntensity=.85;clone.needsUpdate=true;o.material=clone;this.interiorMaterials.push({mesh:o,original:m,clone});
+   });
+  }
+ }
  motionPass(valid){
   const r=this.renderer,s=this.scene,c=this.camera;this.reproject.uHasVelocity.value=false;this.reproject.uVelocity.value=this.black;
   if(!valid||!this.velocity)return;
@@ -365,7 +391,7 @@ export class RenderPipeline{
   const r=this.renderer,c=this.camera,now=performance.now();this.counts.passes=0;
   if(allowAdapt)this.adapt(dt,active);
   this.prepareMaterials();
-  this.shadows(player?.pos,now);if(active)this.captureProbe(player?.car,now);
+  this.shadows(player?.pos,now);if(active){if(player?.onFoot)this.captureInterior(player);else this.captureProbe(player?.car,now);}
   c.updateMatrixWorld(true);if(active)this.captureWater(now);this.tempProjection.copy(c.projectionMatrix);
   const moved=this.lastPos.distanceToSquared(c.position)>81||Math.abs(this.lastQuat.dot(c.quaternion))<.91||dt>.22;
   if(moved)this.invalidate();
@@ -391,5 +417,5 @@ export class RenderPipeline{
    [this.read,this.write]=[this.write,this.read];this.historyValid=true;this.oldVP.copy(this.curVP);this.prevJitter.copy(this.jitter);this.lastPos.copy(c.position);this.lastQuat.copy(c.quaternion);this.frameIndex++;
   }finally{r.setRenderTarget(null);c.projectionMatrix.copy(this.tempProjection);c.projectionMatrixInverse.copy(c.projectionMatrix).invert();}
  }
- stats(){return {...this.counts,hdr:this.hdr,quality:this.preset,resolution:[this.width,this.height],scale:this.scale,taa:this.options.taa&&this.hdr,ao:this.options.ao,bloom:this.options.bloom&&this.hdr,motion:this.options.motion,objectVelocity:!!this.velocity,localProbe:!!this.probeReady,planarWater:!!this.waters?.some(w=>w.uniforms.uPlanarEnabled.value),materials:{...this.materialCounts}};}
+ stats(){return {...this.counts,hdr:this.hdr,quality:this.preset,resolution:[this.width,this.height],scale:this.scale,taa:this.options.taa&&this.hdr,ao:this.options.ao,bloom:this.options.bloom&&this.hdr,motion:this.options.motion,objectVelocity:!!this.velocity,localProbe:!!this.probeReady,interiorProbe:!!this.interiorReady,planarWater:!!this.waters?.some(w=>w.uniforms.uPlanarEnabled.value),materials:{...this.materialCounts}};}
 }

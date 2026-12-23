@@ -1,7 +1,7 @@
-import {Person,Vehicle} from './actors.js?v=7';
-import {dist,angle,wrap,terrainHeight,clamp} from './config.js?v=7';
-import {roadRoute,lanePath,nearestRoad} from './roads.js?v=7';
-import {people as avatars} from './assets.js?v=7';
+import {Person,Vehicle} from './actors.js?v=8';
+import {dist,angle,wrap,terrainHeight,clamp} from './config.js?v=8';
+import {roadRoute,lanePath,nearestRoad} from './roads.js?v=8';
+import {people as avatars} from './assets.js?v=8';
 const models=['priya_casual','arjun_smart','mei_casual','noah_smart','olivia_smart','sophia_formal','andre_casual','emma_casual','ethan_casual','aisha_formal','kenji_formal','carlos_casual','hannah_casual','marcus_formal'];
 const names=['Priya Shah','Arjun Patel','Mei Lin','Noah Carter','Olivia Park','Sophia Diaz','Andre Brooks','Emma Foster','Ethan Wright','Aisha Brown','Kenji Tanaka','Carlos Reyes','Hannah Scott','Marcus Green','Maya Singh','Ravi Kumar','Lily Chen','Alex Reed','Zoe Price','Mia Lewis','Jordan Cole','Grace Young','Liam Bell','Amara King','Daniel Kim','Mateo Silva','Anna Moore','Leo Hall','Sana Khan','Isaac Clark'];
 const ids=['purple-sedan-car','executive-sedan','matte-black-coupe','compact-cargo-van','black-city-taxi','green-sports-car'];

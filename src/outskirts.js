@@ -1,6 +1,7 @@
+import {registerBuilding} from './architecture.js?v=8';
 import {THREE} from '../assets/vendor/engine.js';
-import {outerStreets,nearestRoad} from './roads.js?v=7';
-import {terrainHeight} from './config.js?v=7';
+import {outerStreets,nearestRoad} from './roads.js?v=8';
+import {terrainHeight} from './config.js?v=8';
 export function buildOutskirts(city,stone){
  const grass=city.groundMat(0x879a72,stone,true).clone(),asphalt=new THREE.MeshStandardMaterial({color:0x44494c,roughness:.93,map:city.assets.houseTextures.clean_asphalt?.diff,normalMap:city.assets.houseTextures.clean_asphalt?.normal,roughnessMap:city.assets.houseTextures.clean_asphalt?.rough,aoMap:city.assets.houseTextures.clean_asphalt?.ao,aoMapIntensity:.55});
  for(const [x,z,w,d] of [[-435,0,150,1010],[435,0,150,1010],[0,-435,720,150],[0,435,720,150]]){
@@ -12,7 +13,7 @@ export function buildOutskirts(city,stone){
    for(let i=4;i<s.points.length-4;i+=9){const p=s.points[i],a=s.points[i-1],b=s.points[i+1],l=Math.hypot(b.x-a.x,b.z-a.z),x=p.x+7.7*(b.z-a.z)/l,z=p.z-7.7*(b.x-a.x)/l;city.placeSized('street_lamp_01',x,z,6,0,'outer'+Math.floor(x/66)+','+Math.floor(z/66));city.lights.push({x,z});}
  }
  marks.count=count;marks.computeBoundingSphere();city.scene.add(marks);city.outskirtsSites=[];
- const structure=(id,label,x,z,width,yaw=0)=>{if(!city.assets.models[id])return;const d=city.assets.dimensions(id).size,s=width/Math.max(d.x,d.z),y=terrainHeight(x,z);city.queue(id,x,z,y,yaw,s,s,s,true,'outer'+Math.floor(x/66)+','+Math.floor(z/66));city.staticCollider(x,z,d.x*s*.88,d.z*s*.88,d.y*s,yaw,y);city.buildings.push({x,z,w:d.x*s,d:d.z*s,name:id});const road=nearestRoad({x,z});const t=Math.max(d.x,d.z)*s/2+3;const dx=road.x-x,dz=road.z-z,len=Math.hypot(dx,dz)||1;const q={x:x+dx/len*t,z:z+dz/len*t};city.outskirtsSites.push({id,kind:'outdoor',name:label,site:{x:road.x,z:road.z},entry:q,inside:q,parking:q,x,z});city.sign(label,q.x,q.z, '#9fb6ab',0,2.6);};
+ const structure=(id,label,x,z,width,yaw=0)=>{const road=nearestRoad({x,z}),dx=road.x-x,dz=road.z-z,len=Math.hypot(dx,dz)||1;const a=Math.atan2(-dx,-dz),kind=id.includes('house')?'house':id.includes('terminal')||id.includes('station')?'office':id.includes('office')?'office':'warehouse',p=registerBuilding(city,{id:'outer-'+id,name:label,x,z,yaw:a,width:Math.max(kind==='house'?13:10,width*.87),depth:Math.max(kind==='house'?13:10,width*.75),stories:id.includes('terminal')?3:id.includes('factory')?2:1,kind,seed:Math.abs(Math.round(x+z)),sector:'outer'+Math.floor(x/66)+','+Math.floor(z/66),site:{x:road.x,z:road.z},style:kind==='house'?'brick':'siding'});const q=p.entry;city.outskirtsSites.push({id,kind:'outdoor',name:label,site:{x:road.x,z:road.z},entry:q,inside:p.inside,parking:q,x,z});city.sign(label,q.x,q.z,'#9fb6ab',a,2.6);};
  structure('airport-terminal-building','REGIONAL AIRFIELD',472,-171,32,Math.PI/2);structure('bus-station','PARKWAY TRANSIT',399,-92,20);structure('factory-complex-diorama','OUTER LOGISTICS',474,322,30);structure('building-under-construction','RIDGE CONSTRUCTION',400,360,22);structure('construction-site-office-container','SITE OFFICE',405,386,10);structure('cape-cod-house','NORTH WOODS LODGE',-210,-478,11);structure('brick-bungalow-house','RIDGE FARM',-474,-64,11);structure('car-wash-building','PARKWAY CAR WASH',398,5,16);
  city.floor(15,140,485,-70,asphalt,.04);for(let z=-129;z<-4;z+=12)city.floor(.35,6,485,z,new THREE.MeshStandardMaterial({color:0xeee8d3}),.055);
  for(const [id,x,z,h] of [['fuel-tanker-truck',468,-194,3.5],['flatbed-tow-truck',409,380,3.2],['blue-farm-tractor',-471,-46,2.8],['city-transit-bus',408,-72,3.3],['aerial-ladder-fire-truck',468,352,3.5]])city.placeSized(id,x,z,h,Math.PI/2,'outer'+Math.floor(x/66)+','+Math.floor(z/66));

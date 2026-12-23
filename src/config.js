@@ -1,4 +1,4 @@
-import {roadRoute,onRoad,regionAt} from './roads.js?v=7';
+import {roadRoute,onRoad,regionAt} from './roads.js?v=8';
 export const GRID=Array.from({length:12},(_,i)=>-363+i*66),BOUND=500,ROAD=18,STEP=66,START={x:-33,z:130,yaw:Math.PI};
 export const point=(x,z)=>({x,z});
 export const cars=[

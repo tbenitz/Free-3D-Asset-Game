@@ -1,5 +1,5 @@
 import {THREE,RAPIER} from '../assets/vendor/engine.js';
-import {GRID,BOUND,dist,terrainHeight,LANDSCAPES} from './config.js?v=7';
+import {GRID,BOUND,dist,terrainHeight,LANDSCAPES} from './config.js?v=8';
 const vec=(x,y,z)=>new THREE.Vector3(x,y,z), V=vec;
 const C=(x,z)=>({x,z});
 const labelMat=(text,subtitle='')=>{const can=document.createElement('canvas');can.width=512;can.height=128;const c=can.getContext('2d');c.fillStyle='#172a35ee';c.fillRect(0,0,512,128);c.fillStyle='#8ae3dc';c.fillRect(0,0,8,128);c.fillStyle='#eef7f4';c.textAlign='center';c.font='bold 26px system-ui';c.fillText(text.slice(0,30),256,48);c.font='22px system-ui';c.fillStyle='#adc7c9';c.fillText(subtitle.slice(0,37),256,92);let tex=new THREE.CanvasTexture(can);tex.colorSpace=THREE.SRGBColorSpace;return new THREE.SpriteMaterial({map:tex,depthTest:true,transparent:true});};

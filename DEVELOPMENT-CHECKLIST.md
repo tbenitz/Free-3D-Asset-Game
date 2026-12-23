@@ -1,4 +1,4 @@
-# Living City 5 milestone
+# Living City milestones
 ## Implemented
 - [x] 300+ distinct verified local model catalog; source, license, hash and relative path
 - [x] Three-block exhibit with labels, categories, preview/rotate, clip selection, feedback/visit
@@ -29,3 +29,15 @@
 - [x] Local planar water and vehicle cubemap reflections on higher presets
 - [x] Individual effects toggles and adaptive render resolution
 - [ ] Full ray-traced GI/reflections, exact skinned deformation motion vectors and hardware-specific benchmark
+
+
+## Architecture 8 milestone
+- [x] 280 registered enterable buildings including 198 generated structures
+- [x] Streamed room partitions and furniture, distinct upper condo/public floor layouts and elevators
+- [x] Searchable building and property directory; 264 purchasable properties
+- [x] Four building-contract templates, 752 listings, floor-aware goals and saved contract state
+- [x] Two-branch fictional vault/protection game relays
+- [x] Room-local lighting, elevation-stable shadows and Cinematic interior HDR reflection probe
+- [ ] Continuous stair traversal, physical lift animation, unique hand-authored interiors, autonomous NPC elevator routing
+- [ ] Individually authored missions for every building and deeper story progression
+- [ ] Hardware performance benchmark, physically exact reflection/GI and full skinned velocity

@@ -1,12 +1,13 @@
-import {buildPlace,PLACE_BLOCKS} from './places.js?v=7';
-import {buildOutskirts} from './outskirts.js?v=7';
-import {SpatialIndex,PhysicsStream} from './streaming.js?v=7';
-import {Showcase} from './showcase.js?v=7';
+import {registerBuilding,updateArchitecture} from './architecture.js?v=8';
+import {buildPlace,PLACE_BLOCKS} from './places.js?v=8';
+import {buildOutskirts} from './outskirts.js?v=8';
+import {SpatialIndex,PhysicsStream} from './streaming.js?v=8';
+import {Showcase} from './showcase.js?v=8';
 import {THREE,RAPIER} from '../assets/vendor/engine.js';
-import {GRID,BOUND,STEP,dist,nearGrid,clamp,districtAt,DISTRICTS,terrainHeight,LANDSCAPES} from './config.js?v=7';
-import {setupNeighborhood,galleryBlock,landscapeBlock,interiorBlock,visualSuburb,prop,closestDoor,toggleDoor,updateNeighborhood} from './neighborhood.js?v=7';
-import {gridIntersectionAllowed,gridLinkAllowed,regionAt,neighborhoodBuffer} from './roads.js?v=7';
-import {buildResidential,updateHouses} from './houses.js?v=7';
+import {GRID,BOUND,STEP,dist,nearGrid,clamp,districtAt,DISTRICTS,terrainHeight,LANDSCAPES} from './config.js?v=8';
+import {setupNeighborhood,galleryBlock,landscapeBlock,interiorBlock,visualSuburb,prop,closestDoor,toggleDoor,updateNeighborhood} from './neighborhood.js?v=8';
+import {gridIntersectionAllowed,gridLinkAllowed,regionAt,neighborhoodBuffer} from './roads.js?v=8';
+import {buildResidential,updateHouses} from './houses.js?v=8';
 const v=(x,y,z)=>new THREE.Vector3(x,y,z);const rng=(()=>{let s=24681;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296;}})();
 const districtStyle={
  'CIVIC CENTER':{types:['Building_Midrise','Building_Large_2','Building_Medium_2_001'],density:4,ground:0xa7aca9},
@@ -46,15 +47,16 @@ export class City{
    else if(!park){
     const sides=style.density===2?[0,2]:style.density===3?[0,1,2]:[0,1,2,3];
     for(const side of sides){
-     const a=side*Math.PI/2,dx=Math.sin(a),dz=Math.cos(a),tx=dz,tz=-dx,off=(side%2===0?-1:1)*(style.density===4?7.4:3.5);
-     const name=style.types[(i*5+j*3+side)%style.types.length],dim=this.assets.dimensions(name).size;let sy=1,s= Math.min(1.1,19.5/dim.x,17/dim.z);if(name==='Building_Midrise'&&(i+j)%3===0)sy=1.23;if(buffer<85)sy=Math.min(sy,(buffer<48?8.5:13)/(dim.y*s));
-     let depth=dim.z*s,width=dim.x*s;const x=cx+dx*(23-depth/2)+tx*off,z=cz+dz*(23-depth/2)+tz*off;
-     this.queue(name,x,z,.034,a,s,s*sy,s,true,sector);this.staticCollider(x,z,width*.91,depth*.91,dim.y*s*sy,a);
-     const rw=Math.abs(Math.cos(a))>.5?width:depth,rd=Math.abs(Math.cos(a))>.5?depth:width;this.buildings.push({x,z,w:rw,d:rd,name});
-     if(style.industrial){this.placeSized('wooden_crate_01',cx+tx*12,cz+tz*12,1.1,a,sector);this.placeSized('covered_car',cx+tx*6,cz+tz*6,1.6,a,sector);}
-     else if((i+j+side)%3===0)this.placeSized('outdoor_table_chair_set_01',cx+dx*24+tx*12,cz+dz*24+tz*12,1.05,a,sector);
+     const seed=i*143+j*11+side,low=buffer<85||suburban,industrial=!!style.industrial,mid=!low&&!industrial,offsets=[[-11.5,11.5,Math.PI],[11.5,11.5,-Math.PI/2],[11.5,-11.5,0],[-11.5,-11.5,Math.PI/2]],o=offsets[side],x=cx+o[0],z=cz+o[1],width=low?15.2+(seed%3)*.8:18.0+(seed%3)*.8,depth=low?15.5+(seed%3)*.8:18.2+(seed%3)*.7;
+     const kind=industrial?(seed%3===0?'office':'warehouse'):low?(seed%3===0?'cafe':seed%3===1?'house':'retail'):['office','tower','retail','hotel','clinic','tower','library','office'][seed%8];
+     const stories=industrial?1+seed%3:low?1+seed%2:kind==='retail'||kind==='clinic'||kind==='library'?2+seed%3:3+seed%7;
+     const names={office:['Exchange Offices','Foundry Workspaces','Union Centre'],tower:['Cedar Residences','Willow Court','Atlas Apartments'],retail:['Corner Market','Bayside Store','Union Supply'],hotel:['Civic Hotel','Avenue Inn','Parkside Suites'],clinic:['Community Health','City Medical','Riverside Clinic'],library:['Reading House','Archive Centre','Community Library'],warehouse:['Logistics Hall','Workshop Depot','Trade Warehouse'],cafe:['Neighbourhood Café','Bayside Coffee','Oak Café'],house:['Garden House','Maple House','Cedar House']};
+     const name=names[kind][seed%3]+' · '+(100+i*12+j)+' '+['N','E','S','W'][side];
+     const road={x:side===1?GRID[i+1]:side===3?GRID[i]:x,z:side===0?GRID[j+1]:side===2?GRID[j]:z};
+     registerBuilding(this,{id:'block-'+i+'-'+j+'-'+side,x,z,yaw:o[2],width,depth,stories,kind,name,seed,sector,site:road,style:industrial?'siding':low?'stucco':['brick','cream','stone','cream'][seed%4]});
+     if(industrial)this.placeSized('wooden_crate_01',cx+(side%2?0:5),cz+(side%2?5:0),1.1,0,sector);
     }
-    if(style.green){for(const [x,z] of [[-14,-12],[14,12],[0,0]])this.placeSized('tree_small_02',cx+x,cz+z,6+rng()*3,rng()*6.28,sector);}
+    if(style.green){for(const [x,z] of [[0,0]])this.placeSized('tree_small_02',cx+x,cz+z,6+rng()*3,rng()*6.28,sector);}
    }else{
     this.floor(35,35,cx,cz,this.groundMat(0x78876b,stone,true),.025);
     this.floor(5,47,cx,cz,this.groundMat(0xa5a59b,stone),.039);this.floor(47,5,cx,cz,this.groundMat(0xa5a59b,stone),.04);
@@ -92,5 +94,5 @@ export class City{
  materialize(c,lod){if(c.group){this.scene.remove(c.group);for(const m of c.group.children)m.dispose?.();}const group=new THREE.Group(),n=c.name+(lod?'_lod':'');for(const p of this.template(n,c.center)){const m=new THREE.InstancedMesh(p.geometry,p.material,c.transforms.length);for(let i=0;i<c.transforms.length;i++)m.setMatrixAt(i,c.transforms[i].clone().multiply(p.local));m.computeBoundingSphere();m.receiveShadow=true;group.add(m);}this.scene.add(group);c.group=group;c.lod=lod;this.activeChunks.add(c);}
  closestDoor(p,r=3.5){return closestDoor(this,p,r);}
  toggleDoor(d,player){return toggleDoor(this,d,player);}
- update(pos,quality,dt=.09,velocity=null){this.lastPos={x:pos.x,z:pos.z};this.physicsStream.update(pos);this.showcase?.update(pos,quality,dt);updateNeighborhood(this,pos,dt);updateHouses(this,pos,quality);for(const f of this.facilityRoofs)f.roof.visible=dist(pos,f)<(quality==='low'?102:quality==='medium'?155:245)&&!(Math.abs(pos.x-f.x)<f.w/2+.15&&Math.abs(pos.z-f.z)<f.d/2+.15);const range=quality==='low'?88:quality==='medium'?135:225,p=v(pos.x,0,pos.z);const ahead=velocity?{x:pos.x+velocity.x*1.5,z:pos.z+velocity.z*1.5}:pos,candidates=new Set([...this.chunkIndex.around(pos,range+85),...this.chunkIndex.around(ahead,range+50),...this.activeChunks]);for(const c of candidates){const d=Math.min(dist(c.mid,pos),dist(c.mid,ahead)),rangeD=Math.min(c.bounds.distanceToPoint(p),Math.hypot(c.mid.x-ahead.x,c.mid.z-ahead.z)-20)-(c.group?14:0),low=quality==='low',med=quality==='medium';let draw;if(c.interior)draw=d<(low?24:med?38:55);else if(c.gallery)draw=d<(low?40:med?58:76);else if(c.building||c.road)draw=rangeD<(c.road?range+25:range);else draw=d<(low?49:med?85:145);if(!draw){if(c.group){this.scene.remove(c.group);for(const m of c.group.children)m.dispose?.();c.group=null;this.activeChunks.delete(c);}continue;}const lod=c.building&&!!this.assets.models[c.name+'_lod']&&d>(quality==='low'?30:quality==='medium'?60:103);if(!c.group||c.lod!==lod)this.materialize(c,lod);for(const m of c.group.children)m.castShadow=d<(quality==='low'?22:quality==='medium'?42:65)&&(c.building||/tree|street_lamp|fence|bench/i.test(c.name)||c.interior);}}
+ update(pos,quality,dt=.09,velocity=null){this.lastPos={x:pos.x,z:pos.z};this.physicsStream.update(pos);updateArchitecture(this,pos,quality);this.showcase?.update(pos,quality,dt);updateNeighborhood(this,pos,dt);updateHouses(this,pos,quality);for(const f of this.facilityRoofs)f.roof.visible=dist(pos,f)<(quality==='low'?102:quality==='medium'?155:245)&&!(Math.abs(pos.x-f.x)<f.w/2+.15&&Math.abs(pos.z-f.z)<f.d/2+.15);const range=quality==='low'?88:quality==='medium'?135:225,p=v(pos.x,0,pos.z);const ahead=velocity?{x:pos.x+velocity.x*1.5,z:pos.z+velocity.z*1.5}:pos,candidates=new Set([...this.chunkIndex.around(pos,range+85),...this.chunkIndex.around(ahead,range+50),...this.activeChunks]);for(const c of candidates){const d=Math.min(dist(c.mid,pos),dist(c.mid,ahead)),rangeD=Math.min(c.bounds.distanceToPoint(p),Math.hypot(c.mid.x-ahead.x,c.mid.z-ahead.z)-20)-(c.group?14:0),low=quality==='low',med=quality==='medium';let draw;if(c.interior)draw=d<(low?24:med?38:55);else if(c.gallery)draw=d<(low?40:med?58:76);else if(c.building||c.road)draw=rangeD<(c.road?range+25:range);else draw=d<(low?49:med?85:145);if(!draw){if(c.group){this.scene.remove(c.group);for(const m of c.group.children)m.dispose?.();c.group=null;this.activeChunks.delete(c);}continue;}const lod=c.building&&!!this.assets.models[c.name+'_lod']&&d>(quality==='low'?30:quality==='medium'?60:103);if(!c.group||c.lod!==lod)this.materialize(c,lod);for(const m of c.group.children)m.castShadow=d<(quality==='low'?22:quality==='medium'?42:65)&&(c.building||/tree|street_lamp|fence|bench/i.test(c.name)||c.interior);}}
 }
