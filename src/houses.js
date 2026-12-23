@@ -1,7 +1,7 @@
 import {THREE} from '../assets/vendor/engine.js';
-import {streets,neighborhoods,nearestRoad} from './roads.js?v=5';
-import {dist,angle} from './config.js?v=5';
-import {prop,landscapeBlock} from './neighborhood.js?v=5';
+import {streets,neighborhoods,nearestRoad} from './roads.js?v=6';
+import {dist,angle} from './config.js?v=6';
+import {prop,landscapeBlock} from './neighborhood.js?v=6';
 const M=(color,roughness=.85,extra={})=>new THREE.MeshStandardMaterial({color,roughness,...extra});
 const point=(x,z)=>({x,z});
 const types=[
@@ -11,7 +11,7 @@ const types=[
  {name:'Garden Bungalow',w:12.2,d:12.8,wall:0xd8c5a5,brick:false,roof:0x826f60,swap:false,extra:'Guest bedroom',frontPorch:false}
 ];
 function material(assets,key,color,rough=.85,normal=.45){
- const maps=assets.houseTextures?.[key];return M(color,rough,maps?{map:maps.diff,normalMap:maps.normal,normalScale:new THREE.Vector2(normal,normal)}:{});
+ const maps=assets.houseTextures?.[key];return M(color,rough,maps?{map:maps.diff,normalMap:maps.normal,roughnessMap:maps.rough,aoMap:maps.ao,aoMapIntensity:.65,normalScale:new THREE.Vector2(normal,normal)}:{});
 }
 // Join structural surfaces by material; each house is a handful of draw calls.
 class Batch{
@@ -173,7 +173,7 @@ function buildHouse(city,lot,index,mats){
 }
 export function buildResidential(city,stone){
  city.residences=[];
- const a=city.assets,mats={siding:types.map(t=>material(a,'weathered_plank_siding',t.wall,.87,.43)),brick:material(a,'brick_wall_02',0xbda798,.91,.55),roof:types.map(t=>material(a,'grey_roof_tiles',t.roof,.86,.62)),paint:[0xe8dfcd,0xd6decf,0xd4e1e7,0xe7d5bc].map(c=>M(c,.94,{normalMap:a.houseTextures?.white_plaster_02?.normal,normalScale:new THREE.Vector2(.075,.075)})),wood:material(a,'oak_wood_planks',0xe4c59f,.78,.4),tile:material(a,'interior_tiles',0xe5e2db,.65,.28),asphalt:material(a,'clean_asphalt',0x8c9190,.91,.32),concrete:material(a,'white_plaster_02',0xa6aba5,.94,.19),trim:M(0xece7dc),dark:M(0x4a5050,.72),base:M(0xb2afa3),ceiling:M(0xf4eee4),soil:M(0x685849,.99),glass:M(0x8fadbc,.17,{metalness:.2,transparent:true,opacity:.43,depthWrite:false}),mirror:M(0xc5d9db,.11,{metalness:.83})};
+ const a=city.assets,mats={siding:types.map(t=>material(a,'weathered_plank_siding',t.wall,.87,.43)),brick:material(a,'brick_wall_02',0xbda798,.91,.55),roof:types.map(t=>material(a,'grey_roof_tiles',t.roof,.86,.62)),paint:[0xe8dfcd,0xd6decf,0xd4e1e7,0xe7d5bc].map(c=>M(c,.94,{normalMap:a.houseTextures?.white_plaster_02?.normal,roughnessMap:a.houseTextures?.white_plaster_02?.rough,aoMap:a.houseTextures?.white_plaster_02?.ao,aoMapIntensity:.4,normalScale:new THREE.Vector2(.075,.075)})),wood:material(a,'oak_wood_planks',0xe4c59f,.78,.4),tile:material(a,'interior_tiles',0xe5e2db,.65,.28),asphalt:material(a,'clean_asphalt',0x8c9190,.91,.32),concrete:material(a,'white_plaster_02',0xa6aba5,.94,.19),trim:M(0xece7dc),dark:M(0x4a5050,.72),base:M(0xb2afa3),ceiling:M(0xf4eee4),soil:M(0x685849,.99),glass:M(0x8fadbc,.17,{metalness:.2,transparent:true,opacity:.43,depthWrite:false}),mirror:M(0xc5d9db,.11,{metalness:.83})};
  mats.asphalt.side=mats.concrete.side=mats.trim.side=THREE.DoubleSide;
  buildRoads(city,mats,stone);
  // Lake is preserved as a dedicated neighborhood park, not a buildable lot.
@@ -204,6 +204,6 @@ export function updateHouses(city,p,quality){
  const reach=quality==='low'?94:quality==='medium'?151:210;
  for(const h of city.residences||[]){const d=dist(h,p),q=h.toLocal(p),inside=Math.abs(q.x)<(h.w-3.8)/2+.12&&Math.abs(q.z)<h.d/2+.12;
  h.group.visible=d<reach;h.roof.visible=true;h.insideGroup.visible=d<38;
- for(const c of h.group.children)for(const m of c.children)m.castShadow=quality!=='low'&&d<55&&!m.material.transparent;
+ for(const c of h.group.children)for(const m of c.children)m.castShadow=d<(quality==='low'?18:quality==='medium'?38:60)&&!m.material.transparent;
  }
 }

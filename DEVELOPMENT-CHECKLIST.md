@@ -20,3 +20,12 @@
 - [ ] Physics-driven water, continuous dynamic weather, advanced destruction and advanced character IK
 - [ ] Persistent legacy race/call runtime state
 - [ ] Real device 30–60 FPS benchmark and exhaustive mission/asset rendering test
+
+## Rendering 6 milestone
+- [x] HDR linear scene pipeline, PMREM IBL and ACES output
+- [x] Authored roughness/AO surface maps and missing-map micro detail
+- [x] Stabilized shadows, depth-aware contact shading and atmospheric depth
+- [x] Reprojected TAA, bounded depth-aware motion blur and subtle HDR bloom
+- [x] Local planar water and vehicle cubemap reflections on higher presets
+- [x] Individual effects toggles and adaptive render resolution
+- [ ] Full ray-traced GI/reflections, exact skinned deformation motion vectors and hardware-specific benchmark

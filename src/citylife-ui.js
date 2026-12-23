@@ -1,4 +1,4 @@
-import {SaveStore} from './save.js?v=5';
+import {SaveStore} from './save.js?v=6';
 const $=id=>document.getElementById(id);
 export const store=new SaveStore();
 export class CityLifeUI{

@@ -1,5 +1,5 @@
-# SOUTHLINE — Living City 5.0
-An original open-world browser life/action game using locally hosted Three.js r170, Rapier, and licensed 3D assets. [Play Southline](https://tbenitz.github.io/Free-3D-Asset-Game/?v=5).
+# SOUTHLINE — Living City 6.0
+An original open-world browser life/action game using locally hosted Three.js r170, Rapier, and licensed 3D assets. [Play Southline](https://tbenitz.github.io/Free-3D-Asset-Game/?v=6).
 
 ## Controls
 - WASD / arrows: drive or walk. Shift: boost/sprint. Space: handbrake in car, jump on foot. Ctrl: crouch. V: camera. R: recovery.
@@ -8,6 +8,16 @@ An original open-world browser life/action game using locally hosted Three.js r1
 - Q: equip/holster; 1: stun; 2: sidearm; T: reload; F/X: quick stun/fire. Aim and click when equipped; the arcade combat system targets hostile incident actors.
 - B: inspect Asset Park. Filter by category or search name/code, rotate models, play available character animations, visit the physical exhibit, mark Keep/Improve/Remove and copy your feedback.
 - Settings: Low/Medium/High graphics, avatar, audio, time of day, diagnostics, three local save slots and JSON backup.
+
+## Version 6 — HDR rendering
+The entire main city view now passes through the same HDR pipeline: prefiltered
+photographic IBL, metallic/roughness shading, added real roughness/AO maps,
+stabilized sun shadows, screen-space contact shading, depth-aware TAA,
+camera/rigid actor velocity blur, soft-knee bloom and cinematic ACES output.
+Balanced/Cinematic use planar lake reflections; Cinematic adds an amortized
+local vehicle cubemap. Settings → Advanced rendering exposes individual toggles
+and adaptive render resolution. Existing game rules, missions and saves remain.
+See [RENDERING.md](RENDERING.md) for exact implementation and limitations.
 
 ## Version 5
 - 351 distinct locally hosted catalog models, including 20 rigged characters and 38 vehicle models; 18 drivable garage vehicles. Distinct exhibit entries exclude LOD variants and texture maps. New models include authored Poly Haven objects, Rocketbox characters, and Mint CC0 generated vehicle/building meshes. Not every vehicle is drivable.

@@ -1,5 +1,5 @@
 import {THREE} from '../assets/vendor/engine.js';
-import {dist,angle,wrap} from './config.js?v=5';
+import {dist,angle,wrap} from './config.js?v=6';
 export class Combat{
  constructor(assets,player,incidents,notify,sound,camera){Object.assign(this,{assets,player,incidents,notify,sound,camera});this.tool='holstered';this.rounds=12;this.reserve=60;this.reload=0;this.model=null;this.owner=null;this.aim=null;this.pointer=null;this.cool=0;}
  equip(tool){if(!this.player.onFoot){this.notify('Exit the vehicle before equipping a tool');return;}if(this.tool===tool)tool='holstered';this.tool=tool;this.refresh();this.notify(tool==='sidearm'?'Sidearm equipped · aim and click · T reload':tool==='stun'?'Stun tool equipped · aim and click':'Tool holstered');}

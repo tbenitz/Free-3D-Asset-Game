@@ -1,8 +1,8 @@
 import {THREE} from '../assets/vendor/engine.js';
-import {outerStreets,nearestRoad} from './roads.js?v=5';
-import {terrainHeight} from './config.js?v=5';
+import {outerStreets,nearestRoad} from './roads.js?v=6';
+import {terrainHeight} from './config.js?v=6';
 export function buildOutskirts(city,stone){
- const grass=city.groundMat(0x879a72,stone,true).clone(),asphalt=new THREE.MeshStandardMaterial({color:0x44494c,roughness:.93,map:city.assets.houseTextures.clean_asphalt?.diff,normalMap:city.assets.houseTextures.clean_asphalt?.normal});
+ const grass=city.groundMat(0x879a72,stone,true).clone(),asphalt=new THREE.MeshStandardMaterial({color:0x44494c,roughness:.93,map:city.assets.houseTextures.clean_asphalt?.diff,normalMap:city.assets.houseTextures.clean_asphalt?.normal,roughnessMap:city.assets.houseTextures.clean_asphalt?.rough,aoMap:city.assets.houseTextures.clean_asphalt?.ao,aoMapIntensity:.55});
  for(const [x,z,w,d] of [[-435,0,150,1010],[435,0,150,1010],[0,-435,720,150],[0,435,720,150]]){
    const gm=grass.clone();gm.color.set(0x9eaa85);if(grass.map){gm.map=grass.map.clone();gm.map.repeat.set(w/5,d/5);gm.map.needsUpdate=true;}if(grass.normalMap){gm.normalMap=grass.normalMap.clone();gm.normalMap.repeat.set(w/5,d/5);gm.normalMap.needsUpdate=true;}const geo=new THREE.PlaneGeometry(w,d,Math.ceil(w/7),Math.ceil(d/7));geo.rotateX(-Math.PI/2);const p=geo.attributes.position;for(let i=0;i<p.count;i++){p.setY(i,terrainHeight(p.getX(i)+x,p.getZ(i)+z)-.035);}geo.computeVertexNormals();const mesh=new THREE.Mesh(geo,gm);mesh.position.set(x,0,z);mesh.receiveShadow=true;city.scene.add(mesh);
  }
